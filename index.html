@@ -1197,7 +1197,12 @@ tr.drug-highlight-last td { border-bottom: 3px solid #00bfa5 !important; }
 
   <h3>V.6</h3>
   <div class="cl-new"><strong style="font-size:0.7rem;color:var(--success);">NEW</strong>
-  <ul><li><span style="color:#ffa726;">[2026/10/31]</span> รายการยา รพ. — <strong>แสดงรายการแนะนำชื่อยาขณะพิมพ์</strong> เหมือนช่องค้นหาหลัก (สูงสุด 8 รายการ ไฮไลต์ส่วนที่ตรง ชื่อขึ้นต้นตรงมาก่อน) ดึงจากชื่อยาและชื่อการค้าในรายการยา คลิกหรือใช้ลูกศร + Enter เพื่อเลือก, Esc เพื่อปิด</li>
+  <ul><li><span style="color:#ffa726;">[2026/12/29]</span> Diazepam Sedation ก่อนหัตถการ (IV): เพิ่ม<strong>คำเตือนว่า "ทุก 3-5 ชั่วโมง" รอตรวจสอบกับต้นฉบับ</strong> — ข้อความ QSNICH เดิมคงไว้ไม่เปลี่ยน</li>
+    <li><span style="color:#ffa726;">[2026/12/29]</span> Diazepam Sedation ก่อนหัตถการ (IV): Reverse แสดง <strong>MAX total dose เป็น mg ตามน้ำหนัก</strong> (0.25 mk เช่น 25.5 kg = 6.4 mg รวมทุกครั้ง) เดิมมีแค่ข้อความ 0.25 mk ใน note</li>
+    <li><span style="color:#ffa726;">[2026/11/08]</span> <strong>Audit รอบ 2 — คำนวณจริงที่ 3/7/12/20/50 kg เทียบรูป QSNICH ทั้ง 54 ใบ แล้วแก้ทุกจุด</strong>: 🔴 Levetiracetam load neonate 60 → <strong>20-30 mk</strong> · Prednisolone เพิ่มเพดาน mg/day ทุก indication (asthma 20/30/40 ตามอายุ, maint/Kawasaki/nephrotic 60, anaphylaxis 40, relapse 80) + taper วันเว้นวัน 1.5 mk (MAX 40) + frequent relapses · Amoxicillin MAX 500 mg/dose (mild &gt;3 เดือน, severe), CAP 4 g/day, GAS 1 g/day, sinusitis/endocarditis 2 g/dose + อายุขั้นต่ำ · Acyclovir oral genital ครั้งแรก MAX 1,200 mg/day · Chloral hydrate แยก 5 indication ตามรูป (sedation 25-50 mk/<em>day</em> MAX 500 mg/dose, หัตถการ/EEG total MAX 1 g infants / 2 g children) · Diazepam PR 0.2-0.5 mk MAX 20 mg · ระบบเตือน Reverse: ยาคิดต่อวันที่มี MAX ต่อครั้งเคยเทียบยอดต่อวันกับ MAX ต่อครั้ง (Cloxacillin/Dicloxacillin ขนาดถูกแต่ขึ้น 🔴) — แก้แล้ว · ยาฉีดหน่วย gm/vial (Cloxacillin, Ampicillin, Cefazolin, Ceftriaxone, Augmentin IV, Acyclovir IV, Cefotaxime, Ceftazidime) ช่องกรอกเขียนหน่วยไม่ตรงกับที่ระบบคิด — เปลี่ยนเป็นกรอก mg และยอดจ่ายนับเป็น vial · 🟠 ระบบ <code>maxDay</code> ใช้ได้ทุกแบบ (รวมยาต่อครั้ง) และใช้กับ Ibuprofen 1,200, Omeprazole 40, Diclofenac 150, Cefdinir 600, Cefixime 400, MoM 4,800, Clindamycin oral 1,800, Valproate 1,500, Ceftriaxone 2-4 g, Metronidazole, Paracetamol 4,000/3,750 mg/day · Ondansetron tab ใช้ขนาด oral ตามน้ำหนัก/อายุ (เดิมใช้ขนาดฉีด) · Hydrocortisone anti-inflam IV 1-5 mk/day q12-24hr + adolescent 15-240 mg · Midazolam conscious sedation เด็กชี้ไป Pre-op/Procedure IV · Salbutamol NEB Min 2.5 mg/dose · Al(OH)₃ 50-150 mk/<em>day</em> · Paracetamol IV ≥50 kg 1,000 mg · 🟡 แสดงขนาดเฉพาะอายุ/น้ำหนักที่รูประบุ (<code>ageMinMo/wtMinKg</code>…): Ibuprofen ≥6 เดือน, Valproate ≥2 ปี, Cefixime ≥6 เดือน, Norfloxacin &gt;6 เดือน, CPM oral ≥2 ปี / IV ≥1 เดือน, Augmentin tab/IV ตามช่วงน้ำหนัก, ยาเฉพาะ neonate/ผู้ใหญ่ใน Hydrocortisone ฯลฯ · Metoclopramide neonate MAX 0.15 mk + PONV / postpyloric · ยอดรวม/วันไม่เกิน MAX × จำนวนครั้ง · infusion แสดงเป็น /hr · Ondansetron CVS ≤3 dose/day · ตาราง: Levetiracetam load NB, Prednisolone, Diazepam PR, Chloral, Amoxicillin, Cefdinir, Cefixime, Clindamycin cap, Norfloxacin (MAX 400 mg/<em>dose</em>), Valproate, Diclofenac ใส่เพดานแล้ว</li>
+    <li><span style="color:#ffa726;">[2026/11/07]</span> <strong>Audit เทียบรูป QSNICH ทั้ง 54 ใบ — แก้ 15 จุดที่ไม่ตรง</strong>: 🔴 <strong>Morphine syr</strong> MAX 0.3 <em>mg</em>/dose → ตามรูปคือ initial max 0.3 <em>mg/kg</em> (เดิมเด็ก 20 kg ได้ safe range 0.3 mg ต่ำไป 13-33 เท่า) + แบ่ง &lt;50 kg 0.2-0.5 mk / ≥50 kg 15-20 mg · 🔴 <strong>Dexamethasone cerebral edema</strong> เดิมคิด 1-2 mk/<em>dose</em> ทุก 4-6 ชม. → แยกเป็น "เริ่ม" 1-2 mk ครั้งเดียว และ "ต่อเนื่อง" 1-2 mk/<em>day</em> (MAX 16 mg/day) · Morphine inj: neonate ลบ MAX 0.3 mg (ใช้ 0.1 mk ตามรูป) + usual MAX ตามอายุ (2/4/8/10 mg) + ≥50 kg 5-8 mg · Dexamethasone airway edema neonate: MAX 1.5 mg/<em>dose</em> → 1.5 mg/kg/<em>day</em> · CPM IV 1-5 เดือน: บังคับ MAX 2.5 mg · Diazepam status epilepticus neonate: ลบขนาด 0.2-0.5 mk (QSNICH ไม่ระบุ) · Fentanyl acute pain/continuous: ช่วงอายุตามรูป (infants, &lt;2 ปี, วัยรุ่น 12-17 ปี) ลบช่วง 2-17 ปี 0.5-2 mcg/kg ที่ไม่มีในรูป · GG: ใช้ช่วงตามรูป (50-100 / 100-200 / 200-400 mg) แทนค่ากลางค่าเดียว · Buscopan: IV 6-11 ปี, IV/oral bowel colic 5-17 ปี คำนวณได้แล้ว · Ondansetron CINV แยก highly / moderately (MAX 8 mg, q12hr) / low (0.3 mk) · Phenytoin oral +12-17 ปี · ตาราง: Cefazolin 50-100 → 25-100 mk/day, Omeprazole cap 0.5-2 → 0.7-4 mk/day และ IV เป็นต่อ dose · Alum milk ถอดป้าย Ref QSNICH (รูปมีแค่ Al(OH)₃ tab) · เพิ่ม <code>maxDay</code> (mg/วัน) ให้ indication แบบต่อวัน — ช่วงที่แสดงถูกจำกัดและขึ้น 🔴 เมื่อเกิน (ใช้กับ Dexamethasone cerebral edema MAX 16 mg/day)</li>
+    <li><span style="color:#ffa726;">[2026/11/07]</span> Reverse — ช่วงขนาดยาที่ต่ำสุดเท่ากับสูงสุด แสดงเป็นค่าเดียว เช่น Domperidone N/V "Safe range: 0.25 mg/kg/dose" และ "ขนาด: 0.8 mL" แทน "0.25–0.25" และ "Min: 0.8 — Max: 0.8" (ค่าตรงกับ QSNICH อยู่แล้ว แก้เฉพาะการแสดงผล)</li>
+    <li><span style="color:#ffa726;">[2026/10/31]</span> รายการยา รพ. — <strong>แสดงรายการแนะนำชื่อยาขณะพิมพ์</strong> เหมือนช่องค้นหาหลัก (สูงสุด 8 รายการ ไฮไลต์ส่วนที่ตรง ชื่อขึ้นต้นตรงมาก่อน) ดึงจากชื่อยาและชื่อการค้าในรายการยา คลิกหรือใช้ลูกศร + Enter เพื่อเลือก, Esc เพื่อปิด</li>
     <li><span style="color:#ffa726;">[2026/10/31]</span> รายการยา รพ. — <strong>เพิ่มช่องค้นหา</strong> พร้อมปุ่ม CLEAR กรองรายการทันทีที่พิมพ์ ค้นจากชื่อยา รูปแบบยา หมวด และชื่อการค้า · ช่องค้นหาและปุ่มเลือกอยู่กับที่เมื่อเลื่อนรายการ · ระหว่างค้นหา ปุ่มเปลี่ยนเป็น "เลือกที่พบ (N)" / "ยกเลิกที่พบ (N)" และมีผลเฉพาะยาที่แสดงอยู่</li>
     <li><span style="color:#ffa726;">[2026/10/30]</span> <strong>Acyclovir susp แก้ความแรงเป็น 20 mg/mL (20 mL)</strong> ตามรูป QSNICH (ยาเตรียมเฉพาะราย) — เดิม 200 mg/5 mL (= 40 mg/mL) ทำให้ปริมาตร mL ที่คำนวณได้เหลือครึ่งเดียวของที่ควรให้ · ผู้ใช้ยืนยันว่า รพ. ใช้ 20 mg/mL</li>
     <li><span style="color:#ffa726;">[2026/10/30]</span> <strong>แก้บั๊ก daily vs ต่อ dose ใน Reverse</strong> — ยาที่ตัวยาเป็น mg/kg/<strong>day</strong> (Cipro, Metronidazole, Clindamycin, Cloxacillin, Cefazolin, Ceftriaxone, Amoxicillin, Phenobarbital maint, Phenytoin maint, Omeprazole) เดิมบังคับให้ <em>ทุก</em> indication เป็นต่อวัน ทำให้ indication ที่ QSNICH ให้เป็น <strong>ต่อ dose</strong> (เช่น Cipro UTI 10-20 mk/dose, Metronidazole C. diff / H. pylori, Neonate, Endocarditis/Surgical px, Phenobarbital sedative) คำนวณช่วงปลอดภัยต่ำไป 2-4 เท่า → เพิ่ม <code>isDailyCtx()</code> ให้ <code>daily</code> ของ indication มีผลเหนือตัวยา และระบุ <code>daily:false</code> ใน indication ต่อ dose ทั้งหมด</li>
@@ -2173,11 +2178,12 @@ const paraNote = 'Fever/pain (oral): 10-15 mk/dose ทุก 4-6 ชม. ไม�
 const paraInds = [
   {label:'ลดไข้/แก้ปวด (oral)', minD:10, maxD:15, maxDayMk:75, iv:'q 4-6 hr',
    byAge:[{minMo:0, maxMo:0, minD:10, maxD:15, maxDayMk:60, note:'Neonate: GA 33-37 wk หรือ term &lt;10 วัน 10-15 mk ทุก 6 ชม. (MAX 60 mk/day) | GA 28-32 wk 10-12 mk ทุก 6-8 ชม. (MAX 40 mk/day) | term ≥10 วัน 10-15 mk ทุก 4-6 ชม. (MAX 75 mk/day)'},
-          {minMo:1, maxMo:9999, minD:10, maxD:15, maxDayMk:75, note:'Infants, Children &amp; Adolescents: 10-15 mk/dose ทุก 4-6 ชม. ไม่เกิน 5 ครั้ง/24 ชม. (MAX 75 mk/day และ 4,000 mg/day)'}]},
+          {minMo:1, maxMo:9999, minD:10, maxD:15, maxDayMk:75, maxDay:4000, note:'Infants, Children &amp; Adolescents: 10-15 mk/dose ทุก 4-6 ชม. ไม่เกิน 5 ครั้ง/24 ชม. (MAX 75 mk/day และ 4,000 mg/day)'}]},
   {label:'IV', minD:10, maxD:15, maxDayMk:75, iv:'q 6 hr',
    byAge:[{minMo:0, maxMo:0, minD:10, maxD:20, maxDayMk:40, note:'Neonate: load 20 mk แล้วตาม PMA — 28-32 wk 10 mk q12hr (MAX 22.5 mk/d) | 33-36 wk 10 mk q8hr (MAX 40 mk/d) | ≥37 wk 10 mk q6hr (MAX 40 mk/d)'},
           {minMo:1, maxMo:23, minD:15, maxD:15, maxDayMk:60, note:'Infants &amp; Children &lt;2 ปี: 15 mk/dose ทุก 6 ชม. (MAX 60 mk/day)'},
-          {minMo:24, maxMo:9999, minD:15, maxD:15, maxDayMk:75, maxDose:1000, note:'≥2 ปี &lt;50 kg: 15 mk/dose ทุก 6 ชม. (MAX 75 mk/day, 3,750 mg/day) | ≥50 kg: 1,000 mg ทุก 6 ชม. (MAX 4,000 mg/day)'}]},
+          {minKg:50, fixedMg:1000, maxDay:4000, note:'≥50 kg: 1,000 mg ทุก 6 ชม. (MAX 1,000 mg/dose และ 4,000 mg/day)'},
+           {minMo:24, maxMo:9999, minD:15, maxD:15, maxDayMk:75, maxDose:1000, maxDay:3750, note:'≥2 ปี &lt;50 kg: 15 mk/dose ทุก 6 ชม. (MAX 75 mk/day, 3,750 mg/day) | ≥50 kg: 1,000 mg ทุก 6 ชม. (MAX 4,000 mg/day)'}]},
   {label:'PDA closure (GA ≤34 wk)', minD:15, maxD:15, iv:'q 6 hr', note:'GA ≤34 สัปดาห์: 15 mk/dose ทุก 6 ชม. นาน 3 วัน (บางการศึกษาให้ 2-7 วัน)'}
 ];
 // Dicloxacillin — QSNICH
@@ -2206,18 +2212,18 @@ const cefazInds = [
 // Ceftriaxone — QSNICH
 const ceftriNote = '⚠️ ห้ามใช้ในทารกแรกเกิดที่คลอดก่อนกำหนด, มี hyperbilirubinemia หรือได้รับสารน้ำที่มีแคลเซียม (รวม parenteral nutrition)<br>Neonate: sepsis 50 mk q24hr | meningitis load 100 mk แล้ว 80-100 mk q24hr<br>S. pneumoniae invasive: CNS 100 mk/day | non-CNS 50-75 mk/day แบ่งทุก 12-24 ชม. (MAX 2 g/dose, 4 g/day)<br>Adults: 1-2 g ทุก 12-24 ชม.';
 const ceftriInds = [
-  {label:'Mild-moderate', minD:50, maxD:75, daily:true, maxDose:2000, iv:'q 24 hr', note:'50-75 mk/dose วันละครั้ง (MAX 2 g/day)'},
+  {label:'Mild-moderate', minD:50, maxD:75, daily:true, maxDay:2000, iv:'q 24 hr', note:'50-75 mk/dose วันละครั้ง (MAX 2 g/day)'},
   {label:'Pneumonia', minD:50, maxD:100, daily:true, iv:'q 12-24 hr', note:'50-100 mk/day แบ่งทุก 12-24 ชม.'},
-  {label:'Severe / Meningitis', minD:100, maxD:100, daily:true, maxDose:2000, iv:'q 12-24 hr', note:'100 mk/day แบ่งทุก 12 หรือ 24 ชม. (MAX 4 g/day)<br>S. pneumoniae CNS: 100 mk/day (MAX 2 g/dose, 4 g/day)'},
-  {label:'S. pneumoniae invasive (CNS)', minD:100, maxD:100, daily:true, iv:'q 12-24 hr', note:'CNS infection: 100 mk/day แบ่งทุก 12-24 ชม. (MAX 2 g/dose, 4 g/day)'},
-  {label:'S. pneumoniae invasive (non-CNS)', minD:50, maxD:75, daily:true, iv:'q 12-24 hr', note:'Non-CNS infection: 50-75 mk/day แบ่งทุก 12-24 ชม. (MAX 2 g/dose, 4 g/day)'},
+  {label:'Severe / Meningitis', minD:100, maxD:100, daily:true, maxDay:4000, iv:'q 12-24 hr', note:'100 mk/day แบ่งทุก 12 หรือ 24 ชม. (MAX 4 g/day)<br>S. pneumoniae CNS: 100 mk/day (MAX 2 g/dose, 4 g/day)'},
+  {label:'S. pneumoniae invasive (CNS)', minD:100, maxD:100, daily:true, maxDose:2000, maxDay:4000, iv:'q 12-24 hr', note:'CNS infection: 100 mk/day แบ่งทุก 12-24 ชม. (MAX 2 g/dose, 4 g/day)'},
+  {label:'S. pneumoniae invasive (non-CNS)', minD:50, maxD:75, daily:true, maxDose:2000, maxDay:4000, iv:'q 12-24 hr', note:'Non-CNS infection: 50-75 mk/day แบ่งทุก 12-24 ชม. (MAX 2 g/dose, 4 g/day)'},
   {daily:false, label:'UTI', minD:50, maxD:50, maxDose:2000, iv:'q 24 hr', note:'50 mk/dose วันละครั้ง (MAX 2 g/dose)'},
   {label:'Neonate', minD:50, maxD:100, daily:true, iv:'q 24 hr', note:'Sepsis 50 mk ทุก 24 ชม. | Meningitis: load 100 mk แล้ว 80-100 mk ทุก 24 ชม. — ดูข้อห้ามใช้ด้านบน'}
 ];
 // Clindamycin — QSNICH
 const clindaNote = 'Oral (Infants &amp; Children): 10-40 mk/day แบ่งทุก 6-8 ชม. (MAX 1.8 g/day)<br>IM/IV: mild-moderate 20 mk/day | severe 40 mk/day แบ่งทุก 6-8 ชม. (MAX 4.8 g/day)<br>Endocarditis px (แพ้ penicillin): 20 mk ก่อนหัตถการ 30-60 นาที (MAX 600 mg/dose)<br>Surgical px (แพ้ beta-lactam): 10 mk/dose ก่อน 60 นาที และซ้ำถ้าผ่าตัดนานเกิน 6 ชม. (MAX 900 mg/dose)<br>Neonate: 5-7.5 mk/dose — PMA ≤29 wk q12hr (&gt;28 วัน q8hr) | 30-36 wk q12hr (&gt;14 วัน q8hr) | 37-44 wk q12hr (&gt;7 วัน q8hr) | ≥45 wk q6hr<br>Adolescents/Adults: oral 600-1,800 mg/day แบ่ง 2-4 ครั้ง (MAX 2.4 g/day) | IM/IV 600-2,700 mg/day (MAX 4.8 g/day)';
 const clindaOralInds = [
-  {label:'Oral ทั่วไป', minD:10, maxD:40, daily:true, iv:'q 6-8 hr', note:'Infants &amp; Children: 10-40 mk/day แบ่งทุก 6-8 ชม. (MAX 1.8 g/day)'},
+  {label:'Oral ทั่วไป', minD:10, maxD:40, daily:true, maxDay:1800, iv:'q 6-8 hr', note:'Infants &amp; Children: 10-40 mk/day แบ่งทุก 6-8 ชม. (MAX 1.8 g/day)'},
   {daily:false, label:'Endocarditis px', minD:20, maxD:20, maxDose:600, iv:'single', note:'แพ้ penicillin: 20 mk ก่อนทำหัตถการ 30-60 นาที (MAX 600 mg/dose)'}
 ];
 const clindaIvInds = [
@@ -2229,14 +2235,14 @@ const clindaIvInds = [
 // Metronidazole — QSNICH
 const metroNote = 'Oral ทั่วไป: 15-50 mk/day แบ่งวันละ 3 ครั้ง (MAX 2,250 mg/day)<br>IV ทั่วไป: 22.5-40 mk/day แบ่งวันละ 3-4 ครั้ง (MAX 4 g/day)<br>Neonate: load 15 mk แล้ว maintenance ตาม PMA — 24-25 wk 7.5 mk q24hr | 26-27 wk 10 mk q24hr | 28-33 wk 7.5 mk q12hr | 34-40 wk 7.5 mk q8hr | &gt;40 wk 7.5 mk q6hr<br>Tetanus: 30 mk/day แบ่งวันละ 4 ครั้ง นาน 7-10 วัน (MAX 4 g/day) | Trichomoniasis: &lt;45 kg 45 mk/day ÷3 นาน 7 วัน (MAX 2 g/day), ≥45 kg 2 g ครั้งเดียว หรือ 500 mg bid นาน 7 วัน | Bacterial vaginosis (&gt;45 kg): 500 mg bid นาน 7 วัน<br>PD: exit-site/tunnel infection 10 mk/dose tid (MAX 500 mg/dose) | peritonitis px IV 10 mk (MAX 1 g) ร่วมกับ cefazolin, treatment oral 10 mk/dose tid (MAX 1,200 mg/day)<br>STD px หลังถูกล่วงละเมิดทางเพศ (Adolescents): 2,000 mg ครั้งเดียว<br>ไตบกพร่อง: GFR &lt;10 → 4 mk/dose ทุก 6 ชม. | IHD/PD เหมือนกัน | CRRT ไม่ปรับ<br>ตับบกพร่องรุนแรง (Child-Pugh C): ลดขนาดยาลง 50%';
 const metroOralInds = [
-  {label:'ทั่วไป (oral)', minD:15, maxD:50, daily:true, maxDose:750, iv:'q 8 hr', note:'15-50 mk/day แบ่งวันละ 3 ครั้ง (MAX 2,250 mg/day)'},
+  {label:'ทั่วไป (oral)', minD:15, maxD:50, daily:true, maxDay:2250, iv:'q 8 hr', note:'15-50 mk/day แบ่งวันละ 3 ครั้ง (MAX 2,250 mg/day)'},
   {daily:false, label:'C. difficile (non-severe)', minD:7.5, maxD:7.5, maxDose:500, iv:'q 6-8 hr', note:'Children: 7.5 mk/dose (MAX 500 mg/dose) วันละ 3-4 ครั้ง นาน 10 วัน | Infants mild-moderate 7.5 mk/dose ทุก 6 ชม. นาน 10 วัน'},
   {daily:false, label:'H. pylori', minD:10, maxD:15, maxDose:500, iv:'q 12 hr', note:'10-15 mk/dose วันละ 2 ครั้ง (MAX 500 mg/dose) นาน 14 วัน ร่วมกับ Amoxicillin และ PPI'},
   {label:'Ulcerative colitis / pouchitis', minD:20, maxD:30, daily:true, maxDose:500, iv:'q 8 hr', note:'Ulcerative colitis, pouchitis, persistent: 20-30 mk/day แบ่งวันละ 3 ครั้ง (MAX 500 mg/dose) นาน 14 วัน อาจให้ร่วมกับ ciprofloxacin หรือ oral budesonide'},
   {daily:false, label:'Crohn perianal (induction)', minD:7.5, maxD:7.5, maxDose:500, iv:'q 8 hr', note:'Crohn disease, perianal: 7.5 mk/dose (MAX 500 mg/dose) วันละ 3 ครั้ง นาน 6 สัปดาห์ อาจให้ร่วมกับ ciprofloxacin'},
-  {label:'Tetanus', minD:30, maxD:30, daily:true, iv:'q 6 hr', note:'30 mk/day แบ่งวันละ 4 ครั้ง นาน 7-10 วัน (MAX 4 g/day)'},
+  {label:'Tetanus', minD:30, maxD:30, daily:true, maxDay:4000, iv:'q 6 hr', note:'30 mk/day แบ่งวันละ 4 ครั้ง นาน 7-10 วัน (MAX 4 g/day)'},
   {daily:false, label:'PD catheter exit-site/tunnel', minD:10, maxD:10, maxDose:500, iv:'q 8 hr', note:'Catheter (peritoneal dialysis) exit-site หรือ tunnel infection: 10 mk/dose วันละ 3 ครั้ง (MAX 500 mg/dose)'},
-  {daily:false, label:'Peritonitis (PD) treatment', minD:10, maxD:10, iv:'q 8 hr', note:'10 mk/dose แบ่งให้วันละ 3 ครั้ง (MAX 1,200 mg/day)'},
+  {daily:false, label:'Peritonitis (PD) treatment', minD:10, maxD:10, maxDay:1200, iv:'q 8 hr', note:'10 mk/dose แบ่งให้วันละ 3 ครั้ง (MAX 1,200 mg/day)'},
   {label:'Trichomoniasis', iv:'q 8 hr', note:'Children &lt;45 kg: 45 mk/day แบ่งวันละ 3 ครั้ง นาน 7 วัน (MAX 2 g/day) | ≥45 kg &amp; Adolescents: 2,000 mg ครั้งเดียว หรือ 500 mg วันละ 2 ครั้ง นาน 7 วัน',
    byAge:[{maxKg:44.99, minD:45, maxD:45, daily:true, iv:'q 8 hr', note:'Children &lt;45 kg: 45 mk/day แบ่งวันละ 3 ครั้ง นาน 7 วัน (MAX 2 g/day)'},
           {daily:false, minKg:45, minTotal:500, maxTotal:2000, iv:'single', note:'Children ≥45 kg &amp; Adolescents: 2,000 mg ครั้งเดียว หรือ 500 mg วันละ 2 ครั้ง นาน 7 วัน'}]},
@@ -2246,11 +2252,11 @@ const metroOralInds = [
   {daily:false, label:'Surgical px colorectal (oral)', minD:15, maxD:15, maxDose:1000, iv:'q 4 hr', note:'Children &amp; Adolescents: 15 mk/dose (MAX 1 g/dose) ทุก 3-4 ชม. รวม 3 ครั้ง ร่วมกับยาปฏิชีวนะที่เหมาะสม'}
 ];
 const metroIvInds = [
-  {label:'ทั่วไป (IV)', minD:22.5, maxD:40, daily:true, iv:'q 6-8 hr', note:'22.5-40 mk/day แบ่งวันละ 3-4 ครั้ง (MAX 4 g/day)'},
+  {label:'ทั่วไป (IV)', minD:22.5, maxD:40, daily:true, maxDay:4000, iv:'q 6-8 hr', note:'22.5-40 mk/day แบ่งวันละ 3-4 ครั้ง (MAX 4 g/day)'},
   {label:'Intra-abdominal', minD:30, maxD:40, daily:true, maxDose:500, iv:'q 8 hr', note:'30-40 mk/day แบ่งวันละ 3 ครั้ง (MAX 500 mg/dose)'},
   {label:'Appendicitis (perforated)', minD:30, maxD:30, daily:true, maxDose:1500, iv:'q 8 hr', note:'Divided: 30 mk/day แบ่งวันละ 3 ครั้ง | OD: 30 mk/dose วันละ 1 ครั้ง (MAX 1,500 mg/dose) ร่วมกับ Ceftriaxone'},
   {daily:false, label:'Surgical px', minD:15, maxD:15, maxDose:500, iv:'single', note:'Children &amp; Adolescents: 15 mk/dose ก่อนทำหัตถการ 30-60 นาที (MAX 500 mg)<br>Neonates: &lt;1.2 kg 7.5 mk ครั้งเดียว | ≥1.2 kg 15 mk ครั้งเดียว 60 นาทีก่อนทำหัตถการ'},
-  {label:'Tetanus', minD:30, maxD:30, daily:true, iv:'q 6 hr', note:'30 mk/day แบ่งวันละ 4 ครั้ง นาน 7-10 วัน (MAX 4 g/day)'},
+  {label:'Tetanus', minD:30, maxD:30, daily:true, maxDay:4000, iv:'q 6 hr', note:'30 mk/day แบ่งวันละ 4 ครั้ง นาน 7-10 วัน (MAX 4 g/day)'},
   {daily:false, label:'C. difficile (severe)', minD:10, maxD:10, maxDose:500, iv:'q 8 hr', note:'Severe/fulminant, initial: 10 mk/dose ทุก 8 ชม. นาน 10 วัน (MAX 500 mg/dose) ร่วมกับ oral หรือ rectal vancomycin | Infants mild-moderate 7.5 mk/dose ทุก 6 ชม.'},
   {daily:false, label:'Peritonitis (PD) px', minD:10, maxD:10, maxDose:1000, iv:'single', note:'Prophylaxis: 10 mk/dose (MAX 1 g/dose) ร่วมกับ cefazolin ก่อนทำหัตถการ'},
   {daily:false, label:'Neonate', minD:7.5, maxD:15, iv:'q 8-12 hr', note:'Load 15 mk แล้ว maintenance ตาม PMA: 24-25 wk 7.5 mk q24hr | 26-27 wk 10 mk q24hr | 28-33 wk 7.5 mk q12hr | 34-40 wk 7.5 mk q8hr | &gt;40 wk 7.5 mk q6hr'}
@@ -2272,9 +2278,9 @@ const norfloxNote = 'ข้อมูลการใช้ในเด็กย�
 // Omeprazole — QSNICH
 const omepNote = 'กินก่อนอาหารอย่างน้อย 30 นาที<br>Erosive esophagitis (ตามน้ำหนัก): 3-&lt;5 kg 2.5 mg | 5-&lt;10 kg 5 mg | 10-&lt;20 kg 10 mg | ≥20 kg 20 mg — วันละ 1 ครั้ง<br>GERD (oral): Neonates 0.5-1.5 mk/dose วันละ 1 ครั้ง | Infants-Adolescents 0.7-4 mk/day วันละ 1 ครั้ง (MAX 40 mg/day) — critical 1.5-2 mk/dose ทุก 6-8 ชม.<br>H. pylori: 15-&lt;25 kg 20 mg bid | 25-&lt;34 kg 30 mg bid | ≥34 kg 40 mg bid นาน 14 วัน<br>IV (BNF): 1 เดือน-11 ปี 0.5 mk/dose (MAX 20 mg) ทุก 24 ชม. อาจเพิ่มถึง 2 mk/dose (MAX 40 mg) | 12-17 ปี 40 mg ทุก 24 ชม.';
 const omepInds = [
-  {label:'GERD (oral)', minD:0.7, maxD:4, daily:true, maxDose:40, iv:'q 24 hr',
-   byAge:[{minMo:0, maxMo:0, minD:0.5, maxD:1.5, maxDose:40, note:'Neonates: 0.5-1.5 mk/dose วันละ 1 ครั้ง'},
-          {minMo:1, maxMo:9999, minD:0.7, maxD:4, daily:true, maxDose:40, note:'Infants, Children &amp; Adolescents: 0.7-4 mk/day วันละ 1 ครั้ง (MAX 40 mg/day) นาน 4-8 สัปดาห์ | critical 1.5-2 mk/dose ทุก 6-8 ชม.'}]},
+  {label:'GERD (oral)', minD:0.7, maxD:4, daily:true, maxDay:40, iv:'q 24 hr',
+   byAge:[{minMo:0, maxMo:0, daily:false, minD:0.5, maxD:1.5, maxDose:40, note:'Neonates: 0.5-1.5 mk/dose วันละ 1 ครั้ง'},
+          {minMo:1, maxMo:9999, minD:0.7, maxD:4, daily:true, maxDay:40, note:'Infants, Children &amp; Adolescents: 0.7-4 mk/day วันละ 1 ครั้ง (MAX 40 mg/day) นาน 4-8 สัปดาห์ | critical 1.5-2 mk/dose ทุก 6-8 ชม.'}]},
   {label:'Erosive esophagitis (ตามน้ำหนัก)', iv:'q 24 hr', note:'คิดขนาดตามน้ำหนักตัว — 3-&lt;5 kg 2.5 mg | 5-&lt;10 kg 5 mg | 10-&lt;20 kg 10 mg | ≥20 kg 20 mg วันละ 1 ครั้ง',
    byAge:[{minKg:3, maxKg:4.99, fixedMg:2.5, note:'3 ถึง &lt;5 kg: 2.5 mg วันละ 1 ครั้ง'},
           {minKg:5, maxKg:9.99, fixedMg:5, note:'5 ถึง &lt;10 kg: 5 mg วันละ 1 ครั้ง'},
@@ -2284,7 +2290,9 @@ const omepInds = [
    byAge:[{minKg:15, maxKg:24.99, fixedMg:20, note:'15 ถึง &lt;25 kg: 20 mg วันละ 2 ครั้ง'},
           {minKg:25, maxKg:33.99, fixedMg:30, note:'25 ถึง &lt;34 kg: 30 mg วันละ 2 ครั้ง'},
           {minKg:34, maxKg:9999, fixedMg:40, note:'≥34 kg: 40 mg วันละ 2 ครั้ง'}]},
-  {daily:false, label:'IV (BNF)', minD:0.5, maxD:2, maxDose:40, iv:'q 24 hr', note:'1 เดือน-11 ปี: 0.5 mk/dose (MAX 20 mg) ทุก 24 ชม. อาจเพิ่มถึง 2 mk/dose (MAX 40 mg) | 12-17 ปี: 40 mg ทุก 24 ชม.'}
+  {daily:false, label:'IV (BNF)', minD:0.5, maxD:2, maxDose:40, iv:'q 24 hr', ageMinMo:1, gateNote:'BNF ระบุขนาด IV ตั้งแต่อายุ 1 เดือน',
+   byAge:[{maxMo:143, note:'1 เดือน-11 ปี: 0.5 mk/dose (MAX 20 mg) อาจเพิ่มถึง 2 mk/dose (MAX 40 mg) ทุก 24 ชม.'},
+          {minMo:144, fixedMg:40, note:'12-17 ปี: 40 mg ทุก 24 ชม.'}], note:'1 เดือน-11 ปี: 0.5 mk/dose (MAX 20 mg) ทุก 24 ชม. อาจเพิ่มถึง 2 mk/dose (MAX 40 mg) | 12-17 ปี: 40 mg ทุก 24 ชม.'}
 ];
 // Diclofenac / Celecoxib / Loperamide / Methylprednisolone / Milk of Magnesia — QSNICH
 const nacInd = [{label:'Mucolytic (PO)', minTotal:50, maxTotal:100, iv:'tid-qid', note:'Mucolytic (QSNICH): 50-100 mg/dose วันละ 3-4 ครั้ง ทุกอายุ'}];
@@ -2313,7 +2321,7 @@ const loperamideInds = [
           {minMo:72, maxMo:107, minKg:21, maxKg:26.99, fixedMg:1, maxDay:4, note:'6-8 ปี (21-&lt;27 kg): เริ่ม 2 mg แล้ว 1 mg ทุกครั้งที่ถ่ายเหลว (MAX 4 mg/day)'},
           {minMo:108, maxMo:143, minKg:27.1, maxKg:43, fixedMg:1, maxDay:6, note:'9-11 ปี (27.1-43 kg): เริ่ม 2 mg แล้ว 1 mg ทุกครั้งที่ถ่ายเหลว (MAX 6 mg/day)'},
           {minMo:144, maxMo:9999, fixedMg:2, maxDay:8, note:'&gt;12 ปี &amp; Adolescents: เริ่ม 4 mg แล้ว 2 mg/dose (MAX 8 mg/day)'}]},
-  {label:'Chronic diarrhea', minD:0.08, maxD:0.24, daily:true, maxDose:2, iv:'q 8-12 hr', note:'Infants ≥2 เดือน &amp; Children: 0.08-0.24 mk/day แบ่งวันละ 2-3 ครั้ง (MAX 2 mg/dose)'}
+  {label:'Chronic diarrhea', minD:0.08, maxD:0.24, daily:true, maxDose:2, iv:'q 8-12 hr', ageMinMo:2, gateNote:'QSNICH ระบุขนาดตั้งแต่อายุ 2 เดือน', note:'Infants ≥2 เดือน &amp; Children: 0.08-0.24 mk/day แบ่งวันละ 2-3 ครั้ง (MAX 2 mg/dose)'}
 ];
 const methylpredNote = 'Anti-inflammatory/immunosuppressive (IV, IM): 0.11-1.6 mk/day แบ่งวันละ 3-4 ครั้ง<br>Pneumocystis pneumonia (IV): Infants &amp; Children วันที่ 1-7 1 mk q6hr → 8-9 1 mk bid → 10-11 0.5 mk bid → 12-16 1 mk qd | Adolescents วันที่ 1-5 30 mg bid → 6-10 30 mg qd → 11-21 15 mg qd<br>Anaphylaxis: 1-2 mk/dose ทุก 6 ชม. (MAX 50 mg/dose) | Adults 50-100 mg ทุก 6 ชม.<br>Acute asthma exacerbation (IV): 1 mk/dose ทุก 6 ชม. นาน 3-5 วัน (MAX 60 mg/dose)<br>Status asthmaticus (IV): เริ่ม 2 mk/dose ต่อด้วย 0.5-1 mk/dose ทุก 6 ชม.<br>&quot;Pulse&quot; therapy: 15-30 mk/dose วันละ 1 ครั้ง นาน 3 วัน (MAX 1 g/dose)<br>Lupus nephritis (IV): Children 30 mk/dose วันละ 1 ครั้ง นาน 3 วัน (MAX 1 g/dose)<br>Asthma maintenance (oral): &lt;12 ปี 0.25-2 mk/day (MAX 60 mg/day) วันละครั้งตอนเช้าหรือวันเว้นวัน | &gt;12 ปี 7.5-60 mg/day';
 const methylpredInds = [
@@ -2329,7 +2337,7 @@ const methylpredInds = [
 ];
 const momNote = 'ตามน้ำหนัก: 80-240 mg/kg/day (1-3 mL/kg/day) แบ่งวันละ 1-2 ครั้ง — MAX 4,800 mg/day (60 mL/day)<br>ตามอายุ (NASPGHAN): 2-&lt;6 ปี 5-15 mL/day (MAX 15 mL/day) | 6-&lt;12 ปี 15-30 mL/day (MAX 30 mL/day) | ≥12 ปี 15-60 mL/day (MAX 60 mL/day) — แบ่งวันละ 1-2 ครั้ง<br>⚠️ ระวังในผู้ป่วยไตบกพร่อง (แมกนีเซียมสะสม) — CrCl &lt;25 ควรตรวจระดับ Mg ในเลือด';
 const momInds = [
-  {label:'ท้องผูก (ตามน้ำหนัก)', minD:80, maxD:240, daily:true, iv:'q 12-24 hr', safeRangeText:'80–240 mg/kg/day (1–3 mL/kg/day)', note:'80-240 mg/kg/day (1-3 mL/kg/day) แบ่งวันละ 1-2 ครั้ง — MAX 4,800 mg/day (60 mL/day)'},
+  {label:'ท้องผูก (ตามน้ำหนัก)', minD:80, maxD:240, daily:true, maxDay:4800, iv:'q 12-24 hr', safeRangeText:'80–240 mg/kg/day (1–3 mL/kg/day)', note:'80-240 mg/kg/day (1-3 mL/kg/day) แบ่งวันละ 1-2 ครั้ง — MAX 4,800 mg/day (60 mL/day)'},
   {label:'ท้องผูก (ตามอายุ)', daily:true, iv:'q 12-24 hr', note:'NASPGHAN — QSNICH ระบุขนาดตามอายุตั้งแต่ 2 ปีขึ้นไป',
    byAge:[{minMo:24, maxMo:71, minTotal:400, maxTotal:1200, note:'2-&lt;6 ปี: 5-15 mL/day (MAX 15 mL/day = 1,200 mg/day)'},
           {minMo:72, maxMo:143, minTotal:1200, maxTotal:2400, note:'6-&lt;12 ปี: 15-30 mL/day (MAX 30 mL/day = 2,400 mg/day)'},
@@ -2338,7 +2346,7 @@ const momInds = [
 // Ibuprofen — QSNICH
 const ibuNote = 'ใช้ในอายุ ≥6 เดือนขึ้นไป (Antipyretic/Analgesic)<br>ไตบกพร่อง (เด็ก): eGFR 30-&lt;60 อาจพิจารณาหยุดยาชั่วคราวในผู้มีความเสี่ยงไตวายเฉียบพลัน | eGFR &lt;30 หลีกเลี่ยงการใช้<br>Adult: inflammatory 400-800 mg วันละ 3-4 ครั้ง (MAX 3.2 g/day) | pain/fever 200-400 mg ทุก 4-6 ชม. (MAX 1.2 g/day)';
 const ibuInds = [
-  {label:'ลดไข้/แก้ปวด', minD:5, maxD:10, maxDose:400, maxDayMk:40, iv:'q 6-8 hr',
+  {label:'ลดไข้/แก้ปวด', minD:5, maxD:10, maxDose:400, maxDayMk:40, maxDay:1200, ageMinMo:6, gateNote:'QSNICH ระบุขนาดลดไข้/แก้ปวดตั้งแต่อายุ 6 เดือน', iv:'q 6-8 hr',
    note:'Infants ≥6 เดือน, Children &amp; Adolescents: 5-10 mk/dose ทุก 6-8 ชม.<br>MAX 400 mg/dose และไม่เกิน 40 mk/day หรือ 1,200 mg/day<br>Children &gt;12 ปี: 200 mg ทุก 4-6 ชม.'},
   {label:'ตามอายุ (fixed)', iv:'q 6-8 hr',
    note:'Fixed dosing เฉพาะอายุ 6 เดือน-11 ปี — ให้ทุก 6-8 ชม. ไม่เกินวันละ 4 ครั้ง (อายุอื่นใช้แบบ mg/kg)',
@@ -2349,17 +2357,17 @@ const ibuInds = [
           {minMo:72, maxMo:107, fixedMg:200, maxDay:800, note:'6-8 ปี: 200 mg ทุก 6-8 ชม.'},
           {minMo:108, maxMo:131, fixedMg:250, maxDay:1000, note:'9-10 ปี: 250 mg ทุก 6-8 ชม.'},
           {minMo:132, maxMo:143, fixedMg:300, maxDay:1200, note:'11 ปี: 300 mg ทุก 6-8 ชม.'}]},
-  {label:'JIA', minD:30, maxD:40, daily:true, maxDose:800, iv:'q 6-8 hr',
+  {label:'JIA', minD:30, maxD:40, daily:true, maxDose:800, maxDay:2400, iv:'q 6-8 hr',
    note:'Juvenile idiopathic arthritis — Children &amp; Adolescents: 30-40 mk/day แบ่งวันละ 3-4 ครั้ง (MAX 800 mg/dose หรือ 2,400 mg/day)'},
-  {label:'PDA closure (NB)', minD:5, maxD:10, iv:'single',
+  {label:'PDA closure (NB)', minD:5, maxD:10, iv:'single', ageMaxMo:0, gateNote:'PDA closure ใช้เฉพาะ neonate',
    note:'GA &lt;34 สัปดาห์ น้ำหนักแรกเกิด &lt;1,500 g: เริ่ม 10 mk แล้วตามด้วย 5 mk อีก 2 ครั้ง ที่ 24 และ 48 ชม. หลังให้ยาครั้งแรก'}
 ];
 // GG (Guaifenesin) — QSNICH ให้ขนาดตามช่วงอายุ ใช้ชุดเดียวกันทุก prep
 const ggInds = [
-  {label:'<2yr', minMo:0, maxMo:23, minD:2, maxD:2, iv:'q 4 hr (max 6x/d)', note:'12mk/d÷6 MAX600mg/d'},
-  {label:'2-<6yr', minMo:24, maxMo:71, fixedMg:75, maxDay:600, iv:'q 4 hr (max 6x/d)', note:'50-100mg q4hr MAX600mg/d'},
-  {label:'6-<12yr', minMo:72, maxMo:143, fixedMg:150, maxDay:1200, iv:'q 4 hr (max 6x/d)', note:'100-200mg q4hr MAX1.2g/d'},
-  {label:'≥12yr', minMo:144, maxMo:999, fixedMg:300, maxDay:2400, iv:'q 4 hr (max 6x/d)', note:'200-400mg q4hr MAX2.4g/d'}
+  {label:'<2yr', minMo:0, maxMo:23, minD:2, maxD:2, iv:'q 4 hr (max 6x/d)', note:'≤2 ปี: 12 mg/kg/day แบ่งให้วันละ 6 ครั้ง (= 2 mk/dose)'},
+  {label:'2-<6yr', minMo:24, maxMo:71, minTotal:50, maxTotal:100, iv:'q 4 hr (max 6x/d)', note:'2-&lt;6 ปี: 50-100 mg ทุก 4 ชม. ตามอาการ ไม่เกินวันละ 6 ครั้ง (MAX 600 mg/day)'},
+  {label:'6-<12yr', minMo:72, maxMo:143, minTotal:100, maxTotal:200, iv:'q 4 hr (max 6x/d)', note:'6-&lt;12 ปี: 100-200 mg ทุก 4 ชม. ตามอาการ ไม่เกินวันละ 6 ครั้ง (MAX 1.2 g/day)'},
+  {label:'≥12yr', minMo:144, maxMo:999, minTotal:200, maxTotal:400, iv:'q 4 hr (max 6x/d)', note:'≥12 ปี: 200-400 mg ทุก 4 ชม. ตามอาการ ไม่เกินวันละ 6 ครั้ง (MAX 2.4 g/day)'}
 ];
 const ggAlias = 'Guaifenesin,Guaiphenesin,Glyceryl guaiacolate,Glycerol guaiacolate,GG,GG syrup,GG tab';
 // Antiemetics — QSNICH
@@ -2373,9 +2381,28 @@ const domInds = [
           {minMo:0, maxMo:143, minD:0.25, maxD:0.4, maxDose:20, note:'Neonates-12 ปี: 0.25 mk (MAX 10 mg/dose) วันละ 3 ครั้ง — ถ้าไม่ได้ผลเพิ่มได้ถึง 0.4 mk (MAX 20 mg/dose)'}]}
 ];
 const ondaOralNote ='AGE (oral, Infants &amp; Children 6 เดือน-10 ปี) ครั้งเดียว: 8-15 kg 2 mg | &gt;15-30 kg 4 mg | &gt;30 kg 8 mg<br>เคมีบำบัด (oral): 4-11 ปี 4 mg ก่อนเคมี 30 นาที แล้ว 4 mg ทุก 8 ชม. นาน 1-2 วันหลังให้เคมีครบ | ≥12 ปี 8 mg ก่อนเคมี แล้ว 8 mg ทุก 12 ชม.<br>ช่วง 0.15-0.3 mk/dose (MAX 16 mg/dose) เป็นขนาดของรูปแบบฉีด';
+const metoclGerInd = {label:'GERD', iv:'q 6-8 hr', byAge:[
+  {maxMo:0, minD:0.1, maxD:0.15, iv:'q 6 hr', note:'Neonates: 0.1-0.15 mk/dose ทุก 6 ชม. (MAX 0.15 mk/dose)'},
+  {minMo:1, minD:0.1, maxD:0.2, maxDose:10, note:'Infants, Children &amp; Adolescents: 0.1-0.2 mk/dose ทุก 6-8 ชม. (MAX 10 mg)'}]};
+const metoclIvInds = [metoclGerInd,
+  {label:'PONV prevention (IV)', minD:0.1, maxD:0.5, maxDose:10, iv:'single', note:'0.1-0.5 mk/dose ครั้งเดียวหลัง induction (MAX 10 mg/dose)'},
+  {label:'Postpyloric tube / upper GI (IV ช้าๆ)', iv:'single', byAge:[
+    {maxMo:71, minD:0.1, maxD:0.1, note:'&lt;6 ปี: 0.1 mk ครั้งเดียว'},
+    {minMo:72, maxMo:168, minTotal:2.5, maxTotal:5, note:'6-14 ปี: 2.5-5 mg ครั้งเดียว'},
+    {minMo:169, fixedMg:10, note:'&gt;14 ปี: 10 mg ครั้งเดียว'}]}];
 const metoclNote = 'GERD Infants-Adolescents: 0.1-0.2 mk/dose ทุก 6-8 ชม. (MAX 10 mg/dose)<br>Neonates: 0.1-0.15 mk/dose ทุก 6 ชม. (MAX 0.15 mk/dose)<br>ป้องกันอาเจียนหลังผ่าตัด (IV): 0.1-0.5 mk ครั้งเดียวหลัง induction (MAX 10 mg/dose)<br>ใส่สาย postpyloric / ตรวจ upper GI (IV ช้าๆ): &lt;6 ปี 0.1 mk | 6-14 ปี 2.5-5 mg | &gt;14 ปี 10 mg ครั้งเดียว<br>ไตบกพร่อง: GFR 30-50 หรือ CRRT ให้ 75% | GFR 10-29 ให้ 50% | GFR &lt;10 หรือ HD/PD ให้ 25%<br>⚠️ ขนาดสูง (เคมีบำบัด) ควรให้ diphenhydramine ร่วม เพื่อลดความเสี่ยง extrapyramidal effect';
 // Diazepam — QSNICH
 const diazNote = '⚠️ การให้ IV push อาจทำให้เกิด sudden apnea ได้';
+const chloralInds = [
+  {label:'Neonate: sedation ก่อนหัตถการ', minD:25, maxD:75, iv:'single', ageMaxMo:0, gateNote:'ขนาดนี้สำหรับ neonate — อายุ ≥1 เดือนใช้ indication อื่น', note:'Neonate: 25-75 mk/dose — ระวังการให้ซ้ำ ยาสะสมจนเป็นพิษได้'},
+  {label:'Sedation / anxiety', minD:25, maxD:50, daily:true, maxDose:500, iv:'q 6-8 hr', ageMinMo:1, note:'Infants &amp; Children: 25-50 mk/day แบ่งให้ทุก 6-8 ชม. (MAX 500 mg/dose)'},
+  {label:'ก่อนตรวจ EEG', minD:25, maxD:50, iv:'single', ageMinMo:1, note:'25-50 mk/dose ก่อนตรวจ 30-60 นาที อาจให้ซ้ำใน 30 นาที (total MAX 100 mk หรือ 1 g ใน infants, 2 g ใน children)',
+   byAge:[{maxMo:11, maxDose:1000, note:'Infants: total MAX 1 g'}, {minMo:12, maxDose:2000, note:'Children: total MAX 2 g'}]},
+  {label:'Hypnotic', minD:50, maxD:50, iv:'single', ageMinMo:1, note:'50 mk (MAX 1 g/day ใน infants, 2 g/day ใน children)',
+   byAge:[{maxMo:11, maxDay:1000, note:'Infants: MAX 1 g/day'}, {minMo:12, maxDay:2000, note:'Children: MAX 2 g/day'}]},
+  {label:'Sedation หัตถการไม่เจ็บ', minD:50, maxD:75, iv:'single', ageMinMo:1, note:'50-75 mk/dose ก่อนหัตถการ 30-60 นาที อาจให้ซ้ำใน 30 นาที (total MAX 120 mk หรือ 1 g ใน infants, 2 g ใน children)',
+   byAge:[{maxMo:11, maxDose:1000, note:'Infants: total MAX 1 g'}, {minMo:12, maxDose:2000, note:'Children: total MAX 2 g'}]}
+];
 const diazPrNote = 'QSNICH ระบุขนาดทาง rectal เฉพาะหัวข้อ Adults (ใช้ยาฉีด 5 mg/mL): เริ่ม 0.2-0.5 mk/dose แล้วอาจให้ซ้ำ 0.25 mk/dose ภายใน 10 นาที (MAX 20 mg/dose)<br>⚠️ ขนาด 0.5 mk/dose ทาง PR ในเด็กเป็นข้อมูลเดิมในแอป ไม่มีใน QSNICH';
 // Phenobarbital maintenance — QSNICH แบ่งขนาดตามอายุ
 const phenoMaintInds = [
@@ -2402,7 +2429,7 @@ const leveMaintInds = [
     {minMo:72, maxMo:191, minD:10, maxD:30, note:'≥6-&lt;16 ปี: 10 mk/dose วันละ 2 ครั้ง เพิ่มครั้งละ 10 mk ทุก 2 สัปดาห์ (ขนาดแนะนำ 30 mk วันละ 2 ครั้ง, MAX 3,000 mg/day)'},
     {minMo:192, maxMo:9999, minTotal:500, maxTotal:1500, note:'≥16 ปี: 500 mg วันละ 2 ครั้ง (ขนาดแนะนำ 1,500 mg วันละ 2 ครั้ง)'}
   ]},
-  {label:'Myoclonic (≥12 ปี)', minTotal:500, maxTotal:1500, iv:'q 12 hr', note:'≥12 ปี-Adolescents: 500 mg วันละ 2 ครั้ง เพิ่มครั้งละ 500 mg ทุก 2 สัปดาห์ (ขนาดแนะนำ 1,500 mg วันละ 2 ครั้ง)'},
+  {label:'Myoclonic (≥12 ปี)', minTotal:500, maxTotal:1500, iv:'q 12 hr', ageMinMo:144, gateNote:'QSNICH ระบุขนาด myoclonic ตั้งแต่อายุ 12 ปี', note:'≥12 ปี-Adolescents: 500 mg วันละ 2 ครั้ง เพิ่มครั้งละ 500 mg ทุก 2 สัปดาห์ (ขนาดแนะนำ 1,500 mg วันละ 2 ครั้ง)'},
   {label:'Neonatal seizures', minD:10, maxD:30, daily:true, iv:'q 12 hr', note:'IV 10 mk/day แบ่งวันละ 2 ครั้ง เพิ่มครั้งละ 10 mk ห่างกันอย่างน้อย 3 วัน ถึง 30 mk/day (ชักคุมยากอาจให้ถึง 60 mk/day)<br>Oral: เริ่ม 10 mk/day แบ่งวันละ 1-2 ครั้ง เพิ่มได้ถึง 30 mk/day (MAX 60 mk/day)'}
 ];
 const leveRenalNote = 'ไตบกพร่อง: CrCl &lt;50 ml/min/1.73m² ให้ 50% ของขนาดปกติ | Hemodialysis 50% ทุก 24 ชม. + supplement dose หลังฟอก | CAPD/CRRT 50%';
@@ -2416,7 +2443,7 @@ const phenytMaintInds = [
     {minMo:84, maxMo:119, minD:7, maxD:8, note:'7-9 ปี: 7-8 mk/day'},
     {minMo:120, maxMo:9999, minD:6, maxD:7, note:'10-16 ปี: 6-7 mk/day'}
   ]},
-  {daily:false, label:'Oral focal/generalized', minD:2.5, maxD:5, iv:'q 12 hr', note:'1-11 ปี: เริ่ม 1.5-2.5 mk วันละ 2 ครั้ง ปรับเป็น 2.5-5 mk/dose วันละ 2 ครั้ง (MAX 7.5 mk/dose และไม่เกิน 300 mg/day)<br>12-17 ปี: เริ่ม 75-150 mg วันละ 2 ครั้ง ปรับเป็น 150-200 mg วันละ 2 ครั้ง (MAX 300 mg วันละ 2 ครั้ง)<br>รูปแบบออกฤทธิ์สั้น/เคี้ยว แบ่งทุก 8 ชม. | sustained release ทุก 12-24 ชม.'},
+  {daily:false, label:'Oral focal/generalized', minD:2.5, maxD:5, iv:'q 12 hr', byAge:[{minMo:12, maxMo:143, minD:2.5, maxD:5, note:'1-11 ปี: เริ่ม 1.5-2.5 mk วันละ 2 ครั้ง ปรับเป็น 2.5-5 mk/dose วันละ 2 ครั้ง (MAX 7.5 mk/dose ไม่เกิน 300 mg/day)'}, {minMo:144, maxMo:215, minTotal:75, maxTotal:300, note:'12-17 ปี: เริ่ม 75-150 mg วันละ 2 ครั้ง ปรับเป็น 150-200 mg วันละ 2 ครั้ง (MAX 300 mg วันละ 2 ครั้ง)'}], note:'QSNICH ระบุขนาด oral สำหรับอายุ 1-17 ปี<br>' + '1-11 ปี: เริ่ม 1.5-2.5 mk วันละ 2 ครั้ง ปรับเป็น 2.5-5 mk/dose วันละ 2 ครั้ง (MAX 7.5 mk/dose และไม่เกิน 300 mg/day)<br>12-17 ปี: เริ่ม 75-150 mg วันละ 2 ครั้ง ปรับเป็น 150-200 mg วันละ 2 ครั้ง (MAX 300 mg วันละ 2 ครั้ง)<br>รูปแบบออกฤทธิ์สั้น/เคี้ยว แบ่งทุก 8 ชม. | sustained release ทุก 12-24 ชม.'},
   {label:'Seizure px (TBI)', minD:6, maxD:6, daily:true, iv:'q 8 hr', note:'หลัง load 18 mk: 6 mk/day แบ่งทุก 8 ชม. นาน 48 ชม.'}
 ];
 const phenytNote = 'Therapeutic level (total phenytoin) 10-20 mcg/mL (infant &amp; children) | 8-15 mcg/mL (neonate)<br>⚠️ ไม่ควรให้ทาง IM เนื่องจากดูดซึมทางกล้ามเนื้อไม่ดี';
@@ -2426,7 +2453,9 @@ const phenytNote = 'Therapeutic level (total phenytoin) 10-20 mcg/mL (infant &am
 const acyNote = 'Neonates HSV (IV 20 mk/dose): BW &lt;1 kg PNA ≤14 วัน q12hr, 15-28 วัน q8hr | BW 1-2 kg PNA ≤7 วัน q12hr, 8-28 วัน q8hr | BW &gt;2 kg q8hr — CNS/disseminated ≥21 วัน, skin/mucous 14 วัน<br>Higher doses 15-20 mk/dose q8hr ใน disseminated/CNS infection เพิ่มความเสี่ยง neurotoxicity และ nephrotoxicity — พิจารณาเมื่อ benefit&gt;risk<br>ไตบกพร่อง (IV): CrCl 25-50 ขนาดปกติ q12hr | 10-&lt;25 q24hr | &lt;10 ลด 50% q24hr | IHD 5 mk q24hr หลังฟอก | PD 5 mk q24hr | CRRT 10 mk q12hr<br>ไตบกพร่อง (Oral ≥6 เดือน): 200 mg 5x/d → CrCl &lt;10 200 mg q12hr | 400 mg q12hr → &lt;10 200 mg q12hr | 800 mg 5x/d → CrCl 10-25 800 mg q8hr, &lt;10 800 mg q12hr<br>⚠️ ให้น้ำเพียงพอ และให้ IV นานอย่างน้อย 1 ชม. ป้องกัน crystalluria | หลังเจือจางห้ามแช่ตู้เย็น (ตกตะกอน)';
 const acyOralInds = [
   {label:'HSV orolabial', minD:20, maxD:20, maxDose:800, iv:'qid', note:'Without HIV: 20 mk/dose (MAX 800 mg/dose) วันละ 4 ครั้ง นาน 5-7 วัน (MAX 3,200 mg/day) | 5-times-daily: ≤6 ปี 15 mk/dose (MAX 200 mg/dose) วันละ 5 ครั้ง นาน 5-7 วัน<br>With HIV (mild): Infants, Children 20 mk/dose (MAX 400 mg/dose) วันละ 4 ครั้ง นาน 7-10 วัน | Adolescents 400 mg วันละ 3 ครั้ง นาน 5-10 วัน'},
-  {label:'Genital HSV (first, mild-moderate)', minD:40, maxD:80, daily:true, iv:'tid-qid', note:'Children: 40-80 mk/day แบ่งวันละ 3-4 ครั้ง นาน 7-10 วัน (MAX 1,200 mg/day)<br>Adolescents &amp; Adults: 200 mg วันละ 5 ครั้ง หรือ 400 mg วันละ 3 ครั้ง นาน 7-10 วัน'},
+  {label:'Genital HSV (first, mild-moderate)', minD:40, maxD:80, daily:true, maxDay:1200, iv:'tid-qid',
+   byAge:[{maxMo:143, note:'Children: 40-80 mk/day แบ่งวันละ 3-4 ครั้ง นาน 7-10 วัน (MAX 1,200 mg/day)'},
+          {minMo:144, fixedMg:400, maxDay:1200, iv:'tid', note:'Adolescents &amp; Adults: 400 mg วันละ 3 ครั้ง หรือ 200 mg วันละ 5 ครั้ง นาน 7-10 วัน'}], note:'Children: 40-80 mk/day แบ่งวันละ 3-4 ครั้ง นาน 7-10 วัน (MAX 1,200 mg/day)<br>Adolescents &amp; Adults: 200 mg วันละ 5 ครั้ง หรือ 400 mg วันละ 3 ครั้ง นาน 7-10 วัน'},
   {label:'Genital HSV (recurrent)', iv:'tid', note:'ให้ภายในวันแรกที่พบผื่น',
    byAge:[{minMo:0, maxMo:143, minD:20, maxD:20, maxDose:400, iv:'tid', note:'&lt;12 ปี: 20 mk/dose (MAX 400 mg/dose) วันละ 3 ครั้ง นาน 5 วัน'},
           {minMo:144, maxMo:9999, fixedMg:800, iv:'bid', note:'≥12 ปี-Adolescents without HIV: 800 mg วันละ 2 ครั้ง นาน 5 วัน | with HIV: 400 mg วันละ 2 ครั้ง นาน 5-10 วัน'}]},
@@ -2468,47 +2497,47 @@ const amoxNote = 'Mild-moderate: 1-3 เดือน 25-50 mk/day แบ่ง�
 const amoxInds = [
   {label:'Mild-moderate', daily:true, iv:'q 8 hr', note:'QSNICH ระบุขนาดตั้งแต่อายุ 1 เดือน',
    byAge:[{minMo:1, maxMo:3, minD:25, maxD:50, note:'1-3 เดือน: 25-50 mk/day แบ่งทุก 8 ชม. หรือ 30 mk/day แบ่งวันละ 2 ครั้ง'},
-          {minMo:4, maxMo:9999, minD:25, maxD:50, note:'&gt;3 เดือน: 25-50 mk/day แบ่งทุก 8 ชม. (MAX 500 mg/dose) หรือ 25-45 mk/day แบ่งทุก 12 ชม. (MAX 875 mg/dose)'}]},
-  {label:'Severe', minD:80, maxD:100, daily:true, iv:'q 8 hr', note:'80-100 mk/day แบ่งทุก 8 ชม. (MAX 500 mg/dose)'},
+          {minMo:4, maxMo:9999, minD:25, maxD:50, maxDose:500, note:'&gt;3 เดือน: 25-50 mk/day แบ่งทุก 8 ชม. (MAX 500 mg/dose) หรือ 25-45 mk/day แบ่งทุก 12 ชม. (MAX 875 mg/dose)'}]},
+  {label:'Severe', minD:80, maxD:100, daily:true, maxDose:500, ageMinMo:1, iv:'q 8 hr', note:'80-100 mk/day แบ่งทุก 8 ชม. (MAX 500 mg/dose)'},
   {label:'AOM', minD:80, maxD:90, daily:true, iv:'q 12 hr', note:'80-90 mk/day แบ่งทุก 12 ชม.'},
-  {label:'CAP (≥3 เดือน)', minD:90, maxD:100, daily:true, iv:'q 8-12 hr', note:'Infants ≥3 เดือน, Children &amp; Adolescents: 90-100 mk/day แบ่งทุก 8-12 ชม. (MAX 4 g/day)'},
-  {label:'Rhinosinusitis (≥2 ปี)', minD:45, maxD:90, daily:true, iv:'q 12 hr', note:'Low dose 45 mk/day | High dose 80-90 mk/day แบ่งทุก 12 ชม. (MAX 2 g/dose)'},
-  {label:'Tonsillopharyngitis (GAS)', minD:50, maxD:50, daily:true, iv:'q 12-24 hr', note:'3-18 ปี: 50 mk วันละ 1 ครั้ง หรือ 25 mk วันละ 2 ครั้ง นาน 10 วัน (MAX 1 g/day)'},
-  {daily:false, label:'Endocarditis px', minD:50, maxD:50, iv:'single', note:'50 mk ก่อนทำหัตถการ 30-60 นาที (MAX 2 g/dose)'},
+  {label:'CAP (≥3 เดือน)', minD:90, maxD:100, daily:true, maxDay:4000, ageMinMo:3, gateNote:'QSNICH ระบุขนาด CAP ตั้งแต่อายุ 3 เดือน', iv:'q 8-12 hr', note:'Infants ≥3 เดือน, Children &amp; Adolescents: 90-100 mk/day แบ่งทุก 8-12 ชม. (MAX 4 g/day)'},
+  {label:'Rhinosinusitis (≥2 ปี)', minD:45, maxD:90, daily:true, maxDose:2000, ageMinMo:24, gateNote:'QSNICH ระบุขนาด rhinosinusitis ตั้งแต่อายุ 2 ปี', iv:'q 12 hr', note:'Low dose 45 mk/day | High dose 80-90 mk/day แบ่งทุก 12 ชม. (MAX 2 g/dose)'},
+  {label:'Tonsillopharyngitis (GAS)', minD:50, maxD:50, daily:true, maxDay:1000, ageMinMo:36, gateNote:'QSNICH ระบุขนาด GAS pharyngitis สำหรับอายุ 3-18 ปี', iv:'q 12-24 hr', note:'3-18 ปี: 50 mk วันละ 1 ครั้ง หรือ 25 mk วันละ 2 ครั้ง นาน 10 วัน (MAX 1 g/day)'},
+  {daily:false, label:'Endocarditis px', minD:50, maxD:50, maxDose:2000, iv:'single', note:'50 mk ก่อนทำหัตถการ 30-60 นาที (MAX 2 g/dose)'},
   {label:'UTI px (≤2 เดือน)', iv:'q 24 hr', note:'QSNICH ระบุขนาด UTI prophylaxis เฉพาะอายุ ≤2 เดือน',
    byAge:[{minMo:0, maxMo:2, minD:10, maxD:15, daily:true, note:'Infants ≤2 เดือน: 10-15 mk วันละ 1 ครั้ง'}]}
 ];
 // Amoxicillin + Clavulanic — QSNICH
 const augmRenalNote = 'ไตบกพร่อง (Oral): CrCl &lt;30 ไม่ใช้ 875 mg หรือ extended tablet | 10-30 ให้ 250-500 mg ทุก 12 ชม. | &lt;10 ให้ 250-500 mg ทุก 24 ชม.<br>ไตบกพร่อง (IV): เด็ก CrCl 10-30 30 mk วันละ 2 ครั้ง | &lt;10 30 mk ทุก 24 ชม. — ผู้ใหญ่ ครั้งแรก 1.2 g ตามด้วย 0.6 g วันละ 2 ครั้ง (10-30) หรือทุก 24 ชม. (&lt;10)';
 const augmSyrInds = [
-  {label:'General (q12hr)', minD:25, maxD:45, daily:true, iv:'q 12 hr', note:'3 เดือน-16 ปี &amp; &lt;40 kg (สูตร 7:1): 25-45 mk/day แบ่งทุก 12 ชม. (คำนวณจาก Amoxicillin)'},
-  {label:'General (q8hr)', minD:20, maxD:40, daily:true, iv:'q 8 hr', note:'20-40 mk/day แบ่งทุก 8 ชม. (คำนวณจาก Amoxicillin)'}
+  {label:'General (q12hr)', ageMinMo:3, wtMaxKg:40, gateNote:'QSNICH ระบุขนาดยาน้ำสำหรับ 3 เดือน-16 ปี และ &lt;40 kg', minD:25, maxD:45, daily:true, iv:'q 12 hr', note:'3 เดือน-16 ปี &amp; &lt;40 kg (สูตร 7:1): 25-45 mk/day แบ่งทุก 12 ชม. (คำนวณจาก Amoxicillin)'},
+  {label:'General (q8hr)', ageMinMo:3, wtMaxKg:40, gateNote:'QSNICH ระบุขนาดยาน้ำสำหรับ 3 เดือน-16 ปี และ &lt;40 kg', minD:20, maxD:40, daily:true, iv:'q 8 hr', note:'20-40 mk/day แบ่งทุก 8 ชม. (คำนวณจาก Amoxicillin)'}
 ];
 const augmEsInds = [
-  {label:'AOM / Sinusitis', minD:90, maxD:90, daily:true, iv:'q 12 hr', note:'สูตร 14:1: 90 mk/day แบ่งทุก 12 ชม.'},
-  {label:'CAP', minD:80, maxD:100, daily:true, iv:'q 12 hr', note:'สูตร 14:1: 80-100 mk/day แบ่งทุก 12 ชม.'}
+  {label:'AOM / Sinusitis', ageMinMo:3, wtMaxKg:40, gateNote:'QSNICH ระบุขนาดยาน้ำสำหรับ 3 เดือน-16 ปี และ &lt;40 kg', minD:90, maxD:90, daily:true, iv:'q 12 hr', note:'สูตร 14:1: 90 mk/day แบ่งทุก 12 ชม.'},
+  {label:'CAP', ageMinMo:3, wtMaxKg:40, gateNote:'QSNICH ระบุขนาดยาน้ำสำหรับ 3 เดือน-16 ปี และ &lt;40 kg', minD:80, maxD:100, daily:true, iv:'q 12 hr', note:'สูตร 14:1: 80-100 mk/day แบ่งทุก 12 ชม.'}
 ];
 const augmTabInds = [
-  {label:'General (&gt;40 kg)', daily:true, minTotal:750, maxTotal:1500, iv:'q 8 hr', note:'Children &gt;40 kg, Adolescent &amp; Adult: 250-500 mg ทุก 8 ชม. ตามความรุนแรง'},
-  {label:'Acute bacterial sinusitis', fixedMg:2000, iv:'q 12 hr', note:'2 g ทุก 12 ชม. นาน 10 วัน'},
-  {label:'Bite wound / Skin abscess', fixedMg:875, iv:'q 12 hr', note:'875 mg ทุก 12 ชม.'},
-  {label:'Aspirate pneumonia', fixedMg:875, iv:'q 12 hr', note:'875 mg ทุก 12 ชม.'},
-  {label:'CAP', fixedMg:2000, iv:'q 12 hr', note:'2 g ทุก 12 ชม. นาน 7-10 วัน (1 g extended only)'}
+  {label:'General (&gt;40 kg)', wtMinKg:40, gateNote:'QSNICH ระบุขนาดเม็ดสำหรับ Children &gt;40 kg, Adolescent &amp; Adult', daily:true, minTotal:750, maxTotal:1500, iv:'q 8 hr', note:'Children &gt;40 kg, Adolescent &amp; Adult: 250-500 mg ทุก 8 ชม. ตามความรุนแรง'},
+  {label:'Acute bacterial sinusitis', wtMinKg:40, gateNote:'QSNICH ระบุขนาดเม็ดสำหรับ Children &gt;40 kg, Adolescent &amp; Adult', fixedMg:2000, iv:'q 12 hr', note:'2 g ทุก 12 ชม. นาน 10 วัน'},
+  {label:'Bite wound / Skin abscess', wtMinKg:40, gateNote:'QSNICH ระบุขนาดเม็ดสำหรับ Children &gt;40 kg, Adolescent &amp; Adult', fixedMg:875, iv:'q 12 hr', note:'875 mg ทุก 12 ชม.'},
+  {label:'Aspirate pneumonia', wtMinKg:40, gateNote:'QSNICH ระบุขนาดเม็ดสำหรับ Children &gt;40 kg, Adolescent &amp; Adult', fixedMg:875, iv:'q 12 hr', note:'875 mg ทุก 12 ชม.'},
+  {label:'CAP', wtMinKg:40, gateNote:'QSNICH ระบุขนาดเม็ดสำหรับ Children &gt;40 kg, Adolescent &amp; Adult', fixedMg:2000, iv:'q 12 hr', note:'2 g ทุก 12 ชม. นาน 7-10 วัน (1 g extended only)'}
 ];
 const augmIvInds = [
-  {label:'&lt;3 เดือน, BW &lt;4 kg', minD:60, maxD:60, daily:true, iv:'q 12 hr', note:'30 mk/dose ทุก 12 ชม. (= 60 mk/day) — คำนวณขนาดรวม Amox+Clav'},
-  {label:'&lt;3 เดือน, BW &gt;4 kg', minD:90, maxD:90, daily:true, iv:'q 8 hr', note:'30 mk/dose ทุก 8 ชม. (= 90 mk/day) — คำนวณขนาดรวม Amox+Clav'},
-  {label:'3 เดือน-12 ปี', minD:90, maxD:120, daily:true, iv:'q 6-8 hr', note:'30 mk/dose ทุก 6-8 ชม. (= 90-120 mk/day) — คำนวณขนาดรวม Amox+Clav'},
-  {label:'≥40 kg &amp; Adult', fixedMg:1200, iv:'q 8 hr', note:'1.2 g IV ทุก 8 ชม. — กรณีติดเชื้อรุนแรงให้ทุก 4-6 ชม.'}
+  {label:'&lt;3 เดือน, BW &lt;4 kg', minD:60, maxD:60, daily:true, ageMaxMo:2, wtMaxKg:4, gateNote:'ขนาดนี้สำหรับอายุ &lt;3 เดือน และน้ำหนัก &lt;4 kg', iv:'q 12 hr', note:'30 mk/dose ทุก 12 ชม. (= 60 mk/day) — คำนวณขนาดรวม Amox+Clav'},
+  {label:'&lt;3 เดือน, BW &gt;4 kg', minD:90, maxD:90, daily:true, ageMaxMo:2, wtMinKg:4, gateNote:'ขนาดนี้สำหรับอายุ &lt;3 เดือน และน้ำหนัก &gt;4 kg', iv:'q 8 hr', note:'30 mk/dose ทุก 8 ชม. (= 90 mk/day) — คำนวณขนาดรวม Amox+Clav'},
+  {label:'3 เดือน-12 ปี', minD:90, maxD:120, daily:true, ageMinMo:3, ageMaxMo:143, gateNote:'ขนาดนี้สำหรับอายุ 3 เดือน-12 ปี', iv:'q 6-8 hr', note:'30 mk/dose ทุก 6-8 ชม. (= 90-120 mk/day) — คำนวณขนาดรวม Amox+Clav'},
+  {label:'≥40 kg &amp; Adult', wtMinKg:40, gateNote:'ขนาดนี้สำหรับน้ำหนัก ≥40 kg', fixedMg:1200, iv:'q 8 hr', note:'1.2 g IV ทุก 8 ชม. — กรณีติดเชื้อรุนแรงให้ทุก 4-6 ชม.'}
 ];
 // Salbutamol — QSNICH
 const salbNebNote = 'Bronchodilator (neb): Neonates 1.25-2.5 mg/dose ทุก 8 ชม. | Infants &amp; Children 0.15 mk/dose (Min 2.5 mg/dose) ทุก 20 นาที 3 ครั้ง แล้ว 0.15-0.3 mk/dose ทุก 1-4 ชม. (MAX 10 mg/dose) | Adolescents 2.5-5 mg/dose ทุก 20 นาที 3 ครั้ง แล้ว 2.5-10 mg/dose ทุก 1-4 ชม.<br>Continuous neb: Infants &amp; Children 0.3-0.5 mk/hr | Adolescents 10-15 mg/hr<br>MDI: Neonates 1-2 puff ผ่าน mechanical ventilator ทุก 6 ชม. | GINA 2020: &lt;5 ปี 2-6 puff/dose ผ่านกระบอกพ่นยา | &gt;6 ปี-adult 4-10 puff/dose<br>Exercise-induced bronchospasm (MDI ก่อนออกกำลังกาย 5-20 นาที): &lt;5 ปี 1-2 puff | &gt;5 ปี 2 puff<br>Hyperkalemia: Neonates 0.4 mg ผสม NSS 2 mL ทุก 2 ชม. | Weight-based 0.3-0.5 mk rapid หรือ continuous neb | Fixed (≥5 ปี-Adolescents) &lt;25 kg 2.5 mg, ≥25 kg 5 mg นาน 10 นาที ซ้ำในอีก 2 ชม.';
 const salbNebInds = [
   {label:'Bronchodilator (neb)', iv:'prn',
    byAge:[{minMo:0, maxMo:0, minTotal:1.25, maxTotal:2.5, iv:'q 8 hr', note:'Neonates: 1.25-2.5 mg/dose ทุก 8 ชม.'},
-          {minMo:1, maxMo:179, minD:0.15, maxD:0.3, maxDose:10, note:'Infants &amp; Children: 0.15 mk/dose (Min 2.5 mg/dose) ทุก 20 นาที 3 ครั้ง จากนั้น 0.15-0.3 mk/dose ทุก 1-4 ชม. (MAX 10 mg/dose)'},
+          {minMo:1, maxMo:179, minD:0.15, maxD:0.3, maxDose:10, minDoseMg:2.5, note:'Infants &amp; Children: 0.15 mk/dose (Min 2.5 mg/dose) ทุก 20 นาที 3 ครั้ง จากนั้น 0.15-0.3 mk/dose ทุก 1-4 ชม. (MAX 10 mg/dose)'},
           {minMo:180, maxMo:9999, minTotal:2.5, maxTotal:10, note:'Adolescents: 2.5-5 mg/dose ทุก 20 นาที 3 ครั้ง จากนั้น 2.5-10 mg/dose ทุก 1-4 ชม.'}]},
-  {label:'Continuous neb', iv:'cont/hr',
+  {label:'Continuous neb', iv:'cont/hr', perHr:true,
    byAge:[{minMo:0, maxMo:179, minD:0.3, maxD:0.5, note:'Infants &amp; Children: 0.3-0.5 mk/hr'},
           {minMo:180, maxMo:9999, minTotal:10, maxTotal:15, note:'Adolescents: 10-15 mg/hr'}]},
   {label:'Hyperkalemia', iv:'prn',
@@ -2543,7 +2572,7 @@ const paraRectalInds = [
   {label:'ลดไข้/แก้ปวด (rectal)', iv:'q 4-6 hr', note:'QSNICH ระบุขนาดทางทวารหนักสำหรับไข้/ปวด ถึงอายุ &lt;12 ปี',
    byAge:[{minMo:0, maxMo:0, minD:15, maxD:20, maxDayMk:75, iv:'q 6-8 hr', note:'Neonate: GA 28-32 wk 20 mk q12hr (MAX 40 mk/day) | GA 33-37 wk หรือ term &lt;10 วัน load 30 mk → 15 mk q8hr (MAX 60 mk/day) | term &gt;10 วัน load 30 mk → 20 mk q6-8hr (MAX 75 mk/day)'},
           {minMo:1, maxMo:143, minD:10, maxD:20, maxDayMk:75, note:'Infants &amp; Children &lt;12 ปี: 10-20 mk/dose ทุก 4-6 ชม. ไม่เกิน 5 ครั้ง/24 ชม. (MAX 75 mk/day)'}]},
-  {label:'Peri-/postoperative (rectal)', minD:20, maxD:25, maxDayMk:100, iv:'q 6 hr', note:'Children-Adolescents: load 40 mk หลังผ่าตัด แล้ว 20-25 mk/dose ทุก 6 ชม. นาน 1-2 วัน (MAX 100 mk/day) ไม่ควรใช้ติดต่อนานเกิน 5 วัน'}
+  {label:'Peri-/postoperative (rectal)', minD:20, maxD:25, maxDayMk:100, iv:'q 6 hr', ageMinMo:1, gateNote:'QSNICH ระบุขนาด peri-operative rectal สำหรับ Children-Adolescents', note:'Children-Adolescents: load 40 mk หลังผ่าตัด แล้ว 20-25 mk/dose ทุก 6 ชม. นาน 1-2 วัน (MAX 100 mk/day) ไม่ควรใช้ติดต่อนานเกิน 5 วัน'}
 ];
 
 // ===== ยาที่มีรูปอ้างอิงจาก QSNICH (โฟลเดอร์ QSNICH/) =====
@@ -2552,7 +2581,7 @@ const qsnichRefIds = new Set([
   'para-supp-125','para-supp-250',                                // Paracetamol suppo
   'acetyl-100','acetyl-200','acetyl-600','acetyl-inj',            // Acetylcysteine
   'acy-iv','acy-tab-200','acy-tab-400','acy-tab-800','acy-susp',  // Acyclovir 1-4
-  'alum','alum-tab',                                              // Aluminium hydroxide
+  'alum-tab',                                                     // Aluminium hydroxide (รูปมีแค่ tab — Alum milk ไม่มี ref)
   'augm-syr','augm-es','augm-tab','augm-iv-06','augm-iv-12',      // Amoxicillin + Clavulanic
   'amox-syr-125','amox-syr-250','amox-cap',                       // Amoxicilline
   'benz-penG',                                                    // Benzathine penicilin G
@@ -2617,7 +2646,7 @@ const drugRegistry = [
   {id:'ibu-syr', name:'Ibuprofen syrup', prep:'100 mg/5 mL', concMg:100, concVol:5, unit:'mL', minD:5, maxD:10, maxDose:400, maxDayMk:40, cat:'Antipyretic', alias:'Brufen,Nurofen', note:ibuNote, indications:ibuInds},
   {id:'ibu-tab-200', name:'Ibuprofen tab', prep:'200 mg/tab', concMg:200, concVol:1, unit:'tab', minD:5, maxD:10, maxDose:400, maxDayMk:40, cat:'Antipyretic', alias:'Brufen,Nurofen', note:ibuNote, indications:ibuInds},
   {id:'ibu-tab-400', name:'Ibuprofen tab', prep:'400 mg/tab', concMg:400, concVol:1, unit:'tab', minD:5, maxD:10, maxDose:400, maxDayMk:40, cat:'Antipyretic', alias:'Brufen,Nurofen', note:ibuNote, indications:ibuInds},
-  {id:'diclofenac-tab', name:'Diclofenac tab', prep:'25 mg/tab', concMg:25, concVol:1, unit:'tab', minD:2, maxD:3, daily:true, maxDose:150, cat:'Antipyretic', alias:'Voltaren', note:diclofenacNote},
+  {id:'diclofenac-tab', name:'Diclofenac tab', prep:'25 mg/tab', concMg:25, concVol:1, unit:'tab', minD:2, maxD:3, daily:true, maxDay:150, cat:'Antipyretic', alias:'Voltaren', note:diclofenacNote},
   {id:'celecoxib-cap', name:'Celecoxib cap', prep:'200 mg/cap', concMg:200, concVol:1, unit:'cap', minD:0, maxD:0, cat:'Antipyretic', alias:'Celebrex', note:celecoxibNote, indications:celecoxibInds},
   // Antihistamine
   {id:'cet-syr', name:'Cetirizine syr', prep:'5 mg/5 mL (60 mL)', concMg:5, concVol:5, unit:'mL', minD:0, maxD:0, cat:'Antihistamine', alias:'Zyrtec', note:cetNote, indications:cetInds},
@@ -2638,7 +2667,7 @@ const drugRegistry = [
     note:'QSNICH ระบุขนาด oral ตั้งแต่อายุ 2 ปีขึ้นไป (ไม่ได้ระบุว่าห้ามใช้) — รูปแบบฉีด IM/IV ใช้ได้ตั้งแต่ 1 เดือน'},
   {id:'cpm-iv', name:'CPM IV', prep:'10 mg/mL', concMg:1, concVol:1, unit:'mg', minD:0.25, maxD:0.25, cat:'Antihistamine', alias:'Chlorpheniramine,CPM',
     autoByAge:true, indications:[
-      {label:'1-5mo', minMo:0, maxMo:5, minD:0.25, maxD:0.25, iv:'qid', note:'0.25mk/dose MAX2.5mg qid'},
+      {label:'1-5mo', minMo:1, maxMo:5, minD:0.25, maxD:0.25, maxDose:2.5, iv:'qid', note:'1-5 เดือน: 0.25 mk (MAX 2.5 mg) ให้ซ้ำได้ 4 ครั้ง/วัน'},
       {label:'6mo-5yr', minMo:6, maxMo:71, fixedMg:2.5, maxDay:10, iv:'qid', note:'2.5mg qid'},
       {label:'6-11yr', minMo:72, maxMo:143, fixedMg:5, maxDay:20, iv:'qid', note:'5mg qid'},
       {label:'≥12yr', minMo:144, maxMo:999, fixedMg:10, maxDay:40, iv:'qid', note:'10mg qid'}
@@ -2672,15 +2701,24 @@ const drugRegistry = [
   {id:'dom-tab', name:'Domperidone tab', prep:'10 mg/tab', concMg:10, concVol:1, unit:'tab', minD:0.25, maxD:0.4, maxDose:20, cat:'Antiemetic', alias:'Motilium', note:domNote, indications:domInds},
   {id:'onda-iv', name:'Ondansetron IV', prep:'8 mg/4 mL amp (2 mg/mL)', concMg:2, concVol:1, unit:'mL', minD:0.15, maxD:0.3, maxDose:16, cat:'Antiemetic',
     indications:[
-      {label:'AGE (ครั้งเดียว)', minD:0.15, maxD:0.3, maxDose:16, iv:'single', note:'Acute gastroenteritis — IV Infants &amp; Children ≥1 เดือน: 0.15-0.3 mk ครั้งเดียว (MAX 16 mg/dose)<br>QSNICH: ไม่แนะนำเป็นยาตัวแรก'},
-      {label:'CVS (&gt;2 ปี)', minD:0.15, maxD:0.4, maxDose:16, iv:'q 4 hr', note:'Cyclic vomiting syndrome, acute attack: IV 0.15 mk ทุก 4 ชม. อาจใช้ขนาดสูง 0.3-0.4 mk/dose (MAX 16 mg/dose, ไม่เกิน 3 dose/day)'},
+      {label:'AGE (ครั้งเดียว)', minD:0.15, maxD:0.3, maxDose:16, iv:'single', ageMinMo:1, gateNote:'QSNICH ระบุขนาดตั้งแต่อายุ 1 เดือน', note:'Acute gastroenteritis — IV Infants &amp; Children ≥1 เดือน: 0.15-0.3 mk ครั้งเดียว (MAX 16 mg/dose)<br>QSNICH: ไม่แนะนำเป็นยาตัวแรก'},
+      {label:'CVS (&gt;2 ปี)', minD:0.15, maxD:0.4, maxDose:16, iv:'q 4 hr ≤3/d', ageMinMo:25, gateNote:'QSNICH ระบุขนาด CVS สำหรับอายุ &gt;2 ปี', note:'Cyclic vomiting syndrome, acute attack: IV 0.15 mk ทุก 4 ชม. อาจใช้ขนาดสูง 0.3-0.4 mk/dose (MAX 16 mg/dose, ไม่เกิน 3 dose/day)'},
       {label:'PONV', minD:0.1, maxD:0.1, maxDose:4, iv:'single', note:'ป้องกันคลื่นไส้อาเจียนหลังผ่าตัด (IV): ≤40 kg 0.1 mk ครั้งเดียว (MAX 4 mg/dose) | &gt;40 kg และ Adolescents 4 mg ครั้งเดียว'},
-      {label:'CINV', minD:0.15, maxD:0.15, maxDose:16, iv:'q 8 hr', note:'เคมีบำบัด — IV 0.15 mk/dose (MAX 16 mg/dose) ให้ 30 นาทีก่อนเริ่มเคมี ต่อมาทุก 4-8 ชม. รวม 3 dose'}
+      {label:'CINV (fixed IV)', minD:0.15, maxD:0.15, maxDose:16, iv:'q 8 hr', ageMinMo:6, gateNote:'Fixed dosing IV ตั้งแต่อายุ 6 เดือน', note:'Fixed dosing IV (≥6 เดือน): 0.15 mk/dose (MAX 16 mg/dose) 30 นาทีก่อนเริ่มเคมี ต่อมาทุก 4-8 ชม. รวมทั้งหมด 3 dose'},
+      {label:'CINV highly emetogenic', minD:0.15, maxD:0.15, maxDose:16, iv:'q 8 hr', note:'0.15 mk/dose หรือ 5 mg/m²/dose (MAX 16 mg/dose) 30 นาทีก่อนเริ่มเคมี ต่อมาทุก 8 ชม.'},
+      {label:'CINV moderately emetogenic', minD:0.15, maxD:0.15, maxDose:8, iv:'q 12 hr', note:'0.15 mk/dose หรือ 5 mg/m²/dose (MAX 8 mg/dose) 30 นาทีก่อนเริ่มเคมี ต่อมาทุก 12 ชม.'},
+      {label:'CINV low emetogenic', minD:0.3, maxD:0.3, maxDose:16, iv:'single', note:'0.3 mk/dose หรือ 10 mg/m²/dose (MAX 16 mg/dose) 30 นาทีก่อนเริ่มเคมี'}
     ]},
-  {id:'onda-tab', name:'Ondansetron tab', prep:'8 mg/tab', concMg:8, concVol:1, unit:'tab', minD:0.15, maxD:0.3, maxDose:16, cat:'Antiemetic', note:ondaOralNote},
-  {id:'metocl-iv', name:'Metoclopramide IV', prep:'10 mg/amp (5 mg/mL)', concMg:5, concVol:1, unit:'mL', minD:0.1, maxD:0.2, maxDose:10, cat:'Antiemetic', alias:'Plasil', note:metoclNote},
-  {id:'metocl-syr', name:'Metoclopramide syr', prep:'5 mg/5 mL', concMg:5, concVol:5, unit:'mL', minD:0.1, maxD:0.2, maxDose:10, cat:'Antiemetic', alias:'Plasil', note:metoclNote},
-  {id:'metocl-tab', name:'Metoclopramide tab', prep:'10 mg/tab', concMg:10, concVol:1, unit:'tab', minD:0.1, maxD:0.2, maxDose:10, cat:'Antiemetic', alias:'Plasil', note:metoclNote},
+  {id:'onda-tab', name:'Ondansetron tab', prep:'8 mg/tab', concMg:8, concVol:1, unit:'tab', minD:0, maxD:0, cat:'Antiemetic', note:ondaOralNote,
+    indications:[
+      {label:'AGE (oral ครั้งเดียว)', iv:'single', ageMinMo:6, ageMaxMo:131, gateNote:'QSNICH ระบุขนาด oral สำหรับ AGE เฉพาะอายุ 6 เดือน-10 ปี', note:'Infants &amp; Children 6 เดือน-10 ปี: ตามน้ำหนัก — QSNICH ไม่ได้ระบุขนาดสำหรับ &lt;8 kg',
+       byAge:[{minKg:8, maxKg:15, fixedMg:2, note:'8-15 kg: 2 mg ครั้งเดียว'}, {minKg:15.01, maxKg:30, fixedMg:4, note:'&gt;15-30 kg: 4 mg ครั้งเดียว'}, {minKg:30.01, fixedMg:8, note:'&gt;30 kg: 8 mg ครั้งเดียว'}]},
+      {label:'CINV moderately emetogenic (oral)', iv:'q 8 hr', ageMinMo:48, gateNote:'QSNICH ระบุขนาด oral สำหรับเคมีบำบัดตั้งแต่อายุ 4 ปี', note:'4-11 ปี: 4 mg ก่อนเคมี 30 นาที แล้ว 4 mg ทุก 8 ชม. | ≥12 ปี: 8 mg แล้ว 8 mg ทุก 12 ชม. นาน 1-2 วันหลังให้เคมีครบ',
+       byAge:[{maxMo:143, fixedMg:4, iv:'q 8 hr', note:'4-11 ปี: 4 mg ทุก 8 ชม.'}, {minMo:144, fixedMg:8, iv:'q 12 hr', note:'≥12 ปี: 8 mg ทุก 12 ชม.'}]}
+    ]},
+  {id:'metocl-iv', name:'Metoclopramide IV', prep:'10 mg/amp (5 mg/mL)', concMg:5, concVol:1, unit:'mL', minD:0.1, maxD:0.2, maxDose:10, cat:'Antiemetic', alias:'Plasil', note:metoclNote, indications:metoclIvInds},
+  {id:'metocl-syr', name:'Metoclopramide syr', prep:'5 mg/5 mL', concMg:5, concVol:5, unit:'mL', minD:0.1, maxD:0.2, maxDose:10, cat:'Antiemetic', alias:'Plasil', note:metoclNote, indications:[metoclGerInd]},
+  {id:'metocl-tab', name:'Metoclopramide tab', prep:'10 mg/tab', concMg:10, concVol:1, unit:'tab', minD:0.1, maxD:0.2, maxDose:10, cat:'Antiemetic', alias:'Plasil', note:metoclNote, indications:[metoclGerInd]},
   {id:'dimen-iv', name:'Dimenhydrinate IV', prep:'50 mg/amp', concMg:50, concVol:1, unit:'mL', minD:1, maxD:1, cat:'Antiemetic'},
   {id:'dimen-tab', name:'Dimenhydrinate tab', prep:'50 mg/tab', concMg:50, concVol:1, unit:'tab', minD:1, maxD:1, cat:'Antiemetic'},
   // Antacid
@@ -2700,7 +2738,7 @@ const drugRegistry = [
         {minMo:1, maxMo:12, minD:0.3, maxD:0.5, maxDose:5, iv:'tid-qid', note:'1-12 เดือน: 0.3-0.5 mk/dose วันละ 3-4 ครั้ง (Max 5 mg/dose)'},
         {minMo:24, maxMo:59, fixedMg:5, iv:'tid-qid', note:'2-4 ปี: 5 mg วันละ 3-4 ครั้ง'},
         {minMo:60, maxMo:143, fixedMg:10, iv:'tid-qid', note:'5-11 ปี: 10 mg วันละ 3-4 ครั้ง'},
-        {minMo:144, maxMo:9999, minD:0, maxD:0, iv:'tid-qid', note:'12-17 ปี: 10-20 mg วันละ 3-4 ครั้ง'}
+        {minMo:144, maxMo:9999, minTotal:10, maxTotal:20, iv:'tid-qid', note:'12-17 ปี: 10-20 mg วันละ 3-4 ครั้ง'}
       ]}
     ],
     note:'⚠️ Anticholinergic — ห้ามใน narrow-angle glaucoma, myasthenia gravis, GI/urinary obstruction, megacolon, tachycardia'
@@ -2715,7 +2753,7 @@ const drugRegistry = [
         {minMo:1, maxMo:12, minD:0.3, maxD:0.5, maxDose:5, iv:'tid-qid', note:'1-12 เดือน: 0.3-0.5 mk/dose วันละ 3-4 ครั้ง (Max 5 mg/dose)'},
         {minMo:24, maxMo:59, fixedMg:5, iv:'tid-qid', note:'2-4 ปี: 5 mg วันละ 3-4 ครั้ง'},
         {minMo:60, maxMo:143, fixedMg:10, iv:'tid-qid', note:'5-11 ปี: 10 mg วันละ 3-4 ครั้ง'},
-        {minMo:144, maxMo:9999, minD:0, maxD:0, iv:'tid-qid', note:'12-17 ปี: 10-20 mg วันละ 3-4 ครั้ง'}
+        {minMo:144, maxMo:9999, minTotal:10, maxTotal:20, iv:'tid-qid', note:'12-17 ปี: 10-20 mg วันละ 3-4 ครั้ง'}
       ]}
     ],
     note:'⚠️ Anticholinergic — ห้ามใน narrow-angle glaucoma, myasthenia gravis, GI/urinary obstruction, megacolon, tachycardia'
@@ -2724,13 +2762,13 @@ const drugRegistry = [
     indications:[
       {label:'GI/GU spasm, IBS (IV/IM)', minD:0, maxD:0, iv:'prn', note:'ใช้ใน ≥2 ปี', byAge:[
         {minMo:24, maxMo:71, fixedMg:5, maxDay:15, iv:'prn', note:'2-5 ปี: 5 mg — หากไม่ดีขึ้น/ทำส่องกล้อง อาจซ้ำ 5 mg ห่างจากครั้งแรก 30 นาที (Max 15 mg/day)'},
-        {minMo:72, maxMo:143, minD:0, maxD:0, iv:'prn', note:'6-11 ปี: 5-10 mg — อาจซ้ำ 5-10 mg ห่าง 30 นาที (Max 30 mg/day)'},
+        {minMo:72, maxMo:143, minTotal:5, maxTotal:10, iv:'prn', note:'6-11 ปี: 5-10 mg — อาจซ้ำ 5-10 mg ห่าง 30 นาที (Max 30 mg/day)'},
         {minMo:144, maxMo:9999, fixedMg:20, maxDay:80, iv:'prn', note:'12-17 ปี: 20 mg — อาจซ้ำ 20 mg ห่าง 30 นาที (Max 80 mg/day)'}
       ]},
       {label:'Bowel colic palliative (IV/IM)', minD:0, maxD:0, iv:'tid-qid', note:'ดู note ตามอายุ', byAge:[
         {minMo:1, maxMo:59, minD:0.3, maxD:0.5, maxDose:5, iv:'tid-qid', note:'1 เดือน-4 ปี: 0.3-0.5 mk/dose วันละ 3-4 ครั้ง (Max 5 mg/dose)'},
-        {minMo:60, maxMo:143, minD:0, maxD:0, iv:'tid-qid', note:'5-11 ปี: 5-10 mg วันละ 3-4 ครั้ง'},
-        {minMo:144, maxMo:9999, minD:0, maxD:0, iv:'tid-qid', note:'12-17 ปี: 5-10 mg วันละ 3-4 ครั้ง'}
+        {minMo:60, maxMo:143, minTotal:5, maxTotal:10, iv:'tid-qid', note:'5-11 ปี: 5-10 mg วันละ 3-4 ครั้ง'},
+        {minMo:144, maxMo:9999, minTotal:5, maxTotal:10, iv:'tid-qid', note:'12-17 ปี: 5-10 mg วันละ 3-4 ครั้ง'}
       ]}
     ],
     note:'⚠️ Anticholinergic — ห้ามใน narrow-angle glaucoma, myasthenia gravis, GI/urinary obstruction, megacolon, tachycardia<br>IV ต้องฉีดช้าๆ (เสี่ยง tachycardia/hypotension)'
@@ -2756,14 +2794,14 @@ const drugRegistry = [
           {minMo:216, fixedMg:100, note:'Adult:100mg bolus→25-75mg q6hr<br>หรือ continuous 200mg/24hr'}
         ], note:'เริ่ม 2-3mk/dose MAX100mg→maint 1-5mk q6hr<br>หรือ 50-100mg/m²/dose→50-100mg/m²/d ÷4<br>Adult:100mg bolus→25-75mg q6hr หรือ continuous 200mg/24hr'},
       {label:'Adrenal maint', minD:0, maxD:0, daily:true, iv:'q 8 hr', note:'NB oral:8-10 mg/m²/d ÷3<br>(ใช้ mg/m²/day ไม่ใช่ mg/kg)'},
-      {label:'Anti-inflam', minD:1, maxD:10, daily:true, iv:'q 6-8 hr',
+      {label:'Anti-inflam', minD:1, maxD:5, daily:true, iv:'q 12-24 hr',
         byAge:[
-          {maxMo:143, minD:1, maxD:10, daily:true, note:'Oral:2.5-10mk/d หรือ 75-300mg/m²/d q6-8hr<br>IV:1-5mk/d หรือ 30-150mg/m²/d q12-24hr'},
-          {minMo:144, maxMo:215, minD:0, maxD:0, note:'Adolescent:15-240mg q12hr'},
+          {maxMo:143, minD:1, maxD:5, daily:true, iv:'q 12-24 hr', note:'IV/IM: 1-5 mk/day หรือ 30-150 mg/m²/day แบ่งทุก 12-24 ชม. (Oral 2.5-10 mk/day q6-8hr เป็นขนาดของยากิน)'},
+          {minMo:144, maxMo:215, daily:false, minTotal:15, maxTotal:240, iv:'q 12 hr', note:'Adolescent: 15-240 mg ทุก 12 ชม.'},
           {minMo:216, minD:0, maxD:0, note:'Adult IV:100-500mg q2-6hr<br>Oral:20-240mg/d'}
         ], note:'Oral:2.5-10mk/d หรือ 75-300mg/m²/d q6-8hr<br>IV:1-5mk/d หรือ 30-150mg/m²/d q12-24hr<br>Adolescent:15-240mg q12hr<br>Adult IV:100-500mg q2-6hr'},
       {label:'Congenital AH', minD:0, maxD:0, daily:true, iv:'q 8 hr', note:'NB:10-15 mg/m²/d ÷3<br>Infants/Children:8-15 mg/m²/d ÷3<br>MAX 20 mg/m²/d<br>(ใช้ mg/m²/day ไม่ใช่ mg/kg)'},
-      {label:'Hypoglycemia', minD:1, maxD:2, iv:'q 6 hr', note:'NB:5mk/d ÷q8-12hr<br>หรือ 1-2mk/dose q6hr'},
+      {label:'Hypoglycemia', minD:1, maxD:2, iv:'q 6 hr', ageMaxMo:0, gateNote:'QSNICH ระบุขนาด hypoglycemia เฉพาะ neonate', note:'NB:5mk/d ÷q8-12hr<br>หรือ 1-2mk/dose q6hr'},
       {label:'Asthma', minD:5, maxD:5, iv:'q 6 hr',
         byAge:[
           {maxMo:215, minD:5, maxD:5, maxDose:250, note:'Children:5mk/dose q6hr นาน3-5d MAX250mg/dose'},
@@ -2777,9 +2815,9 @@ const drugRegistry = [
         ], note:'NB:3mk/d q8hr นาน5d<br>Children:50-100mg/m²/d หรือ 2mk single MAX100mg/d<br>Adult:50mg q6hr หรือ 200mg/d continuous 3-7d'},
       {label:'Physiologic replacement', minD:0, maxD:0, daily:true, iv:'q 8 hr', note:'NB:7-9 mg/m²/d ÷2-3<br>Infants/Children:Oral 8-12 mg/m²/d q8hr<br>Adult IV:เริ่ม100mg→50-100mg q6hr<br>หรือ continuous 200-300mg/24hr<br>(ใช้ mg/m²/day ไม่ใช่ mg/kg)'},
       {label:'Stress', minD:0, maxD:0, daily:true, iv:'q 6-8 hr', note:'Mild:20-50 mg/m²/d q6-8hr<br>Major:100 mg/m²/d q6hr<br>Surgery:50mg/m²/dose pre-op→q6hr x24hr<br>(ใช้ mg/m²/day ไม่ใช่ mg/kg)'},
-      {label:'Resistant hypotension', minD:1, maxD:1, iv:'q 8 hr', note:'NB:20-30mg/m²/d ÷2-3<br>หรือ ~1mk/dose q8hr'},
-      {label:'Chorioamnionitis/CLD', minD:0.5, maxD:0.5, iv:'q 12 hr', note:'NB ELBW:0.5mk/dose q12hr x12d<br>จากนั้น 0.25mk/dose q12hr x3d'},
-      {label:'Thyroid storm', fixedMg:300, iv:'q 8 hr', note:'Adult:เริ่ม 300mg/dose<br>จากนั้น 100mg/dose q8hr'}
+      {label:'Resistant hypotension', minD:1, maxD:1, iv:'q 8 hr', ageMaxMo:0, gateNote:'QSNICH ระบุขนาดเฉพาะ neonate', note:'NB:20-30mg/m²/d ÷2-3<br>หรือ ~1mk/dose q8hr'},
+      {label:'Chorioamnionitis/CLD', minD:0.5, maxD:0.5, iv:'q 12 hr', ageMaxMo:0, gateNote:'ใช้เฉพาะ neonate (ELBW)', note:'NB ELBW:0.5mk/dose q12hr x12d<br>จากนั้น 0.25mk/dose q12hr x3d'},
+      {label:'Thyroid storm', fixedMg:300, iv:'q 8 hr', ageMinMo:216, gateNote:'QSNICH ระบุขนาด thyroid storm เฉพาะผู้ใหญ่', note:'Adult:เริ่ม 300mg/dose<br>จากนั้น 100mg/dose q8hr'}
     ]},
   {id:'methylpred-40', name:'Methylprednisolone', prep:'40 mg/vial', concMg:40, concVol:1, unit:'mg', minD:1, maxD:2, cat:'Steroid', alias:'Solumedrol,M-prednisolone', note:methylpredNote, indications:methylpredInds},
   {id:'methylpred-500', name:'Methylprednisolone', prep:'500 mg/vial', concMg:500, concVol:1, unit:'mg', minD:1, maxD:2, cat:'Steroid', alias:'Solumedrol,M-prednisolone', note:methylpredNote, indications:methylpredInds},
@@ -2789,13 +2827,14 @@ const drugRegistry = [
       {label:'Asthma exacerbation', minD:0.15, maxD:0.6, iv:'qd', note:'Oral:0.15-0.6mk/dose qd x1-2d<br>IV/IM:0.6mk single dose'},
       {label:'Airway edema', minD:0.25, maxD:0.5, iv:'q 6-8 hr',
         byAge:[
-          {maxMo:0, minD:0.25, maxD:0.5, maxDose:1.5, iv:'q 8 hr', note:'NB:0.25-0.5mk q8hr x3 MAX1.5mg/d'},
+          {maxMo:0, minD:0.25, maxD:0.5, maxDayMk:1.5, iv:'q 8 hr', note:'Neonates: IV 0.25-0.5 mk/dose ทุก 8 ชม. ให้ 3 ครั้ง (MAX 1.5 mg/kg/day)'},
           {minMo:1, minD:0.5, maxD:0.5, maxDose:10, note:'Children:0.5mk/dose MAX10mg<br>ก่อนถอด ET q6hr x6 doses'}
-        ], note:'NB:0.25-0.5mk q8hr x3 MAX1.5mg/d<br>Children:0.5mk/dose MAX10mg q6hr x6'},
+        ], note:'Neonates: 0.25-0.5 mk/dose ทุก 8 ชม. ×3 (MAX 1.5 mg/kg/day)<br>Children: 0.5 mk/dose (MAX 10 mg/dose) ก่อนถอดเครื่องช่วยหายใจ 6-12 ชม. แล้วทุก 6 ชม. รวม 6 ครั้ง'},
       {label:'Anaphylaxis', minD:0.6, maxD:0.6, maxDose:16, iv:'single', note:'Children:0.6mk/dose MAX16mg'},
       {label:'Anti-inflam', minD:0.02, maxD:0.3, daily:true, iv:'q 6-12 hr', note:'Children:0.02-0.3mk/d q6-12hr<br>หรือ 0.6-9mg/m²/d<br>Adult:0.75-9mg/d'},
       {label:'Bacterial meningitis', minD:0.15, maxD:0.15, iv:'q 6 hr', note:'H.influenzae B: >6wk<br>0.15mk/dose q6hr x4d แรก<br>พร้อม/ก่อนเริ่ม ATB ครั้งแรก 10-20นาที'},
-      {label:'Cerebral edema', minD:1, maxD:2, iv:'q 4-6 hr', note:'เริ่ม 1-2mk/dose x1<br>จากนั้น 1-2mk/d q4-6hr MAX16mg/d'},
+      {label:'Cerebral edema (เริ่ม)', minD:1, maxD:2, iv:'single', note:'Infants, Children &amp; Adolescents: เริ่ม 1-2 mk/dose 1 ครั้ง แล้วต่อด้วย indication Cerebral edema (ต่อเนื่อง)'},
+      {label:'Cerebral edema (ต่อเนื่อง)', minD:1, maxD:2, daily:true, maxDay:16, iv:'q 4-6 hr', note:'1-2 mk/day แบ่งให้ทุก 4-6 ชม. (MAX 16 mg/day)'},
       {label:'COVID-19', minD:0.15, maxD:0.15, maxDose:6, iv:'qd', note:'0.15mk/dose qd x10d MAX6mg'},
       {label:'BPD/DART', minD:0, maxD:0, iv:'q 12 hr', note:'NB DART protocol:<br>0.075mk q12hr x3d→0.05mk q12hr x3d<br>→0.025mk q12hr x2d→0.01mk q12hr x2d'},
       {label:'Antiemetic (chemo)', minD:0, maxD:0, iv:'q 6-12 hr', note:'Severe:6mg/m² q6hr หรือ 8-14mg/m²/dose<br>Moderate:BSA≤0.6m² 2mg q12hr | >0.6m² 4mg q12hr'},
@@ -2805,39 +2844,60 @@ const drugRegistry = [
   {id:'pred-tab', name:'Prednisolone', prep:'5 mg/tab', concMg:5, concVol:1, unit:'tab', minD:0.1, maxD:2, daily:true, cat:'Steroid',
     indications:[
       {label:'Anti-inflam', minD:0.1, maxD:2, iv:'qd-qid', note:'0.1-2mk/d ÷1-4'},
-      {label:'Asthma exacerbation', minD:1, maxD:2, iv:'qd', note:'2mk/d x3-5d MAX<2yr20mg|2-5yr30mg|>5yr40mg|Adult50mg'},
-      {label:'Asthma maint', minD:0.25, maxD:2, iv:'qd', note:'<12yr 0.25-2mk/d qd AM/qod MAX60mg/d'},
-      {label:'Anaphylaxis', minD:1, maxD:2, iv:'bid-tid', note:'1-2mk/d ÷2-3 MAX40mg/d'},
-      {label:'Kawasaki', minD:2, maxD:2, iv:'tid', note:'2mk/d ÷q8hr MAX60mg/d จนCRPปกติ'},
-      {label:'Nephrotic 1st', minD:2, maxD:2, iv:'qd', note:'2mk/d or 60mg/m²/d qd MAX60mg/d x4-6wk<br>then 1.5mk or 40mg/m²/dose qod taper'},
-      {label:'Nephrotic relapse', minD:2, maxD:2, iv:'qd', note:'2mk/d until remission x3d<br>then 1.5mk/dose qod x4wk'}
+      {label:'Asthma exacerbation', minD:2, maxD:2, iv:'qd', note:'2 mk/day นาน 3-5 วัน (MAX &lt;2 ปี 20 mg/day | 2-5 ปี 30 mg/day | &gt;5 ปี 40 mg/day) | Adults 1 mk/day (MAX 50 mg/day)',
+        byAge:[{maxMo:23, maxDay:20, note:'&lt;2 ปี: 2 mk/day (MAX 20 mg/day)'},
+               {minMo:24, maxMo:71, maxDay:30, note:'2-5 ปี: 2 mk/day (MAX 30 mg/day)'},
+               {minMo:72, maxMo:215, maxDay:40, note:'&gt;5 ปี: 2 mk/day (MAX 40 mg/day)'},
+               {minMo:216, minD:1, maxD:1, maxDay:50, note:'Adults: 1 mk/day วันละครั้ง หลังอาหาร นาน 5-7 วัน (MAX 50 mg/day)'}]},
+      {label:'Asthma maint', iv:'qd', note:'วันละครั้งตอนเช้าหรือวันเว้นวัน',
+        byAge:[{maxMo:143, minD:0.25, maxD:2, maxDay:60, note:'&lt;12 ปี: 0.25-2 mk/day (MAX 60 mg/day)'},
+               {minMo:144, minTotal:7.5, maxTotal:60, note:'≥12 ปี: 7.5-60 mg/day'}]},
+      {label:'Anaphylaxis', iv:'bid-tid',
+        byAge:[{maxMo:215, minD:1, maxD:2, maxDay:40, note:'Children: 1-2 mk/day แบ่งวันละ 2-3 ครั้ง (MAX 40 mg/day)'},
+               {minMo:216, minTotal:30, maxTotal:50, note:'Adults: 30-50 mg/day แบ่งวันละ 2-3 ครั้ง'}]},
+      {label:'Kawasaki', minD:2, maxD:2, maxDay:60, iv:'tid', note:'2 mk/day แบ่งทุก 8 ชม. (MAX 60 mg/day) จน CRP ปกติ แล้วค่อยๆ ลดจนหยุดใน 2-3 สัปดาห์'},
+      {label:'Nephrotic 1st', minD:2, maxD:2, maxDay:60, iv:'qd', note:'เริ่ม 2 mk/day หรือ 60 mg/m²/day วันละครั้ง (MAX 60 mg/day) นาน 4-6 สัปดาห์ จากนั้น 1.5 mk/dose หรือ 40 mg/m²/dose วันเว้นวัน (MAX 40 mg/dose)'},
+      {label:'Nephrotic taper (วันเว้นวัน)', daily:false, minD:1.5, maxD:1.5, maxDose:40, iv:'qd', note:'หลัง 4-6 สัปดาห์แรก: 1.5 mk/dose หรือ 40 mg/m²/dose วันเว้นวัน (MAX 40 mg/dose) แล้วลดจนหยุด'},
+      {label:'Nephrotic relapse', minD:2, maxD:2, maxDay:80, iv:'qd', note:'British pediatric nephrology — first 3 episodes: 2 mk/day หรือ 60 mg/m²/day (MAX 80 mg/day) จนโปรตีนในปัสสาวะหายต่อเนื่อง 3 วัน (นานสุด 28 วัน) แล้วลดเป็น 1-1.5 mk/dose หรือ 40 mg/m²/dose (MAX 60 mg/dose) วันเว้นวัน นาน 4 สัปดาห์'},
+      {label:'Nephrotic frequent relapses', daily:false, minD:0.5, maxD:1, iv:'qd', note:'Frequent relapses: 0.5-1 mk/dose วันเว้นวัน นาน 3-6 เดือน'}
     ],
     note:'Asthma:2mk/d x3-5d MAX Adult50mg | Anaphylaxis:1-2mk/d<br>Kawasaki:2mk/d q8hr MAX60mg/d<br>Nephrotic 1st:2mk/d x4-6wk→1.5mk qod<br>Nephrotic relapse:2mk until remission→1.5mk qod x4wk'},
   {id:'pred-susp', name:'Prednisolone', prep:'5 mg/mL (susp)', concMg:5, concVol:1, unit:'mL', minD:0.1, maxD:2, daily:true, cat:'Steroid',
     indications:[
       {label:'Anti-inflam', minD:0.1, maxD:2, iv:'qd-qid', note:'0.1-2mk/d ÷1-4'},
-      {label:'Asthma exacerbation', minD:1, maxD:2, iv:'qd', note:'2mk/d x3-5d MAX Adult50mg'},
-      {label:'Anaphylaxis', minD:1, maxD:2, iv:'bid-tid', note:'1-2mk/d ÷2-3 MAX40mg/d'},
-      {label:'Kawasaki', minD:2, maxD:2, iv:'tid', note:'2mk/d ÷q8hr MAX60mg/d'},
-      {label:'Nephrotic 1st', minD:2, maxD:2, iv:'qd', note:'2mk/d or 60mg/m²/d x4-6wk→1.5mk qod'},
-      {label:'Nephrotic relapse', minD:2, maxD:2, iv:'qd', note:'2mk until remission x3d→1.5mk qod x4wk'}
+      {label:'Asthma exacerbation', minD:2, maxD:2, iv:'qd', note:'2 mk/day นาน 3-5 วัน (MAX &lt;2 ปี 20 mg/day | 2-5 ปี 30 mg/day | &gt;5 ปี 40 mg/day) | Adults 1 mk/day (MAX 50 mg/day)',
+        byAge:[{maxMo:23, maxDay:20, note:'&lt;2 ปี: 2 mk/day (MAX 20 mg/day)'},
+               {minMo:24, maxMo:71, maxDay:30, note:'2-5 ปี: 2 mk/day (MAX 30 mg/day)'},
+               {minMo:72, maxMo:215, maxDay:40, note:'&gt;5 ปี: 2 mk/day (MAX 40 mg/day)'},
+               {minMo:216, minD:1, maxD:1, maxDay:50, note:'Adults: 1 mk/day วันละครั้ง หลังอาหาร นาน 5-7 วัน (MAX 50 mg/day)'}]},
+      {label:'Asthma maint', iv:'qd', note:'วันละครั้งตอนเช้าหรือวันเว้นวัน',
+        byAge:[{maxMo:143, minD:0.25, maxD:2, maxDay:60, note:'&lt;12 ปี: 0.25-2 mk/day (MAX 60 mg/day)'},
+               {minMo:144, minTotal:7.5, maxTotal:60, note:'≥12 ปี: 7.5-60 mg/day'}]},
+      {label:'Anaphylaxis', iv:'bid-tid',
+        byAge:[{maxMo:215, minD:1, maxD:2, maxDay:40, note:'Children: 1-2 mk/day แบ่งวันละ 2-3 ครั้ง (MAX 40 mg/day)'},
+               {minMo:216, minTotal:30, maxTotal:50, note:'Adults: 30-50 mg/day แบ่งวันละ 2-3 ครั้ง'}]},
+      {label:'Kawasaki', minD:2, maxD:2, maxDay:60, iv:'tid', note:'2 mk/day แบ่งทุก 8 ชม. (MAX 60 mg/day) จน CRP ปกติ แล้วค่อยๆ ลดจนหยุดใน 2-3 สัปดาห์'},
+      {label:'Nephrotic 1st', minD:2, maxD:2, maxDay:60, iv:'qd', note:'เริ่ม 2 mk/day หรือ 60 mg/m²/day วันละครั้ง (MAX 60 mg/day) นาน 4-6 สัปดาห์ จากนั้น 1.5 mk/dose หรือ 40 mg/m²/dose วันเว้นวัน (MAX 40 mg/dose)'},
+      {label:'Nephrotic taper (วันเว้นวัน)', daily:false, minD:1.5, maxD:1.5, maxDose:40, iv:'qd', note:'หลัง 4-6 สัปดาห์แรก: 1.5 mk/dose หรือ 40 mg/m²/dose วันเว้นวัน (MAX 40 mg/dose) แล้วลดจนหยุด'},
+      {label:'Nephrotic relapse', minD:2, maxD:2, maxDay:80, iv:'qd', note:'British pediatric nephrology — first 3 episodes: 2 mk/day หรือ 60 mg/m²/day (MAX 80 mg/day) จนโปรตีนในปัสสาวะหายต่อเนื่อง 3 วัน (นานสุด 28 วัน) แล้วลดเป็น 1-1.5 mk/dose หรือ 40 mg/m²/dose (MAX 60 mg/dose) วันเว้นวัน นาน 4 สัปดาห์'},
+      {label:'Nephrotic frequent relapses', daily:false, minD:0.5, maxD:1, iv:'qd', note:'Frequent relapses: 0.5-1 mk/dose วันเว้นวัน นาน 3-6 เดือน'}
     ],
     note:'ยาเตรียมเฉพาะราย<br>dose เดียวกับ Prednisolone tab'},
   // Anti-epileptic
   {id:'diaz-iv', name:'Diazepam IV/PO', prep:'10 mg/2 mL', concMg:10, concVol:2, unit:'mL', minD:0.2, maxD:0.5, cat:'Anti-epileptic', note:diazNote,
     indications:[
       {label:'Status epilepticus (IV)', iv:'single', byAge:[
-        {minMo:0, maxMo:0, minD:0.2, maxD:0.5, maxDose:5, note:'Neonates: QSNICH ระบุว่าไม่แนะนำเป็นยาตัวแรก'},
+        {minMo:0, maxMo:0, minD:0, maxD:0, note:'Neonates: QSNICH ไม่แนะนำเป็นยาตัวแรก (not recommended as a first line agent) และไม่ได้ระบุขนาดยา'},
         {minMo:1, maxMo:59, minD:0.2, maxD:0.5, maxDose:5, note:'&gt;30 วัน - &lt;5 ปี: 0.2-0.5 mk/dose slow IV ทุก 2-5 นาที (MAX total dose 5 mg) ให้ซ้ำได้ใน 2-4 ชม.'},
         {minMo:60, maxMo:9999, fixedMg:1, maxDay:10, note:'≥5 ปี-Adolescents: 1 mg slow IV ทุก 2-5 นาที (MAX total dose 10 mg) ให้ซ้ำได้ใน 2-4 ชม.'}
       ]},
-      {label:'Sedation ก่อนหัตถการ (IV)', minD:0.05, maxD:0.1, note:'Infants-Children: IV 0.05-0.1 mk/dose ทุก 3-5 ชั่วโมง (MAX total dose 0.25 mk)'},
+      {label:'Sedation ก่อนหัตถการ (IV)', minD:0.05, maxD:0.1, maxTotalMk:0.25, note:'Infants-Children: IV 0.05-0.1 mk/dose ทุก 3-5 ชั่วโมง (MAX total dose 0.25 mk)', warn:'⚠️ ช่วงเวลา "ทุก 3-5 ชั่วโมง" คัดตามรูป QSNICH — รอตรวจสอบกับต้นฉบับ ควรยืนยันกับเภสัชกรก่อนใช้กำหนดเวลาให้ยาซ้ำ'},
       {label:'Sedation ก่อนหัตถการ (oral)', minD:0.2, maxD:0.5, maxDose:10, iv:'single', note:'ให้ 45-60 นาทีก่อนทำหัตถการ — Infants ≥6 เดือน 0.2-0.3 mk | Children 0.2-0.5 mk | Adolescents 0.2-0.3 mk (MAX 10 mg/dose)'},
       {label:'Febrile seizure px (oral)', minD:1, maxD:1, daily:true, iv:'q 8 hr', note:'Oral 1 mk/day แบ่งให้ทุก 8 ชม. เริ่มตั้งแต่มีไข้ จนไข้หายไป 24 ชม.'},
       {label:'Spasticity (oral)', minD:0.12, maxD:0.8, daily:true, maxDose:10, iv:'q 6-8 hr', note:'≥6 เดือน-Children: 1-2.5 mg ทุก 6-8 ชม. หรือ 0.12-0.8 mk/day แบ่งทุก 6-8 ชม. (MAX 10 mg/dose)<br>12 ปี-Adolescents: 2-10 mg วันละ 2-4 ครั้ง<br>Cerebral palsy: 0.01-0.3 mk/day แบ่งวันละ 2-4 ครั้ง<br>Tetanus: &gt;30 วัน และ &lt;5 ปี 1-2 mg ทุก 2-4 ชม. | ≥5 ปี 5-10 mg ทุก 3-4 ชม. ตามอาการ'}
     ]},
-  {id:'diaz-pr-2', name:'Diazepam PR', prep:'2 mg/tab', concMg:2, concVol:1, unit:'tab', minD:0.5, maxD:0.5, cat:'Anti-epileptic', note:diazPrNote},
-  {id:'diaz-pr-5', name:'Diazepam PR', prep:'5 mg/tab', concMg:5, concVol:1, unit:'tab', minD:0.5, maxD:0.5, cat:'Anti-epileptic', note:diazPrNote},
+  {id:'diaz-pr-2', name:'Diazepam PR', prep:'2 mg/tab', concMg:2, concVol:1, unit:'tab', minD:0.2, maxD:0.5, maxDose:20, cat:'Anti-epileptic', note:diazPrNote},
+  {id:'diaz-pr-5', name:'Diazepam PR', prep:'5 mg/tab', concMg:5, concVol:1, unit:'tab', minD:0.2, maxD:0.5, maxDose:20, cat:'Anti-epileptic', note:diazPrNote},
   {id:'midaz', name:'Midazolam', prep:'5 mg/mL', concMg:5, concVol:1, unit:'mL', minD:0.1, maxD:0.15, cat:'Anti-epileptic'},
   {id:'pheno-load', name:'Phenobarbital load', prep:'200 mg/mL', concMg:200, concVol:1, unit:'mL', minD:15, maxD:20, cat:'Anti-epileptic',
     note:'Infant &amp; Children (IV): 15-20 mk ครั้งเดียว หรือให้ซ้ำทุก 30 นาที ที่ 5-10 mk จนหยุดชัก — MAX total 40 mk (cumulative MAX 80 mk/day)<br>Neonates (IV): 5-20 mk ครั้งเดียวหรือให้ซ้ำทุก 15-20 นาที (MAX total 40 mk)<br>Neonatal abstinence syndrome: IV 16 mk ครั้งเดียว | Oral 16 mk แบ่ง 2 ครั้งทุก 4-6 ชม.<br>Neuroprotectant หลัง anoxic injury: IV 40 mk ครั้งเดียวก่อนทำ cooling<br>Therapeutic level 15-40 mcg/mL<br>เริ่ม maintenance หลัง loading 12-24 ชม.'},
@@ -2846,23 +2906,27 @@ const drugRegistry = [
   {id:'phenyt-load', name:'Phenytoin load', prep:'250 mg/5 mL', concMg:250, concVol:5, unit:'mL', minD:15, maxD:20, maxDose:1500, cat:'Anti-epileptic',
     note:'Infants, Children &amp; Adults (IV): load 15-20 mk (MAX 1,500 mg)<br>Neonate (IV): 20 mk ครั้งเดียว<br>Seizure px หลัง traumatic brain injury: 18 mk IV ให้นาน 20 นาที แล้วตามด้วย 6 mk/day แบ่งทุก 8 ชม. นาน 48 ชม.<br>เริ่ม maintenance หลัง loading 12 ชม.<br>' + phenytNote},
   {id:'phenyt-maint', name:'Phenytoin maint', prep:'100 mg/cap', concMg:100, concVol:1, unit:'cap', minD:5, maxD:10, daily:true, cat:'Anti-epileptic', note:phenytNote, indications:phenytMaintInds},
-  {id:'valp-load', name:'Valproate load', prep:'400 mg/4 mL (100 mg/mL)', concMg:100, concVol:1, unit:'mL', minD:20, maxD:40, cat:'Anti-epileptic', alias:'Depakine,Sodium valproate',
+  {id:'valp-load', name:'Valproate load', prep:'400 mg/4 mL (100 mg/mL)', concMg:100, concVol:1, unit:'mL', minD:20, maxD:40, ageMinMo:24, gateNote:'QSNICH ไม่แนะนำให้ใช้ในเด็กอายุ &lt;2 ปี (เสี่ยงพิษต่อตับ)', cat:'Anti-epileptic', alias:'Depakine,Sodium valproate',
     note:'Refractory status epilepticus (IV) Infants &amp; Children: 20-40 mk ด้วยอัตรา 6 mk/min แล้วตามด้วย continuous IV drip 5 mk/hr (range 1-6 mk/hr)<br>เมื่อ seizure free 6 ชม. ลดอัตราลง 1 mk/hr ทุก 2 ชม.<br>Therapeutic level 50-100 mcg/mL<br>⚠️ ไม่แนะนำให้ใช้ในเด็กอายุ &lt;2 ปี เนื่องจากเพิ่มความเสี่ยงพิษต่อตับ'},
-  {id:'valp-maint', name:'Valproate maint', prep:'200 mg/tab', concMg:200, concVol:1, unit:'tab', minD:30, maxD:60, daily:true, cat:'Anti-epileptic', alias:'Depakine,Valparin,Epiate,Sodium valproate',
+  {id:'valp-maint', name:'Valproate maint', prep:'200 mg/tab', concMg:200, concVol:1, unit:'tab', minD:30, maxD:60, daily:true, maxDay:1500, ageMinMo:24, gateNote:'QSNICH ไม่แนะนำให้ใช้ในเด็กอายุ &lt;2 ปี (เสี่ยงพิษต่อตับ)', cat:'Anti-epileptic', alias:'Depakine,Valparin,Epiate,Sodium valproate',
     note:'เริ่ม 10-15 mk/day แบ่งวันละ 1-3 ครั้ง เพิ่มสัปดาห์ละ 5-10 mk/day จนถึง therapeutic level<br>Maintenance 30-60 mk/day แบ่งวันละ 2-3 ครั้ง (ถ้าใช้ร่วมกับยากันชักตัวอื่นอาจใช้ถึง 100 mk/day, MAX ผู้ใหญ่ 1,500 mg/day)<br>IV: ขนาดรวมต่อวันเท่ากับ oral แต่แบ่งให้ทุก 6 ชม.<br>Therapeutic level 50-100 mcg/mL<br>⚠️ ไม่แนะนำให้ใช้ในเด็กอายุ &lt;2 ปี เนื่องจากเพิ่มความเสี่ยงพิษต่อตับ'},
-  {id:'leve-load', name:'Levetiracetam load', prep:'100 mg/mL (5 mL vial)', concMg:100, concVol:1, unit:'mL', minD:60, maxD:60, maxDose:4500, safeRangeText:'60 mg/kg ครั้งเดียว', cat:'Anti-epileptic', alias:'Keppra,Lecetam',
+  {id:'leve-load', name:'Levetiracetam load', prep:'100 mg/mL (5 mL vial)', concMg:100, concVol:1, unit:'mL', minD:60, maxD:60, maxDose:4500, cat:'Anti-epileptic', alias:'Keppra,Lecetam',
+    indications:[{label:'Status epilepticus (IV)', iv:'single', byAge:[
+      {maxMo:0, minD:20, maxD:30, note:'Neonates: 20-30 mk ครั้งเดียว'},
+      {minMo:1, minD:60, maxD:60, maxDose:4500, safeRangeText:'60 mg/kg ครั้งเดียว', note:'Infants, Children &amp; Adolescents: 60 mk ครั้งเดียว (MAX 4,500 mg/dose)'}]}],
     note:'Status epilepticus / urgent therapy (IV) — Infants, Children &amp; Adolescents: 60 mk ครั้งเดียว (MAX 4,500 mg/dose)<br>Neonates: 20-30 mk ครั้งเดียว<br>Maintenance MAX ในผู้ใหญ่ 3,000 mg/dose<br>QSNICH: ข้อมูลการใช้ใน status epilepticus ยังมีจำกัด<br>' + leveRenalNote},
   {id:'leve-maint-250', name:'Levetiracetam maint', prep:'250 mg/tab', concMg:250, concVol:1, unit:'tab', minD:10, maxD:30, cat:'Anti-epileptic', alias:'Keppra,Lecetam', note:leveRenalNote, indications:leveMaintInds},
   {id:'leve-maint-500', name:'Levetiracetam maint', prep:'500 mg/tab', concMg:500, concVol:1, unit:'tab', minD:10, maxD:30, cat:'Anti-epileptic', alias:'Keppra,Lecetam', note:leveRenalNote, indications:leveMaintInds},
   // Procedural sedation
-  {id:'chloral-250', name:'Chloral hydrate', prep:'250 mg/5 mL', concMg:250, concVol:5, unit:'mL', minD:25, maxD:75, cat:'Sedation', note:'Sedation/anxiety: 25-50 mk/<b>day</b> แบ่งให้ทุก 6-8 ชม. (MAX 500 mg/dose)<br>ก่อนตรวจ EEG (30-60 นาที): 25-50 mk/dose อาจซ้ำใน 30 นาที (total MAX 100 mk หรือ 1 g ใน infants, 2 g ใน children)<br>Sedation หัตถการที่ไม่เจ็บ: 50-75 mk/dose ก่อน 30-60 นาที (total MAX 120 mk หรือ 1 g/2 g)<br>Hypnotic: 50 mk (MAX 1 g/day ใน Infants, 2 g/day ใน Children)<br>NB: 25-75 mk/dose ระวังพิษสะสม<br>Adult Sedation: 250 mg tid | Hypnotic: 500-1000 mg hs (MAX 2 g/24hr)<br>Renal CrCl<50: หลีกเลี่ยง'},
-  {id:'chloral-500', name:'Chloral hydrate', prep:'500 mg/5 mL', concMg:500, concVol:5, unit:'mL', minD:25, maxD:75, cat:'Sedation', note:'Sedation/anxiety: 25-50 mk/<b>day</b> แบ่งให้ทุก 6-8 ชม. (MAX 500 mg/dose)<br>ก่อนตรวจ EEG (30-60 นาที): 25-50 mk/dose อาจซ้ำใน 30 นาที (total MAX 100 mk หรือ 1 g ใน infants, 2 g ใน children)<br>Sedation หัตถการที่ไม่เจ็บ: 50-75 mk/dose ก่อน 30-60 นาที (total MAX 120 mk หรือ 1 g/2 g)<br>Hypnotic: 50 mk (MAX 1 g/day ใน Infants, 2 g/day ใน Children)<br>NB: 25-75 mk/dose ระวังพิษสะสม<br>Adult Sedation: 250 mg tid | Hypnotic: 500-1000 mg hs (MAX 2 g/24hr)<br>Renal CrCl<50: หลีกเลี่ยง'},
+  {id:'chloral-250', name:'Chloral hydrate', prep:'250 mg/5 mL', concMg:250, concVol:5, unit:'mL', minD:25, maxD:75, cat:'Sedation', indications:chloralInds, note:'Sedation/anxiety: 25-50 mk/<b>day</b> แบ่งให้ทุก 6-8 ชม. (MAX 500 mg/dose)<br>ก่อนตรวจ EEG (30-60 นาที): 25-50 mk/dose อาจซ้ำใน 30 นาที (total MAX 100 mk หรือ 1 g ใน infants, 2 g ใน children)<br>Sedation หัตถการที่ไม่เจ็บ: 50-75 mk/dose ก่อน 30-60 นาที (total MAX 120 mk หรือ 1 g/2 g)<br>Hypnotic: 50 mk (MAX 1 g/day ใน Infants, 2 g/day ใน Children)<br>NB: 25-75 mk/dose ระวังพิษสะสม<br>Adult Sedation: 250 mg tid | Hypnotic: 500-1000 mg hs (MAX 2 g/24hr)<br>Renal CrCl<50: หลีกเลี่ยง'},
+  {id:'chloral-500', name:'Chloral hydrate', prep:'500 mg/5 mL', concMg:500, concVol:5, unit:'mL', minD:25, maxD:75, cat:'Sedation', indications:chloralInds, note:'Sedation/anxiety: 25-50 mk/<b>day</b> แบ่งให้ทุก 6-8 ชม. (MAX 500 mg/dose)<br>ก่อนตรวจ EEG (30-60 นาที): 25-50 mk/dose อาจซ้ำใน 30 นาที (total MAX 100 mk หรือ 1 g ใน infants, 2 g ใน children)<br>Sedation หัตถการที่ไม่เจ็บ: 50-75 mk/dose ก่อน 30-60 นาที (total MAX 120 mk หรือ 1 g/2 g)<br>Hypnotic: 50 mk (MAX 1 g/day ใน Infants, 2 g/day ใน Children)<br>NB: 25-75 mk/dose ระวังพิษสะสม<br>Adult Sedation: 250 mg tid | Hypnotic: 500-1000 mg hs (MAX 2 g/24hr)<br>Renal CrCl<50: หลีกเลี่ยง'},
   {id:'midaz-iv', name:'Midazolam IV', prep:'5 mg/mL', concMg:5, concVol:1, unit:'mL', minD:0.05, maxD:0.2, cat:'Sedation', alias:'Dormicum',
     indications:[
       {label:'Sedation (Conscious) IV', minD:0.05, maxD:0.1, iv:'titrate',
         byAge:[
           {maxMo:0, minD:0.05, maxD:0.15, iv:'q 2-4 hr', note:'NB: IV/IM 0.05-0.15 mk q2-4hr<br>Cont: 0.01-0.06 mk/hr<br>Intranasal: 0.2-0.3 mk<br>Sublingual: 0.2 mk'},
-          {minMo:1, maxMo:9999, minD:0.05, maxD:0.1, iv:'titrate', note:'IV titrate ช้าๆ รอ 2 นาที ก่อนปรับ<br>ห้ามเกิน 2.5 mg ใน 2 นาที (total 2.5-5 mg)<br>Adult Conscious sedation IV titrate; Cont 0.02-0.1 mk/hr (1-7 mg/hr)'}
+          {minMo:1, maxMo:215, minD:0, maxD:0, note:'Infants-Adolescents: ใช้ indication "Pre-op / Procedure IV" (ขนาดตามอายุ)'},
+          {minMo:216, maxMo:9999, minTotal:2.5, maxTotal:5, iv:'titrate', note:'IV titrate ช้าๆ รอ 2 นาที ก่อนปรับ<br>ห้ามเกิน 2.5 mg ใน 2 นาที (total 2.5-5 mg)<br>Adult Conscious sedation IV titrate; Cont 0.02-0.1 mk/hr (1-7 mg/hr)'}
         ]
       },
       {label:'Status epilepticus refractory', minD:0.2, maxD:0.2, iv:'loading + cont', note:'Loading 0.2 mk IV → Cont 0.05-2 mk/hr (0.83-33.2 mcg/kg/min)<br>ปรับครั้งละ 1 mcg/kg/min ทุก 15 นาที<br>Breakthrough seizure: IV bolus 0.1-0.2 mk + เพิ่ม rate'},
@@ -2887,17 +2951,23 @@ const drugRegistry = [
     indications:[
       {label:'Acute pain IV/IM/SC', minD:0.05, maxD:0.2, iv:'q 2-4 hr',
         byAge:[
-          {maxMo:0, minD:0.05, maxD:0.1, iv:'q 4-6 hr', maxDose:0.3, note:'NB: 0.05 mk q4-6hr (MAX 0.1 mk/dose)<br>Cont IV: 0.01 mk/hr (MAX 0.015-0.02 mk/hr)'},
-          {minMo:1, maxMo:9999, minD:0.05, maxD:0.2, iv:'q 2-4 hr', note:'<50 kg: เริ่ม 0.05 mk q3-4hr → titrate 0.1-0.2 mk q2-4hr (initial max 0.3 mk)<br>Usual MAX/dose: Infants 2mg | 1-6yr 4mg | 7-12yr 8mg | Adolescents 10mg<br>≥50 kg: 5-8 mg q2-4hr<br>Adult IM/IV/SC: 2.5-20 mg q2-6hr<br>Cont IV Adult: 0.8-10 mg/hr (MAX 80 mg/hr)'}
+          {minKg:50, minTotal:5, maxTotal:8, iv:'q 2-4 hr', note:'≥50 kg: 5-8 mg ทุก 2-4 ชม. ตามอาการ'},
+          {maxMo:0, minD:0.05, maxD:0.1, iv:'q 4-6 hr', note:'Neonates: เริ่ม 0.05 mk ทุก 4-6 ชม. (MAX 0.1 mg/kg/dose)<br>Cont IV: เริ่ม 0.01 mk/hr ไม่เกิน 0.015-0.02 mk/hr'},
+          {minMo:1, maxMo:11, minD:0.05, maxD:0.2, maxDose:2, iv:'q 2-4 hr', note:'Infants &lt;50 kg: เริ่ม 0.05 mk ทุก 3-4 ชม. (initial max 0.3 mk) → 0.1-0.2 mk ทุก 2-4 ชม. — usual MAX 2 mg/dose'},
+          {minMo:12, maxMo:83, minD:0.05, maxD:0.2, maxDose:4, iv:'q 2-4 hr', note:'Children 1-6 ปี &lt;50 kg: เริ่ม 0.05 mk ทุก 3-4 ชม. (initial max 0.3 mk) → 0.1-0.2 mk ทุก 2-4 ชม. — usual MAX 4 mg/dose'},
+          {minMo:84, maxMo:155, minD:0.05, maxD:0.2, maxDose:8, iv:'q 2-4 hr', note:'Children 7-12 ปี &lt;50 kg: เริ่ม 0.05 mk ทุก 3-4 ชม. (initial max 0.3 mk) → 0.1-0.2 mk ทุก 2-4 ชม. — usual MAX 8 mg/dose'},
+          {minMo:156, maxMo:9999, minD:0.05, maxD:0.2, maxDose:10, iv:'q 2-4 hr', note:'Adolescents &lt;50 kg: เริ่ม 0.05 mk ทุก 3-4 ชม. (initial max 0.3 mk) → 0.1-0.2 mk ทุก 2-4 ชม. — usual MAX 10 mg/dose<br>Adults: IM/IV/SC 2.5-20 mg ทุก 2-6 ชม. | cont 0.8-10 mg/hr (MAX 80 mg/hr)'}
         ]
       },
-      {label:'Acute pain (severe) Cont IV', minD:0.01, maxD:0.04, iv:'cont/hr', note:'Cont IV/SC infusion: เริ่ม 0.01 mk/hr → ปรับ 0.01-0.04 mk/hr (max 0.07 mk/hr)<br>≥50 kg: 1.5 mg/hr<br>Adult: 0.8-10 mg/hr (MAX 80 mg/hr)'}
+      {label:'Acute pain (severe) Cont IV', minD:0.01, maxD:0.04, iv:'cont/hr', perHr:true, note:'Cont IV/SC infusion: เริ่ม 0.01 mk/hr → ปรับ 0.01-0.04 mk/hr (max 0.07 mk/hr)<br>≥50 kg: 1.5 mg/hr<br>Adult: 0.8-10 mg/hr (MAX 80 mg/hr)'}
     ],
     note:'⚠️ Opioid — เฝ้าระวัง resp depression, สำรอง Naloxone<br>Renal: CrCl 10-50 → 75%, <10 → 50% ของขนาดปกติ<br>IV→Oral switch: ขนาด × 3'
   },
   {id:'morphine-syr', name:'Morphine syr', prep:'10 mg/5 mL (GPO)', concMg:10, concVol:5, unit:'mL', minD:0.2, maxD:0.5, cat:'Sedation', alias:'MO,Morphine,Morphine sulfate',
     indications:[
-      {label:'Acute pain Oral', minD:0.2, maxD:0.5, iv:'q 3-4 hr', maxDose:0.3, note:'<50 kg: 0.2-0.5 mk q3-4hr (initial max 0.3 mk/dose)<br>≥50 kg: 15-20 mg q3-4hr (initial max 0.3 mk/dose)<br>IV→Oral switch: ขนาด × 3 เพื่อคุม pain'}
+      {label:'Acute pain Oral', minD:0.2, maxD:0.5, iv:'q 3-4 hr', note:'Oral (solution/immediate release) — &lt;50 kg: 0.2-0.5 mk/dose ทุก 3-4 ชม. | ≥50 kg: 15-20 mg ทุก 3-4 ชม. (initial maximum dose 0.3 mg/kg)<br>IV→Oral switch: ขนาด × 3 เพื่อคุม pain',
+       byAge:[{minKg:50, minTotal:15, maxTotal:20, note:'≥50 kg: 15-20 mg ทุก 3-4 ชม. ตามอาการ (initial maximum dose 0.3 mg/kg)'},
+              {maxKg:49.99, minD:0.2, maxD:0.5, note:'&lt;50 kg: 0.2-0.5 mk/dose ทุก 3-4 ชม. ตามอาการ (initial maximum dose 0.3 mg/kg)'}]}
     ],
     note:'⚠️ Opioid (solution/immediate release) — เฝ้าระวัง resp depression<br>Renal: CrCl 10-50 → 75%, <10 → 50%'
   },
@@ -2915,13 +2985,13 @@ const drugRegistry = [
   },
   {id:'fentanyl', name:'Fentanyl', prep:'50 mcg/mL (2 mL amp)', concMg:50, concVol:1, unit:'mL', doseUnit:'mcg', minD:1, maxD:2, cat:'Sedation',
     indications:[
-      {label:'Acute pain (Opioid-naive) IV', minD:1, maxD:2, iv:'q 2-4 hr',
+      {label:'Acute pain (Opioid-naive) IV', iv:'q 2-4 hr',
         byAge:[
           {maxMo:0, minD:1, maxD:2, iv:'q 2-4 hr', note:'NB: 1-2 mcg/kg/dose slow IV push (ซ้ำได้ทุก 2-4 ชม.)'},
-          {minMo:1, maxMo:23, minD:1, maxD:4, iv:'q 2-4 hr', note:'Infants: 1-2 mcg/kg/dose ซ้ำได้ทุก 2-4 ชม. ปรับตามการตอบสนอง (อาจได้ถึง 4 mcg/kg/dose)'},
-          {minMo:24, maxMo:215, minD:0.5, maxD:2, iv:'q 30-60 min', note:'Children &lt;2 ปี: 1-2 mcg/kg/dose ซ้ำได้ทุก 30-60 นาที<br>Adolescents &lt;18 ปี &lt;50 kg: 0.5-1 mcg/kg/dose ทุก 1-2 ชม. | ≥50 kg: 25-50 mcg ทุก 1-2 ชม.'},
-          {minMo:216, maxMo:9999, minD:0.5, maxD:1, iv:'q 1-2 hr', note:'Adult &lt;50 kg: 0.5-1 mcg/kg/dose ทุก 1-2 ชม. | ≥50 kg: 25-50 mcg ทุก 1-2 ชม.'}
-        ]
+          {minMo:1, maxMo:11, minD:1, maxD:4, iv:'q 2-4 hr', note:'Infants: 1-2 mcg/kg/dose ซ้ำได้ทุก 2-4 ชม. ปรับตามการตอบสนอง (อาจได้ถึง 4 mcg/kg/dose)'},
+          {minMo:12, maxMo:23, minD:1, maxD:2, iv:'q 30-60 min', note:'Children &lt;2 ปี: 1-2 mcg/kg/dose IV ซ้ำได้ทุก 30-60 นาที ปรับตามการตอบสนอง'},
+          {minMo:144, maxMo:215, minD:0.5, maxD:1, iv:'q 1-2 hr', note:'Adolescents &lt;18 ปี: &lt;50 kg 0.5-1 mcg/kg/dose ซ้ำได้ทุก 1-2 ชม. | ≥50 kg 25-50 mcg ซ้ำได้ทุก 1-2 ชม.'}
+        ], note:'QSNICH ไม่ได้ระบุขนาด acute pain สำหรับอายุ 2-11 ปี และผู้ใหญ่'
       },
       {label:'ET intubation', minD:1, maxD:5, iv:'single',
         byAge:[
@@ -2929,11 +2999,11 @@ const drugRegistry = [
           {minMo:1, maxMo:9999, minD:1, maxD:5, note:'Infants &amp; Children: 1-5 mcg/kg/dose slow IV'}
         ]
       },
-      {label:'Cont analgesia / sedation', minD:0.5, maxD:5, iv:'cont mcg/kg/hr',
+      {label:'Cont analgesia / sedation', iv:'cont mcg/kg/hr', perHr:true, note:'QSNICH ไม่ได้ระบุขนาด continuous สำหรับผู้ใหญ่',
         byAge:[
           {maxMo:0, minD:0.5, maxD:3, note:'NB: bolus 1-2 mcg/kg slow IV → cont 0.5-1 mcg/kg/hr (ปรับให้อยู่ในช่วง 1-3 mcg/kg/hr)'},
-          {minMo:1, maxMo:215, minD:1, maxD:5, note:'Infants &amp; Children: bolus 1-2 mcg/kg → cont 1 mcg/kg/hr (ปรับ 1-5 mcg/kg/hr)'},
-          {minMo:216, maxMo:9999, minD:0.5, maxD:2, note:'Adolescents &lt;18 ปี ≤50 kg: bolus 0.5-2 mcg/kg → cont 0.5-2 mcg/kg/hr<br>&gt;50 kg: bolus 25-100 mcg/dose → cont 25-200 mcg/hr'}
+          {minMo:1, maxMo:143, minD:1, maxD:5, note:'Infants &amp; Children: bolus 1-2 mcg/kg → cont 1 mcg/kg/hr (ปรับ 1-5 mcg/kg/hr)'},
+          {minMo:144, maxMo:215, minD:0.5, maxD:2, note:'Adolescents &lt;18 ปี ≤50 kg: bolus 0.5-2 mcg/kg → cont 0.5-2 mcg/kg/hr<br>&gt;50 kg: bolus 25-100 mcg/dose → cont 25-200 mcg/hr'}
         ]
       }
     ],
@@ -2965,10 +3035,10 @@ const drugRegistry = [
   {id:'cefacl-syr-125', name:'Cefaclor syr (2nd)', prep:'125 mg/5 mL', concMg:125, concVol:5, unit:'mL', minD:20, maxD:40, daily:true, cat:'Cephalosporins'},
   {id:'cefacl-syr-250', name:'Cefaclor syr (2nd)', prep:'250 mg/5 mL', concMg:250, concVol:5, unit:'mL', minD:20, maxD:40, daily:true, cat:'Cephalosporins'},
   {id:'cefacl-tab', name:'Cefaclor tab', prep:'375 mg/tab', concMg:375, concVol:1, unit:'tab', minD:20, maxD:40, daily:true, cat:'Cephalosporins'},
-  {id:'cefdin-syr', name:'Cefdinir syr (3rd)', prep:'125 mg/5 mL (30 mL)', concMg:125, concVol:5, unit:'mL', minD:14, maxD:14, daily:true, maxDose:600, cat:'Cephalosporins', alias:'Omnicef', note:cefdinNote},
-  {id:'cefdin-cap', name:'Cefdinir cap', prep:'300 mg/cap', concMg:300, concVol:1, unit:'cap', minD:14, maxD:14, daily:true, maxDose:600, cat:'Cephalosporins', alias:'Omnicef', note:cefdinNote},
-  {id:'cefix-syr', name:'Cefixime syr (3rd)', prep:'100 mg/5 mL (30 mL)', concMg:100, concVol:5, unit:'mL', minD:8, maxD:8, daily:true, maxDose:400, cat:'Cephalosporins', alias:'Cefspan', note:cefixNote},
-  {id:'cefix-cap', name:'Cefixime cap', prep:'100 mg/cap', concMg:100, concVol:1, unit:'cap', minD:8, maxD:8, daily:true, maxDose:400, cat:'Cephalosporins', alias:'Cefspan', note:cefixNote},
+  {id:'cefdin-syr', name:'Cefdinir syr (3rd)', prep:'125 mg/5 mL (30 mL)', concMg:125, concVol:5, unit:'mL', minD:14, maxD:14, daily:true, maxDay:600, cat:'Cephalosporins', alias:'Omnicef', note:cefdinNote},
+  {id:'cefdin-cap', name:'Cefdinir cap', prep:'300 mg/cap', concMg:300, concVol:1, unit:'cap', minD:14, maxD:14, daily:true, maxDay:600, cat:'Cephalosporins', alias:'Omnicef', note:cefdinNote},
+  {id:'cefix-syr', name:'Cefixime syr (3rd)', prep:'100 mg/5 mL (30 mL)', concMg:100, concVol:5, unit:'mL', minD:8, maxD:8, daily:true, maxDay:400, ageMinMo:6, gateNote:'QSNICH: ยังไม่รับรองการใช้ในเด็กอายุ &lt;6 เดือน', cat:'Cephalosporins', alias:'Cefspan', note:cefixNote},
+  {id:'cefix-cap', name:'Cefixime cap', prep:'100 mg/cap', concMg:100, concVol:1, unit:'cap', minD:8, maxD:8, daily:true, maxDay:400, ageMinMo:6, gateNote:'QSNICH: ยังไม่รับรองการใช้ในเด็กอายุ &lt;6 เดือน', cat:'Cephalosporins', alias:'Cefspan', note:cefixNote},
   // Macrolides
   {id:'eryth-syr', name:'Erythromycin syr', prep:'200 mg/5 mL', concMg:200, concVol:5, unit:'mL', minD:30, maxD:50, daily:true, cat:'Macrolides'},
   {id:'eryth-cap', name:'Erythromycin cap', prep:'250 mg/cap', concMg:250, concVol:1, unit:'cap', minD:30, maxD:50, daily:true, cat:'Macrolides'},
@@ -2987,9 +3057,9 @@ const drugRegistry = [
   // Quinolones
   {id:'cipro-tab-250', name:'Ciprofloxacin', prep:'250 mg/tab', concMg:250, concVol:1, unit:'tab', minD:20, maxD:30, daily:true, maxDose:750, cat:'Quinolones', note:ciproNote, indications:ciproInds},
   {id:'cipro-tab-500', name:'Ciprofloxacin', prep:'500 mg/tab', concMg:500, concVol:1, unit:'tab', minD:20, maxD:30, daily:true, maxDose:750, cat:'Quinolones', note:ciproNote, indications:ciproInds},
-  {id:'norflox-tab-100', name:'Norfloxacin', prep:'100 mg/tab', concMg:100, concVol:1, unit:'tab', minD:7.5, maxD:10, maxDose:400, cat:'Quinolones', note:norfloxNote},
-  {id:'norflox-tab-200', name:'Norfloxacin', prep:'200 mg/tab', concMg:200, concVol:1, unit:'tab', minD:7.5, maxD:10, maxDose:400, cat:'Quinolones', note:norfloxNote},
-  {id:'norflox-tab-400', name:'Norfloxacin', prep:'400 mg/tab', concMg:400, concVol:1, unit:'tab', minD:7.5, maxD:10, maxDose:400, cat:'Quinolones', note:norfloxNote},
+  {id:'norflox-tab-100', name:'Norfloxacin', prep:'100 mg/tab', concMg:100, concVol:1, unit:'tab', minD:7.5, maxD:10, maxDose:400, ageMinMo:7, gateNote:'QSNICH ระบุขนาดสำหรับอายุ &gt;6 เดือน-18 ปี', cat:'Quinolones', note:norfloxNote},
+  {id:'norflox-tab-200', name:'Norfloxacin', prep:'200 mg/tab', concMg:200, concVol:1, unit:'tab', minD:7.5, maxD:10, maxDose:400, ageMinMo:7, gateNote:'QSNICH ระบุขนาดสำหรับอายุ &gt;6 เดือน-18 ปี', cat:'Quinolones', note:norfloxNote},
+  {id:'norflox-tab-400', name:'Norfloxacin', prep:'400 mg/tab', concMg:400, concVol:1, unit:'tab', minD:7.5, maxD:10, maxDose:400, ageMinMo:7, gateNote:'QSNICH ระบุขนาดสำหรับอายุ &gt;6 เดือน-18 ปี', cat:'Quinolones', note:norfloxNote},
   // Others
   {id:'metro-iv', name:'Metronidazole IV', prep:'500 mg/100 mL (5 mg/mL)', concMg:5, concVol:1, unit:'mL', minD:22.5, maxD:40, daily:true, cat:'Others', note:metroNote, indications:metroIvInds},
   {id:'metro-syr', name:'Metronidazole syr', prep:'200 mg/5 mL (60 mL)', concMg:200, concVol:5, unit:'mL', minD:15, maxD:50, daily:true, cat:'Others', note:metroNote, indications:metroOralInds},
@@ -3025,7 +3095,7 @@ const drugRegistry = [
   {id:'adr-ncpr', name:'Adrenaline NCPR', prep:'1:10,000', concMg:0.1, concVol:1, unit:'mL', minD:0.01, maxD:0.01, cat:'Adrenaline', alias:'Epinephrine'},
   // Antacid
   {id:'alum', name:'Alum milk', prep:'240 mL/bottle', concMg:0, concVol:1, unit:'mL', minD:0, maxD:0, cat:'Antacid', alias:'Aluminium hydroxide,Magnesium hydroxide,Alum milk'},
-  {id:'alum-tab', name:'Al(OH)3 tab', prep:'500 mg/tab', concMg:500, concVol:1, unit:'tab', minD:12.5, maxD:37.5, cat:'Antacid', alias:'Aluminium hydroxide,Alum', note:'50-150mk/d ÷4-6 พร้อมอาหาร<br>Hyperphosphatemia CRF'},
+  {id:'alum-tab', name:'Al(OH)3 tab', prep:'500 mg/tab', concMg:500, concVol:1, unit:'tab', minD:50, maxD:150, daily:true, cat:'Antacid', alias:'Aluminium hydroxide,Alum', note:'50-150mk/d ÷4-6 พร้อมอาหาร<br>Hyperphosphatemia CRF'},
   {id:'sime-drop', name:'Simethicone', prep:'Drop 40mg/0.6mL', concMg:40, concVol:0.6, unit:'mL', minD:0, maxD:0, cat:'Antacid', note:'<2yr:20mg qid MAX240mg/d<br><12yr:40mg qid MAX480mg/d<br>≥12yr:40-125mg qid MAX500mg/d'},
   {id:'sime-tab', name:'Simethicone', prep:'Tab 80mg/tab', concMg:80, concVol:1, unit:'tab', minD:0, maxD:0, cat:'Antacid'},
   // Decongestant
@@ -3085,7 +3155,7 @@ function renderDose(w, am) {
     drugRow('Ibuprofen syrup','','100 mg/5 mL','5-10 mk/Dose',ibuFixedDose, 5*w, 10*w, (5*w*5)/100, (10*w*5)/100, 'prn q 6-8 hr', ibuRowNote, 400),
     drugRow('Ibuprofen tab','','200 mg/tab','','20 kg = ½-1 tab', null, null, (5*w)/200, (10*w)/200, '', ''),
     drugRow('Ibuprofen tab','','400 mg/tab','','40 kg = ½-1 tab', null, null, (5*w)/400, (10*w)/400, '', ''),
-    drugRow('Diclofenac tab','(Voltaren)','25 mg/tab','2-3 mk/Day','JIA แบ่ง 2-4 ครั้ง', (w*2)/3, (w*3)/3, ((w*2)/3)/25, ((w*3)/3)/25, 'q 6-12 hr', 'JIA: 2-3 mk/day แบ่งวันละ 2-4 ครั้ง (MAX 150 mg/day)<br>ไตบกพร่อง: eGFR 30-&lt;60 พิจารณาหยุดชั่วคราว | &lt;30 หลีกเลี่ยง', 150),
+    drugRow('Diclofenac tab','(Voltaren)','25 mg/tab','2-3 mk/Day','JIA แบ่ง 2-4 ครั้ง', Math.min((w*2)/3, 50), Math.min((w*3)/3, 50), Math.min((w*2)/3, 50)/25, Math.min((w*3)/3, 50)/25, 'q 6-12 hr', 'JIA: 2-3 mk/day แบ่งวันละ 2-4 ครั้ง (MAX 150 mg/day)<br>ไตบกพร่อง: eGFR 30-&lt;60 พิจารณาหยุดชั่วคราว | &lt;30 หลีกเลี่ยง', 150),
     drugRow('Celecoxib cap','(Celebrex)','200 mg/cap',celeDose,'JIA ≥2 ปี', null, null, null, null, 'q 12 hr', 'JIA (≥2 ปี): 10-25 kg 50 mg bid | &gt;25 kg 100 mg bid<br>ตับบกพร่อง Child-Pugh B ลด 50%, C ไม่แนะนำ'),
   ]);
 
@@ -3141,7 +3211,7 @@ function renderDose(w, am) {
   const ggMinTab100 = ageYr<2?((w*2)/100):null;
   const ggMaxMl = null;
   html += makeTable(doseHeaders, [
-    drugRow('GG','(Guaifenesin, Glyceryl guaiacolate)','syr 50 mg/5 mL',ggDose,'', ggMin, ggMax, ggMinMl50, ggMaxMl, 'q 4 hr (max 6x/d)', '&lt;2yr:12mk/d÷6 MAX600mg/d | 2-&lt;6yr:50-100mg MAX600mg/d | 6-&lt;12yr:100-200mg MAX1.2g/d | &ge;12yr:200-400mg MAX2.4g/d'),
+    drugRow('GG','(Guaifenesin, Glyceryl guaiacolate)','syr 50 mg/5 mL',ggDose,'', ggMin, ggMax, ggMinMl50, ggMaxMl, 'q 4 hr (max 6x/d)', '≤2yr:12mk/d÷6 | 2-&lt;6yr:50-100mg MAX600mg/d | 6-&lt;12yr:100-200mg MAX1.2g/d | &ge;12yr:200-400mg MAX2.4g/d'),
     drugRow('GG','','syr 100 mg/5 mL','','', null, null, ggMinMl100, ggMaxMl, '', ''),
     drugRow('GG','','100 mg/tab','','', null, null, ggMinTab100, null, '', ''),
     drugRow('Levodropropizine','(Levopront)','30 mg/5 mL','1 mk/Dose','10 kg = ½ ช้อนชา bid', w*1, null, (w*1*5)/30, null, 'q 12 hr', 'MAX 60 mg/dose'),
@@ -3225,12 +3295,12 @@ function renderDose(w, am) {
   html += sectionHead('Antacid', 'ยาลดกรด');
   let antacidRows = `<table style="table-layout:fixed">${doseColgroup}${makeManualTableHead()}<tbody>`;
   [
-    drugRow('Omeprazole IV','','40 mg/vial','0.5-2 mk/Day','1 mk/Dose IV OD', w*1, null, null, null, '', ''),
-    drugRow('Omeprazole cap','','20 mg/cap','0.5-2 mk/Day','PO q12-24hr', w*0.5, w*2, (w*0.5)/20, (w*2)/20, 'q 12-24 hr', ''),
+    drugRow('Omeprazole IV','','40 mg/vial','0.5-2 mk/Dose','IV q24hr', w*0.5, w*2, null, null, 'q 24 hr', 'BNF: 1 เดือน-11 ปี 0.5 mk/dose (MAX 20 mg) ทุก 24 ชม. อาจเพิ่มถึง 2 mk/dose (MAX 40 mg) | 12-17 ปี 40 mg ทุก 24 ชม.', 40),
+    drugRow('Omeprazole cap','','20 mg/cap','0.7-4 mk/Day','GERD PO วันละครั้ง', w*0.7, w*4, (w*0.7)/20, (w*4)/20, 'q 24 hr', 'GERD: Neonates 0.5-1.5 mk/dose วันละครั้ง | Infants-Adolescents 0.7-4 mk/day วันละครั้ง (MAX 40 mg/day) — กินก่อนอาหาร 30 นาที', 40),
     drugRow('Ranitidine IV','','50 mg/amp','2-4 mk/Day','1 mk/Dose IV/PO q12hr', w*1, w*2, null, null, 'q 12 hr', 'MAX 50 mg/dose'),
     drugRow('Ranitidine tab','','150 mg/tab','PO q12hr, IV q8hr','', w*1, w*2, (w*1)/150, (w*2)/150, 'q 12 hr', 'MAX 300 mg/day'),
     drugRow('Famotidine tab','','20 mg/tab','0.5 mk/Dose','PO q12-24hr', w*0.5, null, (w*0.5)/20, null, 'q 12-24 hr', ''),
-    drugRow('Alum milk','(Al-Mg Hydroxide)','240 mL/bottle','0.5-1 mL/kg/dose','0.5 mL/kg tid pc', null, null, w*0.5, w*1, 'q 6-8 hr', 'MAX 30 mL/dose'),
+    drugRow('Alum milk','(Al-Mg Hydroxide)','240 mL/bottle','0.5-1 mL/kg/dose','0.5 mL/kg tid pc', null, null, w*0.5, w*1, 'q 6-8 hr', 'MAX 30 mL/dose<br>ℹ ข้อมูลเดิมในแอป — ไม่มีใน QSNICH (รูป Aluminium hydroxide มีเฉพาะชนิดเม็ด)'),
     drugRow('Al(OH)3 tab','','500 mg/tab','50-150 mk/Day','÷4-6 พร้อมอาหาร', (w*50)/4, (w*150)/4, ((w*50)/4)/500, ((w*150)/4)/500, 'q 4-6 hr pc', 'Hyperphosphatemia CRF<br>50-150mk/d ÷4-6 พร้อมอาหาร'),
   ].forEach(row => { antacidRows += makeRowHtml(row); });
   const simeDose = ageYr<2?'20 mg (0.3mL)':ageYr<12?'40 mg (0.6mL)':'40-125 mg';
@@ -3267,15 +3337,15 @@ function renderDose(w, am) {
 
   // Steroid
   html += sectionHead('Steroid', 'Steroid');
-  const dexaNote = 'Croup:0.6mk single MAX16mg<br>Asthma:Oral 0.15-0.6mk qd x1-2d | IV/IM 0.6mk single<br>Airway edema:NB 0.25-0.5mk q8hr | Child 0.5mk q6hr x6<br>Anaphylaxis:0.6mk MAX16mg<br>Anti-inflam:0.02-0.3mk/d q6-12hr<br>Meningitis(HiB):0.15mk q6hr x4d<br>Cerebral edema:เริ่ม1-2mk→1-2mk/d q4-6hr MAX16mg<br>COVID-19:0.15mk qd x10d MAX6mg<br>BPD DART:0.075→0.05→0.025→0.01mk q12hr<br>Physiologic:0.03-0.15mk/d q6-12hr';
+  const dexaNote = 'Croup:0.6mk single MAX16mg<br>Asthma:Oral 0.15-0.6mk qd x1-2d | IV/IM 0.6mk single<br>Airway edema:NB 0.25-0.5mk q8hr ×3 MAX1.5mk/day | Child 0.5mk MAX10mg q6hr ×6<br>Anaphylaxis:0.6mk MAX16mg<br>Anti-inflam:0.02-0.3mk/d q6-12hr<br>Meningitis(HiB):0.15mk q6hr x4d<br>Cerebral edema:เริ่ม 1-2mk ×1 → 1-2mk/<b>day</b> แบ่ง q4-6hr MAX16mg/day<br>COVID-19:0.15mk qd x10d MAX6mg<br>BPD DART:0.075→0.05→0.025→0.01mk q12hr<br>Physiologic:0.03-0.15mk/d q6-12hr';
   html += makeTable(doseHeaders, [
     drugRow('Hydrocortisone','(Solu-Cortef)','100 mg/vial','1-5 mk/Dose','', w*1, w*5, null, null, 'q 6-8 hr', 'Anaphylaxis:4-8mk/dose q6hr MAX100mg | Adult200mg q6hr<br>Adrenal crisis:เริ่ม2-3mk MAX100mg→1-5mk q6hr<br>Adrenal maint:8-10mg/m²/d oral ÷3<br>Anti-inflam:Oral2.5-10mk/d | IV1-5mk/d<br>CAH:NB10-15 | Child8-15 mg/m²/d ÷3 MAX20<br>Hypoglycemia:NB 5mk/d q8-12hr หรือ1-2mk/dose q6hr<br>Asthma:5mk/dose q6hr x3-5d MAX250mg | Adult200mg<br>Septic Shock:NB3mk/d | Child2mk single | Adult50mg q6hr<br>Physiologic:NB7-9 | Child8-12 mg/m²/d<br>Stress:Mild20-50 | Major100 mg/m²/d<br>CLD:NB 0.5mk q12hr x12d→0.25mk x3d<br>Thyroid storm:Adult 300mg→100mg q8hr'),
     drugRow('Methylprednisolone','(Solumedrol)','40 mg/vial','1-2 mk/Dose','Anaphylaxis/Asthma', w*1, w*2, null, null, 'q 6 hr', 'Acute asthma: 1 mk/dose q6hr นาน 3-5 วัน (MAX 60 mg/dose)<br>Status asthmaticus: เริ่ม 2 mk ต่อด้วย 0.5-1 mk q6hr<br>Anaphylaxis: 1-2 mk/dose q6hr (MAX 50 mg/dose)<br>Pulse therapy: 15-30 mk/dose วันละครั้ง นาน 3 วัน (MAX 1 g/dose)', 60),
     drugRow('Methylprednisolone','(M-prednisolone)','500 mg/vial','','', null, null, null, null, '', ''),
     drugRow('Dexamethasone','(Dexa)','4 mg/mL (inj)','0.15-0.6 mk/Dose','', w*0.15, w*0.6, null, null, 'varies', dexaNote),
     drugRow('Dexamethasone','','0.5 mg/tab','','', null, null, (w*0.15)/0.5, (w*0.6)/0.5, '', ''),
-    drugRow('Prednisolone','','5 mg/tab','1-2 mk/Day','mg/kg/day', w*1, w*2, (w*1)/5, (w*2)/5, 'qd-qid', 'Asthma exacerbation:2mk/d qd x3-5d<br>MAX &lt;2yr 20mg/d | 2-5yr 30mg/d | &gt;5yr 40mg/d<br>Asthma maint:&lt;12yr 0.25-2mk/d qd AM/qod MAX60mg/d<br>Anaphylaxis:1-2mk/d ÷2-3 MAX40mg/d<br>Anti-inflam:0.1-2mk/d ÷1-4<br>Kawasaki:2mk/d ÷q8hr MAX60mg/d จนCRPปกติ taper 2-3wk<br>Nephrotic:2mk/d or 60mg/m²/d qd MAX60mg/d x4-6wk<br>then 1.5mk/dose or 40mg/m²/dose qod MAX40mg/dose taper'),
-    drugRow('Prednisolone','','5 mg/mL (susp)','1-2 mk/Day','ยาเตรียมเฉพาะราย', w*1, w*2, (w*1)/5, (w*2)/5, 'qd-qid', ''),
+    drugRow('Prednisolone','','5 mg/tab','2 mk/Day','Asthma exacerbation', Math.min(w*2, (ageYr < 2 ? 20 : ageYr <= 5 ? 30 : 40)), null, Math.min(w*2, (ageYr < 2 ? 20 : ageYr <= 5 ? 30 : 40))/5, null, 'qd', 'Asthma exacerbation:2mk/d qd x3-5d<br>MAX &lt;2yr 20mg/d | 2-5yr 30mg/d | &gt;5yr 40mg/d<br>Asthma maint:&lt;12yr 0.25-2mk/d qd AM/qod MAX60mg/d<br>Anaphylaxis:1-2mk/d ÷2-3 MAX40mg/d<br>Anti-inflam:0.1-2mk/d ÷1-4<br>Kawasaki:2mk/d ÷q8hr MAX60mg/d จนCRPปกติ taper 2-3wk<br>Nephrotic:2mk/d or 60mg/m²/d qd MAX60mg/d x4-6wk<br>then 1.5mk/dose or 40mg/m²/dose qod MAX40mg/dose taper'),
+    drugRow('Prednisolone','','5 mg/mL (susp)','','ยาเตรียมเฉพาะราย', Math.min(w*2, (ageYr < 2 ? 20 : ageYr <= 5 ? 30 : 40)), null, Math.min(w*2, (ageYr < 2 ? 20 : ageYr <= 5 ? 30 : 40))/5, null, 'qd', ''),
   ]);
 
   // Anti-epileptic
@@ -3291,8 +3361,8 @@ function renderDose(w, am) {
   const leveMaintRowNote = 'Partial onset (วันละ 2 ครั้ง): 1-&lt;6 เดือน 7→21 mk/dose | ≥6 เดือน-&lt;4 ปี 10→25 mk/dose | ≥4-&lt;16 ปี 10→30 mk/dose (MAX 3,000 mg/day) | ≥16 ปี 500→1,500 mg/dose<br>Neonatal seizures: 10 mk/day แบ่ง 2 ครั้ง เพิ่มถึง 30 mk/day (MAX 60 mk/day)';
   html += makeTable(doseHeaders, [
     drugRow('Diazepam IV/PO','','10 mg/2 mL','0.2-0.5 mk/Dose','&lt;5 ปี | ≥5 ปี 1 mg/dose', w*0.2, w*0.5, (w*0.2*2)/10, (w*0.5*2)/10, 'slow IV q2-5min', diazRowNote, 5),
-    drugRow('Diazepam PR','','2 mg/tab','0.5 mg/kg','', w*0.5, null, (w*0.5)/2, null, 'Rectal suppo', diazPrNote),
-    drugRow('Diazepam PR','','5 mg/tab','','', null, null, (w*0.5)/5, null, '', ''),
+    drugRow('Diazepam PR','','2 mg/tab','0.2-0.5 mk/Dose','MAX 20 mg', Math.min(w*0.2, 20), Math.min(w*0.5, 20), Math.min(w*0.2, 20)/2, Math.min(w*0.5, 20)/2, 'Rectal suppo', diazPrNote),
+    drugRow('Diazepam PR','','5 mg/tab','','', null, null, Math.min(w*0.2, 20)/5, Math.min(w*0.5, 20)/5, '', ''),
     drugRow('Midazolam','','5 mg/mL','0.1-0.15 mg/kg','IV/IM', w*0.1, w*0.15, null, null, '', ''),
     drugRow('Phenobarbital load','','200 mg/mL','15-20 mk/Dose','', w*15, w*20, (w*15)/200, (w*20)/200, 'Loading', phenoRowNote),
     drugRow('Phenobarbital maint','','30 mg/tab','4-6 mk/Day<br>(ตามอายุ)','', (w*4)/2, (w*6)/2, ((w*4)/2)/30, ((w*6)/2)/30, 'q 12-24 hr', phenoMaintRowNote),
@@ -3300,8 +3370,8 @@ function renderDose(w, am) {
     drugRow('Phenytoin load','','250 mg/5 mL','15-20 mk/Dose','', w*15, w*20, (w*15*5)/250, (w*20*5)/250, 'Loading', phenytRowNote, 1500),
     drugRow('Phenytoin maint','','100 mg/cap','5-10 mk/Day','', (w*5)/2, (w*10)/2, null, null, 'q 8-12 hr', phenytMaintRowNote),
     drugRow('Valproate load','','400 mg/4 mL (100 mg/mL)','20-40 mk/Dose','', w*20, w*40, (w*20)/100, (w*40)/100, 'Loading', valpRowNote),
-    drugRow('Valproate maint','','200 mg/tab','30-60 mk/Day','', (w*30)/2, (w*60)/2, ((w*30)/2)/200, ((w*60)/2)/200, 'q 8-12 hr', valpMaintRowNote),
-    drugRow('Levetiracetam load','','100 mg/mL (5 mL vial)','60 mk/Dose','ครั้งเดียว', w*60, null, (w*60)/100, null, 'Loading', leveRowNote, 4500),
+    drugRow('Valproate maint','','200 mg/tab','30-60 mk/Day','', Math.min((w*30)/2, 750), Math.min((w*60)/2, 750), Math.min((w*30)/2, 750)/200, Math.min((w*60)/2, 750)/200, 'q 8-12 hr', valpMaintRowNote),
+    drugRow('Levetiracetam load','','100 mg/mL (5 mL vial)', am < 1 ? '20-30 mk/Dose (NB)' : '60 mk/Dose','ครั้งเดียว', am < 1 ? w*20 : Math.min(w*60, 4500), am < 1 ? w*30 : null, (am < 1 ? w*20 : Math.min(w*60, 4500))/100, am < 1 ? (w*30)/100 : null, 'Loading', leveRowNote, 4500),
     drugRow('Levetiracetam maint','','250 mg/tab','10-30 mk/Dose<br>(ตามอายุ)','', w*10, w*30, (w*10)/250, (w*30)/250, 'q 12 hr', leveMaintRowNote),
     drugRow('Levetiracetam maint','','500 mg/tab','','', null, null, (w*10)/500, (w*30)/500, '', ''),
   ]);
@@ -3312,7 +3382,7 @@ function renderDose(w, am) {
   const fentaRowNote = 'Acute pain (opioid-naive): NB &amp; Infants 1-2 mcg/kg/dose q2-4hr (infant อาจถึง 4) | Children &lt;2 ปี 1-2 mcg/kg ซ้ำ q30-60 นาที | &lt;50 kg 0.5-1 mcg/kg q1-2hr | ≥50 kg 25-50 mcg q1-2hr<br>ET intubation: NB 1-4 | Infants &amp; Children 1-5 mcg/kg/dose slow IV<br>Continuous: bolus 1-2 mcg/kg → drip 1 mcg/kg/hr (ปรับ 1-5)<br>⚠️ Opioid — กดการหายใจ สำรอง Naloxone';
 
   html += makeTable(doseHeaders, [
-    drugRow('Chloral hydrate','','250 mg/5 mL','25-75 mk/Dose','1 mL/kg ก่อนหัตถการ', w*25, w*75, (w*25*5)/250, (w*75*5)/250, '', 'Sedation/anxiety MAX 500 mg/dose | หัตถการ: total MAX 1 g (infants) / 2 g (children)'),
+    drugRow('Chloral hydrate','','250 mg/5 mL','25-75 mk/Dose','1 mL/kg ก่อนหัตถการ', Math.min(w*25, (am < 12 ? 1000 : 2000)), Math.min(w*75, (am < 12 ? 1000 : 2000)), (Math.min(w*25, (am < 12 ? 1000 : 2000))*5)/250, (Math.min(w*75, (am < 12 ? 1000 : 2000))*5)/250, 'single', 'Sedation/anxiety MAX 500 mg/dose | หัตถการ: total MAX 1 g (infants) / 2 g (children)'),
     drugRow('Chloral hydrate','','500 mg/5 mL','','ใช้ขนาด 250 mg/5 mL', null, null, null, null, '', ''),
     drugRow('Midazolam IV','','5 mg/mL','0.05-0.1 mg/kg','repeat 0.05 q2min', w*0.05, w*0.1, null, null, 'IV', ''),
     drugRow('Midazolam IM','','5 mg/mL','0.1 mg/kg','', w*0.1, null, null, null, 'IM', ''),
@@ -3349,9 +3419,9 @@ function renderATB(w, am) {
     drugRow('Dicloxacillin syr','','62.5 mg/5 mL (60 mL)','12.5-50 mk/Day','', (w*12.5)/4, (w*50)/4, ((w*12.5)/4*5)/62.5, ((w*50)/4*5)/62.5, 'q 6 hr', 'MAX 2 gm/day'),
     drugRow('Dicloxacillin cap','','250 mg/cap','','ใช้ 250mg/cap', (w*12.5)/4, (w*50)/4, ((w*12.5)/4)/250, ((w*50)/4)/250, 'q 6 hr', ''),
     drugRow('Dicloxacillin cap','','500 mg/cap','','', null, null, ((w*12.5)/4)/500, ((w*50)/4)/500, '', ''),
-    drugRow('Amoxicillin syr','','125 mg/5 mL','25-100 mk/Day','', (w*25)/3, (w*100)/3, ((w*25)/3*5)/125, ((w*100)/3*5)/125, 'q 8-12 hr', amoxNote),
-    drugRow('Amoxicillin syr','','250 mg/5 mL','','10 kg = 1 ช้อนชา', null, null, ((w*25)/3*5)/250, ((w*100)/3*5)/250, '', ''),
-    drugRow('Amoxicillin cap','','500 mg/cap','','', (w*25)/3, (w*100)/3, ((w*25)/3)/500, ((w*100)/3)/500, 'q 8-12 hr', ''),
+    drugRow('Amoxicillin syr','','125 mg/5 mL','25-50 mk/Day','Mild-moderate MAX 500 mg/dose', Math.min((w*25)/3, 500), Math.min((w*50)/3, 500), (Math.min((w*25)/3, 500)*5)/125, (Math.min((w*50)/3, 500)*5)/125, 'q 8 hr', amoxNote),
+    drugRow('Amoxicillin syr','','250 mg/5 mL','','', null, null, (Math.min((w*25)/3, 500)*5)/250, (Math.min((w*50)/3, 500)*5)/250, '', ''),
+    drugRow('Amoxicillin cap','','500 mg/cap','','', Math.min((w*25)/3, 500), Math.min((w*50)/3, 500), Math.min((w*25)/3, 500)/500, Math.min((w*50)/3, 500)/500, 'q 8 hr', ''),
     drugRow('Amox/Clav IV','(Cavumox)','0.6, 1.2 gm/vial','30 mk/dose (total)','q 6-8 hr', w*30, w*30, null, null, 'q 6-8 hr', 'คำนวณ total Amox+Clav<br>&lt;3mo(&lt;4kg):30mk q12hr | &gt;4kg:30mk q8hr<br>3mo-12yr:30mk q6-8hr<br>≥40kg&amp;Adult:1.2g q8hr<br>Severe:q4-6hr<br>Oral &gt;40 kg: Aspirate pneumonia 875 mg q12hr<br>Renal Oral:CrCl&lt;30 ห้าม875mg | 10-30 250-500mg q12hr | &lt;10 q24hr<br>Renal IV:CrCl10-30 30mk bid | &lt;10 30mk q24hr'),
     drugRow('Amox/Clav syr','(Ranclav 7:1)','400/57 mg/5 mL','25-45 mk/Day of Amox','', (w*25)/2, (w*45)/2, ((w*25)/2*5)/400, ((w*45)/2*5)/400, 'q 12 hr', '7:1 General:25-45mk/d q12hr<br>or 20-40mk/d q8hr<br>MAX 4gm Amox/day'),
     drugRow('Amox/Clav ES syr','(Cavumox ES 14:1)','600/42.9 mg/5 mL','80-100 mk/Day of Amox','', (w*80)/2, (w*100)/2, ((w*80)/2*5)/600, ((w*100)/2*5)/600, 'q 12 hr', 'AOM/Sinusitis:90mk/d q12hr<br>CAP:80-100mk/d q12hr<br>MAX 4gm Amox/day'),
@@ -3362,7 +3432,7 @@ function renderATB(w, am) {
   // Cephalosporins
   html += sectionHead('Cephalosporins', 'Cephalosporins');
   html += makeTable(doseHeaders, [
-    drugRow('Cefazolin (1st)','','1000 mg/vial','50-100 mk/Day','q 6-8 hr', (w*50)/3, (w*100)/3, null, null, 'q 8 hr', 'MAX 6 gm/day'),
+    drugRow('Cefazolin (1st)','','1000 mg/vial','25-100 mk/Day','q 8 hr', (w*25)/3, (w*100)/3, null, null, 'q 8 hr', 'Mild-moderate MAX 6 g/day | Severe (bone/joint) 100-150 mk/day q6-8hr MAX 12 g/day'),
     drugRow('Cephalexin syr (1st)','','125 mg/5 mL','25-100 mk/Day','10 kg = 1 ช้อนชา', (w*25)/4, (w*100)/4, ((w*25)/4*5)/125, ((w*100)/4*5)/125, 'q 6 hr', 'MAX 4 gm/day'),
     drugRow('Cephalexin cap','','250 mg/cap','','ใช้ 250mg/cap', (w*25)/4, (w*100)/4, ((w*25)/4)/250, ((w*100)/4)/250, 'q 6-8 hr', ''),
     drugRow('Cephalexin cap','','500 mg/cap','','', null, null, ((w*25)/4)/500, ((w*100)/4)/500, '', ''),
@@ -3376,10 +3446,10 @@ function renderATB(w, am) {
     drugRow('Ceftazidime (3rd)','','500 mg/vial','100-150 mk/Day','q 8 hr', (w*100)/3, (w*150)/3, null, null, 'q 8 hr', 'MAX 6 gm/day'),
     drugRow('Ceftazidime (3rd)','','1000 mg/vial','','', null, null, null, null, '', ''),
     drugRow('Ceftazidime (3rd)','','2000 mg/vial','','', null, null, null, null, '', ''),
-    drugRow('Cefdinir syr (3rd)','(Omnicef)','125 mg/5 mL (30 mL)','14 mk/Day','', (w*14)/2, null, ((w*14)/2*5)/125, null, 'q 12 hr', 'MAX 600 mg/day'),
-    drugRow('Cefdinir cap','','300 mg/cap','','', (w*14)/2, null, ((w*14)/2)/300, null, 'q 12-24 hr', ''),
-    drugRow('Cefixime syr (3rd)','(Cefspan)','100 mg/5 mL (30 mL)','8 mk/Day','', (w*8)/2, null, ((w*8)/2*5)/100, null, 'q 12 hr', 'MAX 400 mg/day'),
-    drugRow('Cefixime cap','','100 mg/cap','','', (w*8)/2, null, ((w*8)/2)/100, null, 'q 12 hr', ''),
+    drugRow('Cefdinir syr (3rd)','(Omnicef)','125 mg/5 mL (30 mL)','14 mk/Day','', Math.min((w*14)/2, 300), null, (Math.min((w*14)/2, 300)*5)/125, null, 'q 12 hr', 'MAX 600 mg/day'),
+    drugRow('Cefdinir cap','','300 mg/cap','','', Math.min((w*14)/2, 300), null, Math.min((w*14)/2, 300)/300, null, 'q 12-24 hr', ''),
+    drugRow('Cefixime syr (3rd)','(Cefspan)','100 mg/5 mL (30 mL)','8 mk/Day','', Math.min((w*8)/2, 200), null, (Math.min((w*8)/2, 200)*5)/100, null, 'q 12 hr', 'MAX 400 mg/day | ยังไม่รับรองการใช้ในเด็กอายุ &lt;6 เดือน'),
+    drugRow('Cefixime cap','','100 mg/cap','','', Math.min((w*8)/2, 200), null, Math.min((w*8)/2, 200)/100, null, 'q 12 hr', ''),
   ]);
 
   // Macrolides
@@ -3398,8 +3468,8 @@ function renderATB(w, am) {
   html += sectionHead('Lincosamides', 'Lincosamides');
   html += makeTable(doseHeaders, [
     drugRow('Clindamycin IV','','600 mg/vial (150 mg/mL)','20-40 mk/Day','q 6-8 hr', (w*20)/3, (w*40)/3, null, null, 'q 8 hr', 'MAX 2.7gm IV/day'),
-    drugRow('Clindamycin cap','','150 mg/cap','','', (w*20)/3, (w*40)/3, ((w*20)/3)/150, ((w*40)/3)/150, 'q 6-8 hr', 'MAX 1.8gm PO/day'),
-    drugRow('Clindamycin cap','','300 mg/cap','','', null, null, ((w*20)/3)/300, ((w*40)/3)/300, '', ''),
+    drugRow('Clindamycin cap','','150 mg/cap','10-40 mk/Day','', Math.min((w*10)/3, 600), Math.min((w*40)/3, 600), Math.min((w*10)/3, 600)/150, Math.min((w*40)/3, 600)/150, 'q 8 hr', 'MAX 1.8gm PO/day'),
+    drugRow('Clindamycin cap','','300 mg/cap','','', null, null, Math.min((w*10)/3, 600)/300, Math.min((w*40)/3, 600)/300, '', ''),
   ]);
 
   // Sulfonamides
@@ -3414,9 +3484,9 @@ function renderATB(w, am) {
   html += makeTable(doseHeaders, [
     drugRow('Ciprofloxacin','','250 mg/tab','20-30 mk/Day','ใช้ 250mg/tab', (w*20)/2, (w*30)/2, ((w*20)/2)/250, ((w*30)/2)/250, 'q 12 hr', 'MAX oral 1.5 g/day (IV 800 mg/day)'),
     drugRow('Ciprofloxacin','','500 mg/tab','','', null, null, ((w*20)/2)/500, ((w*30)/2)/500, '', ''),
-    drugRow('Norfloxacin','','100 mg/tab','15-20 mk/Day','', (w*15)/2, (w*20)/2, ((w*15)/2)/100, ((w*20)/2)/100, 'q 12 hr', 'MAX 400 mg/day'),
-    drugRow('Norfloxacin','','200 mg/tab','','ใช้ 200mg/tab', null, null, ((w*15)/2)/200, ((w*20)/2)/200, '', ''),
-    drugRow('Norfloxacin','','400 mg/tab','','', null, null, ((w*15)/2)/400, ((w*20)/2)/400, '', ''),
+    drugRow('Norfloxacin','','100 mg/tab','7.5-10 mk/Dose','', Math.min(w*7.5, 400), Math.min(w*10, 400), Math.min(w*7.5, 400)/100, Math.min(w*10, 400)/100, 'q 12 hr', '&gt;6 เดือน-18 ปี: MAX 400 mg/dose'),
+    drugRow('Norfloxacin','','200 mg/tab','','ใช้ 200mg/tab', null, null, Math.min(w*7.5, 400)/200, Math.min(w*10, 400)/200, '', ''),
+    drugRow('Norfloxacin','','400 mg/tab','','', null, null, Math.min(w*7.5, 400)/400, Math.min(w*10, 400)/400, '', ''),
   ]);
 
   // Others
@@ -3913,18 +3983,39 @@ function bandMatches(a, am, w) {
 
 // Resolve byAge within an indication: returns the matched sub-entry (by age or weight) or the indication itself
 function resolveByAge(ind, am, w) {
-  if (!ind || !ind.byAge) return ind;
+  if (!ind) return ind;
   const wt = (w !== undefined ? w : (typeof getActiveWeight === 'function' ? getActiveWeight() : 0)) || 0;
+  if (!ind.byAge) return applyGate(ind, am, wt);
   const match = ind.byAge.find(a => bandMatches(a, am, wt));
-  if (!match) return ind;
+  if (!match) return applyGate(ind, am, wt);
   // Merge: matched entry overrides, but keep parent fields as fallback
-  return Object.assign({}, ind, match);
+  return applyGate(Object.assign({}, ind, match), am, wt);
+}
+
+// ช่วงอายุ/น้ำหนักที่ QSNICH ระบุขนาดไว้ (ageMinMo / ageMaxMo / wtMinKg / wtMaxKg)
+// นอกช่วงนี้ไม่แสดงตัวเลขขนาดยา — แสดง note แทน และ Reverse ขึ้น "ดู Note" ไม่ใช่ ✅
+function gateNote(d, am, w) {
+  if (!d) return null;
+  const out = (d.ageMinMo !== undefined && am < d.ageMinMo) || (d.ageMaxMo !== undefined && am > d.ageMaxMo) ||
+              (d.wtMinKg !== undefined && w > 0 && w < d.wtMinKg) || (d.wtMaxKg !== undefined && w > d.wtMaxKg);
+  return out ? (d.gateNote || 'QSNICH ไม่ได้ระบุขนาดสำหรับอายุ/น้ำหนักนี้') : null;
+}
+function applyGate(d, am, w) {
+  const n = gateNote(d, am, w);
+  if (!n) return d;
+  return { label: d.label, iv: d.iv, daily: d.daily, note: '⛔ ' + n, _gated: true };
+}
+// autoByAge: indication ตามช่วงอายุ — ไม่มีช่วงที่ตรง = ไม่มีขนาด (เดิมตกไปใช้ช่วงแรก ทำให้ CPM ให้ขนาดเด็ก 2 ปีกับทารก)
+function autoInd(drug, am) {
+  return drug.indications.find(ind => am >= (ind.minMo||0) && am <= (ind.maxMo||999)) ||
+         { note: '⛔ QSNICH ไม่ได้ระบุขนาดสำหรับอายุนี้', _gated: true };
 }
 
 // ===== หน่วยที่กรอกใน Reverse =====
 // ยาที่รู้ความเข้มข้น เลือกกรอกได้ทั้งหน่วยของรูปแบบยา (mL/tab/cap) และหน่วยขนาดยา (mg/mcg)
 function inputUnitOptions(drug) {
   const du = drug.doseUnit || 'mg';
+  if (drug.unit === 'gm' || drug.unit === 'vial') return [du];   // ยาฉีดที่เขียนหน่วยเป็น gm/vial — กรอกเป็น mg (ตัวเลขถูกคิดเป็น mg อยู่แล้ว)
   if (!drug.concMg) return [drug.unit];
   if (drug.unit === 'mL' || drug.unit === 'tab' || drug.unit === 'cap' || drug.unit === 'sac' || drug.unit === 'supp') return [drug.unit, du];
   return [drug.unit];
@@ -3960,6 +4051,7 @@ function amountToDose(drug, amount, unit) {
 function doseToAmount(drug, dose, unit) {
   if (unit === 'mL') return (dose * drug.concVol) / drug.concMg;
   if (unit === 'tab' || unit === 'cap' || unit === 'sac' || unit === 'supp') return dose / drug.concMg;
+  if (unit === 'vial' || unit === 'gm') return dose / drug.concMg;   // จำนวน vial (concMg = mg ต่อ vial) — ใช้ตอนคิดยอดจ่าย
   return dose;
 }
 function fmtAmount(v) {
@@ -3985,88 +4077,68 @@ function onUnitChange(drugId, w) {
 function reverseCalc(drugId, amount, weight) {
   const drug = drugRegistry.find(d => d.id === drugId);
   if (!drug || !amount || !weight) return null;
-  // ยาที่ยังไม่มีความเข้มข้นในระบบ (เช่น Alum milk, Penicillin G, Benzathine Pen G) คำนวณไม่ได้
-  // เดิมจะได้ 0 mg แล้วขึ้น "✅ OK" ซึ่งหลอกตา — ให้บอกตรง ๆ ว่ายังตรวจให้ไม่ได้
+  // ยาที่ยังไม่มีความเข้มข้นในระบบ คำนวณไม่ได้ — บอกตรง ๆ แทน "✅ OK"
   if (!drug.concMg) return { totalMg: 0, mgPerKg: 0, status: 'na', minD: drug.minD, maxD: drug.maxD };
   const totalMg = amountToDose(drug, amount, getInputUnit(drugId, drug));
   const mgPerKg = totalMg / weight;
-  let status = 'ok';
-  // For daily-dose drugs or autoByAge with fixedMg: check against matched indication
-  if (drug.autoByAge && drug.indications) {
-    const am = getActiveAgeMonths();
-    const ind = drug.indications.find(i => am >= (i.minMo||0) && am <= (i.maxMo||999));
-    if (ind && ind.fixedMg) {
-      // Fixed dose: compare mg directly (±20% tolerance)
-      if (totalMg < ind.fixedMg * 0.8) status = 'low';
-      else if (totalMg >= ind.fixedMg * 1.5) status = 'danger';
-      else if (totalMg > ind.fixedMg * 1.1) status = 'high';
-    } else if (ind && ind.minD > 0) {
-      if (mgPerKg < ind.minD) status = 'low';
-      else if (ind.maxD > 0 && mgPerKg > ind.maxD * 1.2) status = 'danger';
-      else if (ind.maxD > 0 && mgPerKg > ind.maxD) status = 'high';
-    }
-  } else if (drug.indications && !drug.autoByAge) {
-    // Indication-based drug (e.g. Prednisolone, Hydrocortisone): check against selected indication
+  const am = getActiveAgeMonths();
+  const freq = getCurrentFreq(drugId) || 1;
+  let d;
+  if (drug.indications && drug.autoByAge) d = autoInd(drug, am);
+  else if (drug.indications) {
     const indSel = document.getElementById('ind-' + drugId);
-    if (indSel) {
-      const idx = parseInt(indSel.value) || 0;
-      const am = getActiveAgeMonths();
-      const rawInd = drug.indications[idx];
-      const ind = resolveByAge(rawInd, am, weight);
-      if (ind && ind.fixedMg) {
-        if (totalMg < ind.fixedMg * 0.8) status = 'low';
-        else if (totalMg >= ind.fixedMg * 1.5) status = 'danger';
-        else if (totalMg > ind.fixedMg * 1.1) status = 'high';
-      } else if (ind && ind.minTotal > 0) {
-        // ขนาดรวมไม่อิงน้ำหนัก (mg รวม/วัน ถ้า daily) — เทียบกับ minTotal/maxTotal ตรง ๆ
-        const freqSel = document.getElementById('disp-freq-' + drugId);
-        const freq = freqSel ? (parseInt(freqSel.value) || 1) : 1;
-        const checkTotalMg = isDailyCtx(ind, drug) ? totalMg * freq : totalMg;
-        const eps = 0.001;
-        if (checkTotalMg < ind.minTotal - eps) status = 'low';
-        else if (checkTotalMg > ind.maxTotal * 1.5 + eps) status = 'danger';
-        else if (checkTotalMg > ind.maxTotal + eps) status = 'high';
-      } else if (ind && ind.minD > 0) {
-        const freqSel = document.getElementById('disp-freq-' + drugId);
-        const freq = freqSel ? (parseInt(freqSel.value) || 1) : 1;
-        const perDay = isDailyCtx(ind, drug);
-        const checkMk = perDay ? mgPerKg * freq : mgPerKg;
-        const checkTotalMg = perDay ? totalMg * freq : totalMg;
-        if (checkMk < ind.minD) status = 'low';
-        else if (ind.maxDose && checkTotalMg > ind.maxDose) status = 'danger';
-        else if (!ind.maxDose && ind.maxD > 0 && checkMk > ind.maxD * 1.5) status = 'danger';
-        else if (ind.maxD > 0 && checkMk > ind.maxD) status = 'high';
-        // เพดานต่อวัน (mg/kg/day) ของ indication นั้น เช่น Domperidone N/V MAX 0.75 mk/d
-        const capMk = ind.maxDayMk || drug.maxDayMk;
-        if (capMk && !perDay) {
-          const dailyMk = mgPerKg * freq;
-          if (dailyMk > capMk * 1.2) status = 'danger';
-          else if (dailyMk > capMk && status !== 'danger') status = 'high';
-        }
-      }
-    }
-  } else if (drug.daily) {
-    // Daily-dose drug: minD/maxD = mg/kg/day; user input is per-dose, multiply by freq
-    const freq = getCurrentFreq(drugId) || 1;
-    const dailyMk = mgPerKg * freq;
-    const eps = 0.001;
-    if (drug.minD > 0 && dailyMk < drug.minD - eps) status = 'low';
-    else if (drug.maxD > 0 && dailyMk > drug.maxD * 1.5 + eps) status = 'danger';
-    else if (drug.maxD > 0 && dailyMk > drug.maxD + eps) status = 'high';
-  } else {
-    const eps = 0.001;
-    if (drug.minD > 0 && mgPerKg < drug.minD - eps) status = 'low';
-    else if (drug.maxD > 0 && mgPerKg > drug.maxD * 1.2 + eps) status = 'danger';
-    else if (drug.maxD > 0 && mgPerKg > drug.maxD + eps) status = 'high';
-    // Daily MAX (mg/kg/day) check for PRN/per-dose drugs e.g. Para, Ibu
-    if (drug.maxDayMk) {
-      const freq = getCurrentFreq(drugId) || 1;
-      const dailyMk = mgPerKg * freq;
-      if (dailyMk > drug.maxDayMk * 1.2 + eps) status = 'danger';
-      else if (dailyMk > drug.maxDayMk + eps && status !== 'danger') status = 'high';
-    }
-  }
+    const idx = indSel ? (parseInt(indSel.value) || 0) : 0;
+    d = resolveByAge(drug.indications[idx], am, weight);
+  } else d = applyGate(drug, am, weight);
+  const eps = 0.001;
+  let status;
+  if (!d || d._gated) status = 'na';
+  else if (d.fixedMg) {
+    // Fixed dose: compare mg directly (±20% tolerance) + เพดานต่อวัน
+    if (totalMg < d.fixedMg * 0.8) status = 'low';
+    else if (totalMg >= d.fixedMg * 1.5) status = 'danger';
+    else if (totalMg > d.fixedMg * 1.1) status = 'high';
+    else status = 'ok';
+    if (d.maxDay && totalMg * freq > d.maxDay + eps) status = 'danger';
+  } else if (d.minTotal > 0) {
+    // ขนาดรวมไม่อิงน้ำหนัก (mg รวม/วัน ถ้า daily)
+    const v = isDailyCtx(d, drug) ? totalMg * freq : totalMg;
+    status = v < d.minTotal - eps ? 'low' : v > d.maxTotal * 1.5 + eps ? 'danger' : v > d.maxTotal + eps ? 'high' : 'ok';
+  } else if (d.minD > 0) status = rangeStatus(d, drug, totalMg, weight, freq);
+  else status = 'na';   // ไม่มีช่วงตัวเลข (ดู Note)
   return { totalMg, mgPerKg, status, minD: drug.minD, maxD: drug.maxD };
+}
+
+// สถานะขนาดที่กรอก เทียบช่วง mg/kg พร้อมเพดาน — ตรรกะเดียวกับ renderSafeRangeHTML
+//   maxDose = mg ต่อครั้ง (เสมอ แม้ indication จะคิดต่อวัน) · maxDay = mg ต่อวัน · minDoseMg = ขั้นต่ำ mg ต่อครั้ง
+function rangeStatus(d, drug, totalMg, w, freq) {
+  const eps = 0.001;
+  const perDay = isDailyCtx(d, drug);
+  const dayMg = totalMg * freq;
+  let lo = d.minD * w, hi = d.maxD > 0 ? d.maxD * w : Infinity;
+  if (perDay) {
+    if (d.maxDose) { lo = Math.min(lo, d.maxDose * freq); hi = Math.min(hi, d.maxDose * freq); }
+    if (d.maxDay) { lo = Math.min(lo, d.maxDay); hi = Math.min(hi, d.maxDay); }
+  } else {
+    if (d.minDoseMg) { lo = Math.max(lo, d.minDoseMg); hi = Math.max(hi, d.minDoseMg); }
+    if (d.maxDose) { lo = Math.min(lo, d.maxDose); hi = Math.min(hi, d.maxDose); }
+    if (d.maxDay) { lo = Math.min(lo, d.maxDay / freq); hi = Math.min(hi, d.maxDay / freq); }
+  }
+  const v = perDay ? dayMg : totalMg;
+  const capHit = (d.maxDose && totalMg > d.maxDose + eps) || (d.maxDay && dayMg > d.maxDay + eps);
+  let s = 'ok';
+  if (v < lo - eps) s = 'low';
+  else if (capHit) s = 'danger';
+  else if (v > hi * (perDay ? 1.5 : 1.2) + eps) s = 'danger';
+  else if (v > hi + eps) s = 'high';
+  // เพดาน mg/kg/day ของยาที่สั่งต่อครั้ง เช่น Paracetamol 75 mk/d
+  const capMk = d.maxDayMk || drug.maxDayMk;
+  if (capMk && !perDay && s !== 'low') {
+    const dailyMk = (totalMg / w) * freq;
+    if (dailyMk > capMk * 1.2 + eps) s = 'danger';
+    else if (dailyMk > capMk + eps && s !== 'danger') s = 'high';
+  }
+  return s;
 }
 
 function getActiveWeight() {
@@ -4127,6 +4199,10 @@ function renderSafeRangeHTML(drug, d, w, freq) {
   if (!isTotal && mn <= 0) return d.note ? `<div class="rev-range"><span style="font-size:0.72rem">${d.note}</span></div>` : '';
   const perDay = isDailyCtx(d, drug);
   let minMg = isTotal ? d.minTotal : mn * w, maxMg = isTotal ? d.maxTotal : mx * w; // total per day if perDay, else per dose
+  if (!perDay && !isTotal) {
+    if (d.minDoseMg) { minMg = Math.max(minMg, d.minDoseMg); maxMg = Math.max(maxMg, d.minDoseMg); }   // เช่น Salbutamol NEB Min 2.5 mg
+    if (d.maxDay && freq > 0) { minMg = Math.min(minMg, d.maxDay / freq); maxMg = Math.min(maxMg, d.maxDay / freq); }
+  }
   if (d.maxDose && !perDay) { minMg = Math.min(minMg, d.maxDose); maxMg = Math.min(maxMg, d.maxDose); }
   const conv = (mg) => {
     if (iu === 'mL') return ((mg * drug.concVol) / drug.concMg).toFixed(1);
@@ -4135,30 +4211,42 @@ function renderSafeRangeHTML(drug, d, w, freq) {
   };
   let u = iu;
   if (u !== 'mL' && u !== 'tab' && u !== 'cap' && u !== 'sac' && u !== 'supp') u = du;
-  const rangeLabel = perDay ? du + '/kg/day' : du + '/kg/dose';
+  const rangeLabel = d.perHr ? du + '/kg/hr' : perDay ? du + '/kg/day' : du + '/kg/dose';
+  // ขนาดเดียว (min = max) แสดงเป็นค่าเดียว ไม่ใช่ "0.25–0.25"
+  const rng = (a, b) => String(a) === String(b) ? String(a) : `${a}–${b}`;
   // safeRangeText: override สำหรับยาที่สั่งเป็นปริมาตร/หน่วยอื่น (เช่น Lactulose ที่จริงคือ g/kg/day)
   const safeTxt = d.safeRangeText || drug.safeRangeText ||
-    (isTotal ? `${conv(minMg)}–${conv(maxMg)} ${u}${perDay ? '/day' : '/dose'} (ตามอายุ ไม่อิงน้ำหนัก)` : `${mn}–${mx} ${rangeLabel}`);
-  const maxDoseText = d.maxDose ? ' MAX ' + d.maxDose + ' ' + du + '/dose' : '';
+    (isTotal ? `${rng(conv(minMg), conv(maxMg))} ${u}${perDay ? '/day' : d.perHr ? '/hr' : '/dose'} (ตามอายุ ไม่อิงน้ำหนัก)` : `${rng(mn, mx)} ${rangeLabel}`);
+  const maxDoseText = (d.minDoseMg ? ' Min ' + d.minDoseMg + ' ' + du + '/dose' : '') + (d.maxDose ? ' MAX ' + d.maxDose + ' ' + du + '/dose' : '') + (d.maxDay ? ' MAX ' + d.maxDay + ' ' + du + '/day' : '');
   const indNote = d.note || '';
   if (perDay && freq > 0) {
-    let minPer = minMg / freq, maxPer = maxMg / freq;
-    if (d.maxDose) { minPer = Math.min(minPer, d.maxDose); maxPer = Math.min(maxPer, d.maxDose); }
-    return `<div class="rev-range">ครั้งละ <strong>${conv(minPer)}–${conv(maxPer)}</strong> ${u}/dose @ ${freqToLabel(freq)}<br>รวม/วัน: ${conv(minMg)}–${conv(maxMg)} ${u} (Safe: ${safeTxt}${maxDoseText})${indNote ? '<br><span style="font-size:0.68rem;color:var(--text-muted)">'+indNote+'</span>' : ''}</div>`;
+    // maxDose = เพดานต่อครั้ง → รวม/วันต้องไม่เกิน maxDose × จำนวนครั้ง · maxDay = เพดานรวม mg/วัน
+    if (d.maxDose) { minMg = Math.min(minMg, d.maxDose * freq); maxMg = Math.min(maxMg, d.maxDose * freq); }
+    if (d.maxDay) { minMg = Math.min(minMg, d.maxDay); maxMg = Math.min(maxMg, d.maxDay); }
+    const minPer = minMg / freq, maxPer = maxMg / freq;
+    return `<div class="rev-range">ครั้งละ <strong>${rng(conv(minPer), conv(maxPer))}</strong> ${u}/dose @ ${freqToLabel(freq)}<br>รวม/วัน: ${rng(conv(minMg), conv(maxMg))} ${u} (Safe: ${safeTxt}${maxDoseText})${indNote ? '<br><span style="font-size:0.68rem;color:var(--text-muted)">'+indNote+'</span>' : ''}</div>`;
   }
-  const amtLabel = perDay ? '/day' : '';
+  const amtLabel = perDay ? '/day' : d.perHr ? '/hr' : '';
+  // maxTotalMk = เพดานขนาดสะสมรวมทุกครั้ง (mg/kg) ของยาที่สั่งต่อครั้ง — แสดงผลอย่างเดียว ระบบไม่รู้ว่าให้ไปแล้วกี่ครั้ง
+  const maxTotalText = d.maxTotalMk
+    ? `<br><span style="color:#ffa726">MAX total dose ${d.maxTotalMk} mk = <strong>${(d.maxTotalMk * w).toFixed(1)}</strong> ${du}${u !== du ? ` (${conv(d.maxTotalMk * w)} ${u})` : ''} รวมทุกครั้ง</span>` : '';
+  // warn = คำเตือนเฉพาะ indication แสดงใต้ note
+  const warnText = d.warn ? `<br><span style="font-size:0.68rem;color:var(--danger)">${d.warn}</span>` : '';
   // Per-dose drug with daily MAX (mg/kg/day): show effective per-dose ceiling at current freq
   let maxDayText = '';
   if (d.maxDayMk && !perDay) {
     if (freq > 0) {
       const ceilingMg = (d.maxDayMk * w) / freq;
-      const ceilingShow = conv(Math.min(ceilingMg, mx * w));
+      const ceilingShow = conv(Math.min(ceilingMg, mx * w, d.maxDose || Infinity, d.maxDay ? d.maxDay / freq : Infinity));
       maxDayText = `<br><span style="color:#ffa726">MAX ${d.maxDayMk} mk/d → ≤ ${ceilingShow} ${u}/dose @ ${freqToLabel(freq)}</span>`;
     } else {
       maxDayText = `<br><span style="color:#ffa726">MAX ${d.maxDayMk} mk/d</span>`;
     }
   }
-  return `<div class="rev-range">Min: <strong>${conv(minMg)}</strong> ${u}${amtLabel} — Max: <strong>${conv(maxMg)}</strong> ${u}${amtLabel}<br>Safe range: ${safeTxt}${maxDoseText}${maxDayText}${indNote ? '<br><span style="font-size:0.68rem;color:var(--text-muted)">'+indNote+'</span>' : ''}</div>`;
+  const minMaxTxt = conv(minMg) === conv(maxMg)
+    ? `ขนาด: <strong>${conv(minMg)}</strong> ${u}${amtLabel}`
+    : `Min: <strong>${conv(minMg)}</strong> ${u}${amtLabel} — Max: <strong>${conv(maxMg)}</strong> ${u}${amtLabel}`;
+  return `<div class="rev-range">${minMaxTxt}<br>Safe range: ${safeTxt}${maxDoseText}${maxDayText}${maxTotalText}${indNote ? '<br><span style="font-size:0.68rem;color:var(--text-muted)">'+indNote+'</span>' : ''}${warnText}</div>`;
 }
 function updateSafeRange(drugId, w) {
   const drug = drugRegistry.find(d => d.id === drugId);
@@ -4167,13 +4255,13 @@ function updateSafeRange(drugId, w) {
   const freq = getCurrentFreq(drugId);
   let d;
   if (drug.indications && drug.autoByAge) {
-    d = drug.indications.find(ind => am >= (ind.minMo||0) && am <= (ind.maxMo||999)) || drug.indications[0];
+    d = autoInd(drug, am);
   } else if (drug.indications) {
     const indSel = document.getElementById('ind-' + drugId);
     const idx = indSel ? (parseInt(indSel.value) || 0) : 0;
     d = resolveByAge(drug.indications[idx], am, w);
   } else {
-    d = drug;
+    d = applyGate(drug, am, w);
   }
   const el = document.getElementById('rev-safe-' + drugId);
   if (el) el.innerHTML = renderSafeRangeHTML(drug, d, w, freq);
@@ -4348,7 +4436,7 @@ function renderReverseDose() {
       const resultId = 'rev-result-' + id;
       const dispId = 'rev-disp-' + id;
       const existingVal = document.querySelector('#' + inputId)?.value || '';
-      const matchedInd = (drug.indications && drug.autoByAge) ? (drug.indications.find(ind => am >= (ind.minMo||0) && am <= (ind.maxMo||999)) || drug.indications[0]) : null;
+      const matchedInd = (drug.indications && drug.autoByAge) ? (autoInd(drug, am)) : null;
       const ivText = matchedInd && matchedInd.iv ? matchedInd.iv : (drugIntervals[id] || '');
       const ivOptions = intervalToOptions(ivText);
       const existingFreq = document.querySelector('#disp-freq-' + id)?.value || String(ivOptions[0].value);
@@ -4373,7 +4461,7 @@ function renderReverseDose() {
           ${(function(){
             const uOpts = inputUnitOptions(drug);
             const curU = getInputUnit(id, drug);
-            if (uOpts.length < 2) return `<span class="rev-unit">${drug.unit}</span>`;
+            if (uOpts.length < 2) return `<span class="rev-unit">${uOpts[0]}</span>`;
             return `<select class="rev-unit-select" id="rev-unit-${id}" data-prev="${curU}" onchange="onUnitChange('${id}', ${w})" title="เลือกหน่วยที่จะกรอก">
               ${uOpts.map(o => `<option value="${o}"${o===curU?' selected':''}>${o}</option>`).join('')}
             </select>`;
@@ -4390,9 +4478,9 @@ function renderReverseDose() {
         <div id="rev-safe-${id}">${(function(){
           let d;
           if (drug.indications && drug.autoByAge) {
-            d = drug.indications.find(ind => am >= (ind.minMo||0) && am <= (ind.maxMo||999)) || drug.indications[0];
+            d = autoInd(drug, am);
           } else {
-            d = drug.indications ? resolveByAge(drug.indications[0], am, w) : drug;
+            d = drug.indications ? resolveByAge(drug.indications[0], am, w) : applyGate(drug, am, w);
           }
           return renderSafeRangeHTML(drug, d, w, parseInt(existingFreq) || (ivOptions[0] && ivOptions[0].value) || 1);
         })()}</div>
@@ -4504,7 +4592,7 @@ function updateRevResult(drugId, val, weight) {
   if (drug?.indications) {
     const am = getActiveAgeMonths();
     if (drug.autoByAge) {
-      activeInd = drug.indications.find(i => am >= (i.minMo||0) && am <= (i.maxMo||999)) || drug.indications[0];
+      activeInd = autoInd(drug, am);
     } else {
       const sel = document.getElementById('ind-' + drugId);
       const idx = sel ? (parseInt(sel.value) || 0) : 0;
@@ -4649,6 +4737,7 @@ function intervalToOptions(iv) {
   if (s === 'qd-qid') return [{label:'qd (1x)', value:1},{label:'bid (2x)', value:2},{label:'tid (3x)', value:3},{label:'qid (4x)', value:4}];
   // Fixed intervals (use exact match to avoid substring collision e.g. "q 4 hr" inside "q 4-6 hr")
   if (s === 'q 4 hr') return [{label:'q4hr (6x)', value:6}];
+  if (s === 'q 4 hr ≤3/d') return [{label:'q4hr (≤3 dose/d)', value:3}];
   if (s === 'q 6 hr') return [{label:'q6hr (4x)', value:4}];
   if (s === 'q 8 hr' || s === 'tid') return [{label:'q8hr (3x)', value:3}];
   if (s === 'q 12 hr' || s === 'bid') return [{label:'q12hr (2x)', value:2}];
