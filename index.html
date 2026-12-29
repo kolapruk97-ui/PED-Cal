@@ -1197,7 +1197,10 @@ tr.drug-highlight-last td { border-bottom: 3px solid #00bfa5 !important; }
 
   <h3>V.6</h3>
   <div class="cl-new"><strong style="font-size:0.7rem;color:var(--success);">NEW</strong>
-  <ul><li><span style="color:#ffa726;">[2026/12/29]</span> แท็บ Dose/ATB — <strong>ช่อง mL/เม็ดขึ้นแดงเมื่อเกิน MAX</strong> เหมือนช่อง mg (เดิมไม่เคยแดง เช่น Ibuprofen 70 kg = 35 mL)</li>
+  <ul><li><span style="color:#ffa726;">[2026/12/29]</span> <strong>Cloxacillin IV, Acute osteoarticular (Reverse)</strong>: MAX 12 g/day ตาม QSNICH (เดิมจำกัด 2,000 mg/dose ซึ่งเป็นเพดานของขนาดทั่วไปและ endocarditis)</li>
+    <li><span style="color:#ffa726;">[2026/12/29]</span> <strong>Dicloxacillin (ATB)</strong>: ขนาดเริ่มที่ 12 mk/day ตาม QSNICH และตรงกับ Reverse (เดิม 12.5)</li>
+    <li><span style="color:#ffa726;">[2026/12/29]</span> <strong>Metronidazole</strong>: เพิ่ม note เด็กอ้วน — ผู้เชี่ยวชาญบางท่านแนะนำให้คิดขนาดยาตาม adjusted BW = IBW + 0.45 × (TBW − IBW)</li>
+    <li><span style="color:#ffa726;">[2026/12/29]</span> แท็บ Dose/ATB — <strong>ช่อง mL/เม็ดขึ้นแดงเมื่อเกิน MAX</strong> เหมือนช่อง mg (เดิมไม่เคยแดง เช่น Ibuprofen 70 kg = 35 mL)</li>
     <li><span style="color:#ffa726;">[2026/12/29]</span> แท็บ Dose/ATB — เพิ่มสีแดงเมื่อเกิน MAX: Ceftriaxone, Cefazolin, Penicillin G, Benzathine, Dicloxacillin, Ciprofloxacin, Metronidazole, Clindamycin IV, Acyclovir กิน, Dexamethasone, Hydrocortisone, Lactulose, Milk of Magnesia, Salbutamol</li>
     <li><span style="color:#ffa726;">[2026/12/29]</span> <strong>Acetylcysteine (Dose)</strong>: ซอง 200 mg = ¼-½ ซอง และเม็ด 600 mg แสดงขนาด 50-100 mg/ครั้ง (เดิม ½-1 ซอง/เม็ด = สูงสุด 600 mg)</li>
     <li><span style="color:#ffa726;">[2026/12/29]</span> <strong>Amox/Clav IV</strong>: ≥40 kg = 1.2 g ทุก 8 ชม. (เดิมคิด 30 mk ไม่จำกัด) · Reverse คิด 30 mk ต่อครั้ง (เดิมยอมถึง 40 mk/ครั้ง ถ้าให้ทุก 8 ชม.)</li>
@@ -2243,7 +2246,7 @@ const cloxIvNote = 'Children-Adolescents (IV drip): 100-200 mk/day แบ่ง�
 const cloxIvInds = [
   {label:'ทั่วไป (IV drip)', minD:100, maxD:200, daily:true, maxDose:2000, iv:'q 6 hr', note:'Infants, Children, Adolescents: 100-200 mk/day แบ่งทุก 6 ชม. (MAX 2,000 mg/dose)'},
   {label:'Endocarditis (MSSA)', minD:200, maxD:300, daily:true, maxDose:2000, iv:'q 4-6 hr', note:'200-300 mk/day แบ่งทุก 4-6 ชม. (MAX 2,000 mg/dose) — native valve 4-6 สัปดาห์, prosthetic ≥6 สัปดาห์'},
-  {label:'Acute osteoarticular', minD:100, maxD:200, daily:true, maxDose:2000, iv:'q 4-6 hr', note:'100-200 mk/day แบ่งทุก 4-6 ชม. (MAX 12 g/day) — bacterial arthritis ≥10-14 วัน, osteomyelitis ≥21-28 วัน'},
+  {label:'Acute osteoarticular', minD:100, maxD:200, daily:true, maxDose:null, maxDay:12000, iv:'q 4-6 hr', note:'100-200 mk/day แบ่งทุก 4-6 ชม. (MAX 12 g/day) — bacterial arthritis ≥10-14 วัน, osteomyelitis ≥21-28 วัน'},
   {daily:false, label:'Neonate', minD:25, maxD:50, maxDose:2000, iv:'q 6-8 hr', note:'25-50 mk/dose — Weight-directed: BW &lt;2 kg อายุ ≤7 วัน ทุก 12 ชม., 8-28 วัน ทุก 8 ชม. | BW ≥2 kg ≤7 วัน ทุก 8 ชม., 8-28 วัน ทุก 6 ชม.<br>Age-directed: &lt;7 วัน ทุก 12 ชม. | 7-&lt;21 วัน ทุก 8 ชม. | 21-28 วัน ทุก 6-8 ชม.'}
 ];
 // Cefazolin — QSNICH
@@ -2278,7 +2281,8 @@ const clindaIvInds = [
   {daily:false, label:'Neonate', minD:5, maxD:7.5, iv:'q 8-12 hr', note:'5-7.5 mk/dose — PMA ≤29 wk q12hr (&gt;28 วัน q8hr) | 30-36 wk q12hr (&gt;14 วัน q8hr) | 37-44 wk q12hr (&gt;7 วัน q8hr) | ≥45 wk q6hr'}
 ];
 // Metronidazole — QSNICH
-const metroNote = 'Oral ทั่วไป: 15-50 mk/day แบ่งวันละ 3 ครั้ง (MAX 2,250 mg/day)<br>IV ทั่วไป: 22.5-40 mk/day แบ่งวันละ 3-4 ครั้ง (MAX 4 g/day)<br>Neonate: load 15 mk แล้ว maintenance ตาม PMA — 24-25 wk 7.5 mk q24hr | 26-27 wk 10 mk q24hr | 28-33 wk 7.5 mk q12hr | 34-40 wk 7.5 mk q8hr | &gt;40 wk 7.5 mk q6hr<br>Tetanus: 30 mk/day แบ่งวันละ 4 ครั้ง นาน 7-10 วัน (MAX 4 g/day) | Trichomoniasis: &lt;45 kg 45 mk/day ÷3 นาน 7 วัน (MAX 2 g/day), ≥45 kg 2 g ครั้งเดียว หรือ 500 mg bid นาน 7 วัน | Bacterial vaginosis (&gt;45 kg): 500 mg bid นาน 7 วัน<br>PD: exit-site/tunnel infection 10 mk/dose tid (MAX 500 mg/dose) | peritonitis px IV 10 mk (MAX 1 g) ร่วมกับ cefazolin, treatment oral 10 mk/dose tid (MAX 1,200 mg/day)<br>STD px หลังถูกล่วงละเมิดทางเพศ (Adolescents): 2,000 mg ครั้งเดียว<br>ไตบกพร่อง: GFR &lt;10 → 4 mk/dose ทุก 6 ชม. | IHD/PD เหมือนกัน | CRRT ไม่ปรับ<br>ตับบกพร่องรุนแรง (Child-Pugh C): ลดขนาดยาลง 50%';
+const metroAjbwNote = 'เด็กอ้วน: ผู้เชี่ยวชาญบางท่านแนะนำให้คิดขนาดยาตาม adjusted BW (AjBW) = IBW + 0.45 × (TBW − IBW)';
+const metroNote = metroAjbwNote + '<br>Oral ทั่วไป: 15-50 mk/day แบ่งวันละ 3 ครั้ง (MAX 2,250 mg/day)<br>IV ทั่วไป: 22.5-40 mk/day แบ่งวันละ 3-4 ครั้ง (MAX 4 g/day)<br>Neonate: load 15 mk แล้ว maintenance ตาม PMA — 24-25 wk 7.5 mk q24hr | 26-27 wk 10 mk q24hr | 28-33 wk 7.5 mk q12hr | 34-40 wk 7.5 mk q8hr | &gt;40 wk 7.5 mk q6hr<br>Tetanus: 30 mk/day แบ่งวันละ 4 ครั้ง นาน 7-10 วัน (MAX 4 g/day) | Trichomoniasis: &lt;45 kg 45 mk/day ÷3 นาน 7 วัน (MAX 2 g/day), ≥45 kg 2 g ครั้งเดียว หรือ 500 mg bid นาน 7 วัน | Bacterial vaginosis (&gt;45 kg): 500 mg bid นาน 7 วัน<br>PD: exit-site/tunnel infection 10 mk/dose tid (MAX 500 mg/dose) | peritonitis px IV 10 mk (MAX 1 g) ร่วมกับ cefazolin, treatment oral 10 mk/dose tid (MAX 1,200 mg/day)<br>STD px หลังถูกล่วงละเมิดทางเพศ (Adolescents): 2,000 mg ครั้งเดียว<br>ไตบกพร่อง: GFR &lt;10 → 4 mk/dose ทุก 6 ชม. | IHD/PD เหมือนกัน | CRRT ไม่ปรับ<br>ตับบกพร่องรุนแรง (Child-Pugh C): ลดขนาดยาลง 50%';
 const metroOralInds = [
   {label:'ทั่วไป (oral)', minD:15, maxD:50, daily:true, maxDay:2250, iv:'q 8 hr', note:'15-50 mk/day แบ่งวันละ 3 ครั้ง (MAX 2,250 mg/day)'},
   {daily:false, label:'C. difficile (non-severe)', minD:7.5, maxD:7.5, maxDose:500, iv:'q 6-8 hr', note:'Children: 7.5 mk/dose (MAX 500 mg/dose) วันละ 3-4 ครั้ง นาน 10 วัน | Infants mild-moderate 7.5 mk/dose ทุก 6 ชม. นาน 10 วัน'},
@@ -3555,9 +3559,9 @@ function renderATB(w, am) {
     drugRow('Cloxacillin syr','','125 mg/5 mL','','', (w*50)/4, (w*100)/4, ((w*50)/4*5)/125, ((w*100)/4*5)/125, 'q 6 hr', ''),
     drugRow('Cloxacillin cap','','250 mg/cap','','ใช้ 250mg/cap', (w*50)/4, (w*100)/4, ((w*50)/4)/250, ((w*100)/4)/250, 'q 6 hr', ''),
     drugRow('Cloxacillin cap','','500 mg/cap','','', null, null, ((w*50)/4)/500, ((w*100)/4)/500, '', ''),
-    drugRow('Dicloxacillin syr','','62.5 mg/5 mL (60 mL)','12.5-50 mk/Day','', (w*12.5)/4, (w*50)/4, ((w*12.5)/4*5)/62.5, ((w*50)/4*5)/62.5, 'q 6 hr', 'Mild-moderate 12-25 mk/day MAX 250 mg/dose<br>Skin/soft tissue 25-50 mk/day MAX 500 mg/dose', 500),
-    drugRow('Dicloxacillin cap','','250 mg/cap','','ใช้ 250mg/cap', (w*12.5)/4, (w*50)/4, ((w*12.5)/4)/250, ((w*50)/4)/250, 'q 6 hr', '', 500),
-    drugRow('Dicloxacillin cap','','500 mg/cap','','', null, null, ((w*12.5)/4)/500, ((w*50)/4)/500, '', '', null, 1),
+    drugRow('Dicloxacillin syr','','62.5 mg/5 mL (60 mL)','12-50 mk/Day','', (w*12)/4, (w*50)/4, ((w*12)/4*5)/62.5, ((w*50)/4*5)/62.5, 'q 6 hr', 'Mild-moderate 12-25 mk/day MAX 250 mg/dose<br>Skin/soft tissue 25-50 mk/day MAX 500 mg/dose', 500),
+    drugRow('Dicloxacillin cap','','250 mg/cap','','ใช้ 250mg/cap', (w*12)/4, (w*50)/4, ((w*12)/4)/250, ((w*50)/4)/250, 'q 6 hr', '', 500),
+    drugRow('Dicloxacillin cap','','500 mg/cap','','', null, null, ((w*12)/4)/500, ((w*50)/4)/500, '', '', null, 1),
     drugRow('Amoxicillin syr','','125 mg/5 mL','25-50 mk/Day','Mild-moderate MAX 500 mg/dose', Math.min((w*25)/3, 500), Math.min((w*50)/3, 500), (Math.min((w*25)/3, 500)*5)/125, (Math.min((w*50)/3, 500)*5)/125, 'q 8 hr', amoxNote),
     drugRow('Amoxicillin syr','','250 mg/5 mL','','', null, null, (Math.min((w*25)/3, 500)*5)/250, (Math.min((w*50)/3, 500)*5)/250, '', ''),
     drugRow('Amoxicillin cap','','500 mg/cap','','', Math.min((w*25)/3, 500), Math.min((w*50)/3, 500), Math.min((w*25)/3, 500)/500, Math.min((w*50)/3, 500)/500, 'q 8 hr', ''),
@@ -3635,7 +3639,7 @@ function renderATB(w, am) {
   html += sectionHead('Others', 'Others');
   html += makeTable(doseHeaders, [
     drugRow('Metronidazole IV','','500 mg/100 mL (5 mg/mL)','22.5-40 mk/Day','แบ่ง 3-4 ครั้ง', (w*22.5)/3, (w*40)/3, null, null, 'q 6-8 hr', metroNote, 4000/3),
-    drugRow('Metronidazole syr','','200 mg/5 mL (60 mL)','15-50 mk/Day','10 kg = ½ ช้อนชา', (w*15)/3, (w*50)/3, ((w*15)/3*5)/200, ((w*50)/3*5)/200, 'q 8 hr', 'Oral: MAX 2,250 mg/day', 750),
+    drugRow('Metronidazole syr','','200 mg/5 mL (60 mL)','15-50 mk/Day','10 kg = ½ ช้อนชา', (w*15)/3, (w*50)/3, ((w*15)/3*5)/200, ((w*50)/3*5)/200, 'q 8 hr', 'Oral: MAX 2,250 mg/day<br>' + metroAjbwNote, 750),
     drugRow('Metronidazole tab','','200 mg/tab','','ใช้ 200mg/tab', (w*15)/3, (w*50)/3, ((w*15)/3)/200, ((w*50)/3)/200, 'q 8 hr', '', 750),
     drugRow('Metronidazole tab','','400 mg/tab','','', null, null, ((w*15)/3)/400, ((w*50)/3)/400, '', '', null, 750/400),
     drugRow('Metronidazole tab','','500 mg/tab','','', null, null, ((w*15)/3)/500, ((w*50)/3)/500, '', '', null, 1.5),
